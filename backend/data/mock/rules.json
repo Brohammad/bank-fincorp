@@ -1,0 +1,42 @@
+[
+  {
+    "id": "R001",
+    "category": "KYC",
+    "text": "KYC must be valid for account upgrades."
+  },
+  {
+    "id": "R002",
+    "category": "AML",
+    "text": "Large transactions may require enhanced due diligence."
+  },
+  {
+    "id": "R003",
+    "category": "RBI",
+    "text": "Ensure RBI mandated disclosures for loan products."
+  },
+  {
+    "id": "R004",
+    "category": "PEP",
+    "text": "PEP customers require additional screening."
+  },
+  {
+    "id": "R005",
+    "category": "SANCTIONS",
+    "text": "Screen payees against sanctions list."
+  },
+  {
+    "id": "R006",
+    "category": "CHARGEBACK",
+    "text": "Chargeback disputes follow defined timelines."
+  },
+  {
+    "id": "R007",
+    "category": "DATA",
+    "text": "Do not disclose PII beyond consent."
+  },
+  {
+    "id": "R008",
+    "category": "CONSENT",
+    "text": "Explicit consent required for bureau pulls."
+  }
+]

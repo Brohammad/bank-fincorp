@@ -1,0 +1,5276 @@
+{
+  "audit_id": "d0716bc84b8546aabfdb7f13e2870f6c",
+  "conversation_id": "scn-3",
+  "customer_id": "C001",
+  "message": "I see a transaction I didn't make of 45,000. This was unauthorized.",
+  "intents": [
+    "fraud"
+  ],
+  "risk_level": "high",
+  "requires_human": true,
+  "events": [
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.638416",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.481465",
+      "payload": {
+        "queries": 1
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.638416",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.481465",
+      "payload": {
+        "queries": 1
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T11:42:00.482780",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.482813",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.638416",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.481465",
+      "payload": {
+        "queries": 1
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.638416",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.481465",
+      "payload": {
+        "queries": 1
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T11:42:00.482780",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.482813",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "started",
+      "ts": "2026-03-13T11:42:00.484089",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.484150",
+      "payload": {
+        "parsed": {
+          "intents": [
+            "fraud"
+          ],
+          "customer_id": "C001",
+          "entities": {
+            "account_id": null,
+            "loan_type": null,
+            "amount": null,
+            "payee_id": null
+          },
+          "notes": "heuristic parser (swap to Gemini JSON parser chain)"
+        },
+        "tool_results": "{\"fraud.get_fraud_alerts\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"alerts\": []}}}",
+        "kg_queries_log": [
+          "fraud_network {\"customer_id\": \"C001\"}",
+          "fraud_network {\"customer_id\": \"C001\"}",
+          "fraud_network {\"customer_id\": \"C001\"}",
+          "fraud_network {\"customer_id\": \"C001\"}"
+        ],
+        "risk_level": "high",
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.638416",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.481465",
+      "payload": {
+        "queries": 1
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.638416",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.481465",
+      "payload": {
+        "queries": 1
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T11:42:00.482780",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.482813",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.638416",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.481465",
+      "payload": {
+        "queries": 1
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.632321",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.632369",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.633949",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.633982",
+      "payload": {
+        "intents": [
+          "fraud"
+        ],
+        "risk_level": "high"
+      }
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.636471",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:41:59.636740",
+      "payload": {
+        "requires_human": true
+      }
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:41:59.638416",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.481465",
+      "payload": {
+        "queries": 1
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T11:42:00.482780",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.482813",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "started",
+      "ts": "2026-03-13T11:42:00.484089",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.484150",
+      "payload": {
+        "parsed": {
+          "intents": [
+            "fraud"
+          ],
+          "customer_id": "C001",
+          "entities": {
+            "account_id": null,
+            "loan_type": null,
+            "amount": null,
+            "payee_id": null
+          },
+          "notes": "heuristic parser (swap to Gemini JSON parser chain)"
+        },
+        "tool_results": "{\"fraud.get_fraud_alerts\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"alerts\": []}}}",
+        "kg_queries_log": [
+          "fraud_network {\"customer_id\": \"C001\"}",
+          "fraud_network {\"customer_id\": \"C001\"}",
+          "fraud_network {\"customer_id\": \"C001\"}",
+          "fraud_network {\"customer_id\": \"C001\"}"
+        ],
+        "risk_level": "high",
+        "requires_human": true
+      }
+    },
+    {
+      "node": "latency",
+      "status": "finished",
+      "ts": "2026-03-13T11:42:00.485698",
+      "payload": {
+        "latency": {
+          "total_ms": 0.06774000030418392,
+          "node_ms": {
+            "response_formatter": 0.06290999954217114
+          }
+        }
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:41:59.636489",
+      "finished_at": null
+    }
+  ],
+  "kg_queries_log": [
+    "fraud_network {\"customer_id\": \"C001\"}",
+    "fraud_network {\"customer_id\": \"C001\"}",
+    "fraud_network {\"customer_id\": \"C001\"}",
+    "fraud_network {\"customer_id\": \"C001\"}",
+    "fraud_network {\"customer_id\": \"C001\"}",
+    "fraud_network {\"customer_id\": \"C001\"}",
+    "fraud_network {\"customer_id\": \"C001\"}",
+    "fraud_network {\"customer_id\": \"C001\"}"
+  ],
+  "kg_results": {
+    "fraud_network": {
+      "ok": true,
+      "rows": []
+    }
+  },
+  "final_response": "Detected intents: fraud.\nFraud alerts found: 0\nKG traversals executed: fraud_network",
+  "created_at": "2026-03-13T11:41:59.629963"
+}

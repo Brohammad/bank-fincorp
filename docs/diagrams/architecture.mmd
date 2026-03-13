@@ -1,0 +1,43 @@
+flowchart LR
+  U[User / CSR] --> FE[Frontend (Next.js)]
+  FE -->|/chat, /chat/stream| API[Backend API (FastAPI)]
+
+  subgraph ORCH[LangGraph Orchestration]
+    QP[Query Parser Node\n(heuristic now / LangChain later)] --> R[Router Node\n(intent + risk)]
+    R --> AA[Account Agent Node]
+    R --> LA[Loan/Credit Agent Node]
+    R --> FA[Fraud Agent Node]
+    R --> CA[Compliance Agent Node]
+    AA --> AGG[Aggregator Node]
+    LA --> AGG
+    FA --> AGG
+    CA --> AGG
+    AGG --> FMT[Response Formatter Node]
+  end
+
+  API --> ORCH
+
+  subgraph MCP[MCP-like Tool Servers (mock)]
+    CB[core_banking_mcp\n(get_account_summary, ...)]
+    CR[credit_mcp\n(get_credit_score, check_loan_eligibility, ...)]
+    FR[fraud_mcp\n(get_fraud_alerts, score_transaction_risk, ...)]
+    CO[compliance_mcp\n(get_kyc_status, get_rbi_rules, ...)]
+  end
+
+  AA --> CB
+  LA --> CR
+  FA --> FR
+  CA --> CO
+
+  subgraph KG[Knowledge Graph (Neo4j)]
+    N4J[(Neo4j Aura / Neo4j DB)]
+  end
+
+  ORCH -. optional KG queries .-> N4J
+
+  API --> AUD[(Audit Store\nJSON on disk)]
+  API --> CK[(Checkpoint Store\nconversation_id -> JSON)]
+
+  %% HITL
+  FA -->|risk_level==high| HITL[Human-in-the-Loop\n(interrupt / review)]
+  HITL --> AGG

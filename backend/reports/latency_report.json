@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-03-13T10:05:58Z",
+  "runs_per_scenario": 5,
+  "scenarios": [
+    {
+      "id": "1",
+      "message": "What is my balance and last 5 transactions?",
+      "total_ms": {
+        "min": 0.06097100003898959,
+        "p50": 0.06343999984892434,
+        "p90": 0.08270999978776672,
+        "max": 0.08270999978776672
+      },
+      "last_audit_id": "0b1416ac364941a09c545c3959a099be"
+    },
+    {
+      "id": "2",
+      "message": "Am I eligible for 20L home loan given my EMIs?",
+      "total_ms": {
+        "min": 0.07151999989218893,
+        "p50": 0.07181999990280019,
+        "p90": 0.096921000022121,
+        "max": 0.096921000022121
+      },
+      "last_audit_id": "5486dca0c23e45b196a268377165f27f"
+    },
+    {
+      "id": "3",
+      "message": "I see a transaction I didn't make of 45,000. This was unauthorized.",
+      "total_ms": {
+        "min": 0.043850000110978726,
+        "p50": 0.04538999974101898,
+        "p90": 0.050210000154038426,
+        "max": 0.050210000154038426
+      },
+      "last_audit_id": "6165f6b9d5824bb3b009da7b88262d57"
+    },
+    {
+      "id": "4",
+      "message": "What documents for MSME loan and what RBI rules apply?",
+      "total_ms": {
+        "min": 0.05379000003813417,
+        "p50": 0.056040999879769515,
+        "p90": 0.0880200000210607,
+        "max": 0.0880200000210607
+      },
+      "last_audit_id": "2c331c19408345c0ac0d7f91f5657293"
+    },
+    {
+      "id": "5",
+      "message": "Upgrade savings to premium - am I eligible?",
+      "total_ms": {
+        "min": 0.07189999996626284,
+        "p50": 0.0759099998504098,
+        "p90": 0.2898519996961113,
+        "max": 0.2898519996961113
+      },
+      "last_audit_id": "e55902d8b3354dd1bd8e2bbeefef5b0a"
+    },
+    {
+      "id": "6",
+      "message": "Friend's transfer not reflected and my balance seems wrong. Also looks suspicious.",
+      "total_ms": {
+        "min": 0.0652899998385692,
+        "p50": 0.06625100013479823,
+        "p90": 0.08617100002084044,
+        "max": 0.08617100002084044
+      },
+      "last_audit_id": "c2a8a6eb8b7344c7b9cb88eb1e5fa1ed"
+    },
+    {
+      "id": "7",
+      "message": "Personal loan - I already have a car loan. Can I still apply?",
+      "total_ms": {
+        "min": 0.05143999987922143,
+        "p50": 0.07337099987125839,
+        "p90": 0.07802999971318059,
+        "max": 0.07802999971318059
+      },
+      "last_audit_id": "cf52b9c177ab495da4722df464387994"
+    },
+    {
+      "id": "8",
+      "message": "List all my accounts and which ones are inactive for more than 6 months",
+      "total_ms": {
+        "min": 0.0623509999968519,
+        "p50": 0.0635110000075656,
+        "p90": 0.06574100007128436,
+        "max": 0.06574100007128436
+      },
+      "last_audit_id": "ea995d35887543deb9485aaa6efc7d7a"
+    }
+  ],
+  "summary": {
+    "overall_p90_ms": 0.08521000017935876,
+    "overall_max_ms": 0.2898519996961113,
+    "meets_sla_p90_lt_4000": true
+  }
+}

@@ -1,0 +1,8318 @@
+{
+  "audit_id": "6bc3cad887364ec7a304bc228787fa57",
+  "conversation_id": "scn-2",
+  "customer_id": "C001",
+  "message": "Am I eligible for 20L home loan given my EMIs?",
+  "intents": [
+    "account",
+    "loan"
+  ],
+  "risk_level": "low",
+  "requires_human": false,
+  "events": [
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.828867",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.494982",
+      "payload": {
+        "queries": 2
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.828867",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.494982",
+      "payload": {
+        "queries": 2
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T11:40:30.496109",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.496143",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.828867",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.494982",
+      "payload": {
+        "queries": 2
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.828867",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.494982",
+      "payload": {
+        "queries": 2
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T11:40:30.496109",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.496143",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "started",
+      "ts": "2026-03-13T11:40:30.496995",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.497069",
+      "payload": {
+        "parsed": {
+          "intents": [
+            "account",
+            "loan"
+          ],
+          "customer_id": "C001",
+          "entities": {
+            "account_id": null,
+            "loan_type": null,
+            "amount": null,
+            "payee_id": null
+          },
+          "notes": "heuristic parser (swap to Gemini JSON parser chain)"
+        },
+        "tool_results": "{\"core_banking.get_account_summary\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"accounts\": [{\"id\": \"A0001\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 98844.67, \"opened_at\": \"2023-12-28T07:37:51.313069\"}, {\"id\": \"A0051\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"DORMANT\", \"balance\": 1030.28, \"opened_at\": \"2018-12-13T07:37:51.313069\"}, {\"id\": \"A0101\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 13297.34, \"opened_at\": \"2026-01-08T07:37:51.313069\"}], \"total_balance\": 113172.29}}, \"credit.get_credit_score\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"credit_score\": 716}}, \"credit.check_loan_eligibility\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"loan_type\": \"PERSONAL\", \"requested_amount\": 100000, \"credit_score\": 716, \"active_principal\": 0, \"approved\": true, \"reason\": \"eligible\"}}}",
+        "kg_queries_log": [
+          "customer_accounts {\"customer_id\": \"C001\"}",
+          "customer_loans {\"customer_id\": \"C001\"}",
+          "customer_accounts {\"customer_id\": \"C001\"}",
+          "customer_loans {\"customer_id\": \"C001\"}",
+          "customer_accounts {\"customer_id\": \"C001\"}",
+          "customer_loans {\"customer_id\": \"C001\"}",
+          "customer_accounts {\"customer_id\": \"C001\"}",
+          "customer_loans {\"customer_id\": \"C001\"}"
+        ],
+        "risk_level": "low",
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.828867",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.494982",
+      "payload": {
+        "queries": 2
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.828867",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.494982",
+      "payload": {
+        "queries": 2
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T11:40:30.496109",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.496143",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.828867",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.494982",
+      "payload": {
+        "queries": 2
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.823764",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.823818",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.824884",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.824907",
+      "payload": {
+        "intents": [
+          "account",
+          "loan"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826364",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.826422",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.826966",
+      "payload": {}
+    },
+    {
+      "node": "credit_tools",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:28.827091",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "started",
+      "ts": "2026-03-13T11:40:28.828867",
+      "payload": {}
+    },
+    {
+      "node": "kg_reasoning",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.494982",
+      "payload": {
+        "queries": 2
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T11:40:30.496109",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.496143",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "started",
+      "ts": "2026-03-13T11:40:30.496995",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.497069",
+      "payload": {
+        "parsed": {
+          "intents": [
+            "account",
+            "loan"
+          ],
+          "customer_id": "C001",
+          "entities": {
+            "account_id": null,
+            "loan_type": null,
+            "amount": null,
+            "payee_id": null
+          },
+          "notes": "heuristic parser (swap to Gemini JSON parser chain)"
+        },
+        "tool_results": "{\"core_banking.get_account_summary\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"accounts\": [{\"id\": \"A0001\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 98844.67, \"opened_at\": \"2023-12-28T07:37:51.313069\"}, {\"id\": \"A0051\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"DORMANT\", \"balance\": 1030.28, \"opened_at\": \"2018-12-13T07:37:51.313069\"}, {\"id\": \"A0101\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 13297.34, \"opened_at\": \"2026-01-08T07:37:51.313069\"}], \"total_balance\": 113172.29}}, \"credit.get_credit_score\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"credit_score\": 716}}, \"credit.check_loan_eligibility\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"loan_type\": \"PERSONAL\", \"requested_amount\": 100000, \"credit_score\": 716, \"active_principal\": 0, \"approved\": true, \"reason\": \"eligible\"}}}",
+        "kg_queries_log": [
+          "customer_accounts {\"customer_id\": \"C001\"}",
+          "customer_loans {\"customer_id\": \"C001\"}",
+          "customer_accounts {\"customer_id\": \"C001\"}",
+          "customer_loans {\"customer_id\": \"C001\"}",
+          "customer_accounts {\"customer_id\": \"C001\"}",
+          "customer_loans {\"customer_id\": \"C001\"}",
+          "customer_accounts {\"customer_id\": \"C001\"}",
+          "customer_loans {\"customer_id\": \"C001\"}"
+        ],
+        "risk_level": "low",
+        "requires_human": false
+      }
+    },
+    {
+      "node": "latency",
+      "status": "finished",
+      "ts": "2026-03-13T11:40:30.498381",
+      "payload": {
+        "latency": {
+          "total_ms": 0.07648999962839298,
+          "node_ms": {
+            "response_formatter": 0.07363000077020843
+          }
+        }
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826381",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.get_credit_score",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "credit_score": 716
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.826976",
+      "finished_at": null
+    },
+    {
+      "tool": "credit.check_loan_eligibility",
+      "input": {
+        "customer_id": "C001",
+        "amount": 100000,
+        "loan_type": "PERSONAL"
+      },
+      "output": {
+        "customer_id": "C001",
+        "loan_type": "PERSONAL",
+        "requested_amount": 100000,
+        "credit_score": 716,
+        "active_principal": 0,
+        "approved": true,
+        "reason": "eligible"
+      },
+      "error": null,
+      "started_at": "2026-03-13T11:40:28.827040",
+      "finished_at": null
+    }
+  ],
+  "kg_queries_log": [
+    "customer_accounts {\"customer_id\": \"C001\"}",
+    "customer_loans {\"customer_id\": \"C001\"}",
+    "customer_accounts {\"customer_id\": \"C001\"}",
+    "customer_loans {\"customer_id\": \"C001\"}",
+    "customer_accounts {\"customer_id\": \"C001\"}",
+    "customer_loans {\"customer_id\": \"C001\"}",
+    "customer_accounts {\"customer_id\": \"C001\"}",
+    "customer_loans {\"customer_id\": \"C001\"}",
+    "customer_accounts {\"customer_id\": \"C001\"}",
+    "customer_loans {\"customer_id\": \"C001\"}",
+    "customer_accounts {\"customer_id\": \"C001\"}",
+    "customer_loans {\"customer_id\": \"C001\"}",
+    "customer_accounts {\"customer_id\": \"C001\"}",
+    "customer_loans {\"customer_id\": \"C001\"}",
+    "customer_accounts {\"customer_id\": \"C001\"}",
+    "customer_loans {\"customer_id\": \"C001\"}"
+  ],
+  "kg_results": {
+    "customer_accounts": {
+      "ok": true,
+      "rows": [
+        {
+          "account_id": "A0001",
+          "type": "SAVINGS",
+          "status": "ACTIVE",
+          "last_txn_date": null
+        },
+        {
+          "account_id": "A0051",
+          "type": "SAVINGS",
+          "status": "DORMANT",
+          "last_txn_date": null
+        },
+        {
+          "account_id": "A0101",
+          "type": "SAVINGS",
+          "status": "ACTIVE",
+          "last_txn_date": null
+        }
+      ]
+    },
+    "customer_loans": {
+      "ok": true,
+      "rows": []
+    }
+  },
+  "final_response": "Detected intents: account, loan.\nTotal balance across accounts: 113172.29\nLoan eligibility for 100000 PERSONAL: approved (score 716)\nKG traversals executed: customer_accounts, customer_loans",
+  "created_at": "2026-03-13T11:40:28.821230"
+}

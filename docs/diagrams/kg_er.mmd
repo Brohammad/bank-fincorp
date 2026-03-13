@@ -1,0 +1,66 @@
+erDiagram
+  Customer ||--o{ Account : HAS_ACCOUNT
+  Customer ||--o{ Loan : HAS_LOAN
+  Customer ||--o{ RiskFlag : HAS_RISK_FLAG
+  Account  ||--o{ Transaction : HAS_TXN
+  Loan }o--|| Product : FOR_PRODUCT
+  Loan }o--o{ RegulationRule : GOVERNED_BY
+  Product }o--o{ RegulationRule : RESTRICTED_BY
+
+  Customer {
+    string customer_id PK
+    string full_name
+    string pan_hash
+    string kyc_status
+    string segment
+  }
+
+  Account {
+    string account_id PK
+    string customer_id FK
+    string account_type
+    float balance
+    string status
+    date last_txn_date
+  }
+
+  Transaction {
+    string txn_id PK
+    string account_id FK
+    float amount
+    string direction
+    string payee_id
+    datetime ts
+  }
+
+  Loan {
+    string loan_id PK
+    string customer_id FK
+    string product_id FK
+    float principal
+    float emi
+    float outstanding
+    string status
+  }
+
+  Product {
+    string product_id PK
+    string name
+    string category
+    string tier
+  }
+
+  RegulationRule {
+    string rule_id PK
+    string title
+    string jurisdiction
+    string summary
+  }
+
+  RiskFlag {
+    string flag_id PK
+    string customer_id FK
+    string type
+    float score
+    datetime created_at
+  }

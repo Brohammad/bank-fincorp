@@ -1,0 +1,3116 @@
+{
+  "audit_id": "acd49247d72f44ff8b1f9edfb5c9e5de",
+  "conversation_id": "conv-e2e",
+  "customer_id": "C001",
+  "message": "show me my balance",
+  "intents": [
+    "account"
+  ],
+  "events": [
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.956473",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.956512",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.956473",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.956512",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.957531",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.957615",
+      "payload": {
+        "parsed": {
+          "intents": [
+            "account"
+          ],
+          "customer_id": "C001",
+          "entities": {
+            "account_id": null,
+            "loan_type": null,
+            "amount": null,
+            "payee_id": null
+          },
+          "notes": "heuristic parser (swap to Gemini JSON parser chain)"
+        },
+        "tool_results": "{\"core_banking.get_account_summary\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"accounts\": [{\"id\": \"A0001\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 98844.67, \"opened_at\": \"2023-12-28T07:37:51.313069\"}, {\"id\": \"A0051\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"DORMANT\", \"balance\": 1030.28, \"opened_at\": \"2018-12-13T07:37:51.313069\"}, {\"id\": \"A0101\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 13297.34, \"opened_at\": \"2026-01-08T07:37:51.313069\"}], \"total_balance\": 113172.29}}}",
+        "kg_queries_log": [],
+        "risk_level": "low",
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.956473",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.956512",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.950715",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.950777",
+      "payload": {
+        "intents": [
+          "account"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.951902",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.951927",
+      "payload": {
+        "intents": [
+          "account"
+        ],
+        "risk_level": "low"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.953597",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.953723",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.956473",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.956512",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "started",
+      "ts": "2026-03-13T10:05:08.957531",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.957615",
+      "payload": {
+        "parsed": {
+          "intents": [
+            "account"
+          ],
+          "customer_id": "C001",
+          "entities": {
+            "account_id": null,
+            "loan_type": null,
+            "amount": null,
+            "payee_id": null
+          },
+          "notes": "heuristic parser (swap to Gemini JSON parser chain)"
+        },
+        "tool_results": "{\"core_banking.get_account_summary\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"accounts\": [{\"id\": \"A0001\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 98844.67, \"opened_at\": \"2023-12-28T07:37:51.313069\"}, {\"id\": \"A0051\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"DORMANT\", \"balance\": 1030.28, \"opened_at\": \"2018-12-13T07:37:51.313069\"}, {\"id\": \"A0101\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 13297.34, \"opened_at\": \"2026-01-08T07:37:51.313069\"}], \"total_balance\": 113172.29}}}",
+        "kg_queries_log": [],
+        "risk_level": "low",
+        "requires_human": false
+      }
+    },
+    {
+      "node": "latency",
+      "status": "finished",
+      "ts": "2026-03-13T10:05:08.958787",
+      "payload": {
+        "latency": {
+          "total_ms": 0.08773099989412003,
+          "node_ms": {
+            "response_formatter": 0.0837410002532124
+          }
+        }
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:05:08.953619",
+      "finished_at": null
+    }
+  ],
+  "final_response": "Detected intents: account.\nTotal balance across accounts: 113172.29",
+  "created_at": "2026-03-13T10:05:08.934038"
+}

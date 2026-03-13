@@ -1,0 +1,36 @@
+# Core
+python-dotenv==1.0.1
+pydantic==2.11.3
+
+# LLM & Agents
+langchain==0.3.25
+langchain-google-genai==2.1.4
+langgraph==0.4.1
+langchain-community==0.3.24
+langchain-core==0.3.59
+
+# MCP
+mcp==1.9.3
+# NOTE: fastmcp 2.5.1 has a known incompatibility with our current pydantic
+# stack (raises "cannot specify both default and default_factory").
+fastmcp==2.2.0
+
+# Knowledge Graph
+neo4j==5.28.1
+
+# Backend API
+fastapi==0.115.12
+uvicorn==0.34.2
+sse-starlette==2.2.1
+websockets==15.0.1
+
+# Data Generation
+Faker==37.1.0
+
+# Testing
+pytest==8.4.0
+pytest-asyncio==1.0.0
+
+# Utilities
+httpx==0.28.1
+networkx==3.4.2

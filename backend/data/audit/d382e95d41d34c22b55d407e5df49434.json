@@ -1,0 +1,3779 @@
+{
+  "audit_id": "d382e95d41d34c22b55d407e5df49434",
+  "conversation_id": "scn-6",
+  "customer_id": "C001",
+  "message": "Friend's transfer not reflected and my balance seems wrong. Also looks suspicious.",
+  "intents": [
+    "account",
+    "fraud"
+  ],
+  "events": [
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.993294",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.993333",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.993294",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.993333",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.994345",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.994426",
+      "payload": {
+        "parsed": {
+          "intents": [
+            "account",
+            "fraud"
+          ],
+          "customer_id": "C001",
+          "entities": {
+            "account_id": null,
+            "loan_type": null,
+            "amount": null,
+            "payee_id": null
+          },
+          "notes": "heuristic parser (swap to Gemini JSON parser chain)"
+        },
+        "tool_results": "{\"core_banking.get_account_summary\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"accounts\": [{\"id\": \"A0001\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 98844.67, \"opened_at\": \"2023-12-28T07:37:51.313069\"}, {\"id\": \"A0051\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"DORMANT\", \"balance\": 1030.28, \"opened_at\": \"2018-12-13T07:37:51.313069\"}, {\"id\": \"A0101\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 13297.34, \"opened_at\": \"2026-01-08T07:37:51.313069\"}], \"total_balance\": 113172.29}}, \"fraud.get_fraud_alerts\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"alerts\": []}}}",
+        "kg_queries_log": [],
+        "risk_level": "medium",
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.993294",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.993333",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.986531",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.986588",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.987599",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.987651",
+      "payload": {
+        "intents": [
+          "account",
+          "fraud"
+        ],
+        "risk_level": "medium"
+      }
+    },
+    {
+      "node": "account_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.989357",
+      "payload": {}
+    },
+    {
+      "node": "account_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.989426",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.991727",
+      "payload": {}
+    },
+    {
+      "node": "fraud_tools",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.992012",
+      "payload": {
+        "requires_human": false
+      }
+    },
+    {
+      "node": "aggregator",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.993294",
+      "payload": {}
+    },
+    {
+      "node": "aggregator",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.993333",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "started",
+      "ts": "2026-03-13T10:07:51.994345",
+      "payload": {}
+    },
+    {
+      "node": "response_formatter",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.994426",
+      "payload": {
+        "parsed": {
+          "intents": [
+            "account",
+            "fraud"
+          ],
+          "customer_id": "C001",
+          "entities": {
+            "account_id": null,
+            "loan_type": null,
+            "amount": null,
+            "payee_id": null
+          },
+          "notes": "heuristic parser (swap to Gemini JSON parser chain)"
+        },
+        "tool_results": "{\"core_banking.get_account_summary\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"accounts\": [{\"id\": \"A0001\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 98844.67, \"opened_at\": \"2023-12-28T07:37:51.313069\"}, {\"id\": \"A0051\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"DORMANT\", \"balance\": 1030.28, \"opened_at\": \"2018-12-13T07:37:51.313069\"}, {\"id\": \"A0101\", \"customer_id\": \"C001\", \"type\": \"SAVINGS\", \"status\": \"ACTIVE\", \"balance\": 13297.34, \"opened_at\": \"2026-01-08T07:37:51.313069\"}], \"total_balance\": 113172.29}}, \"fraud.get_fraud_alerts\": {\"ok\": true, \"output\": {\"customer_id\": \"C001\", \"alerts\": []}}}",
+        "kg_queries_log": [],
+        "risk_level": "medium",
+        "requires_human": false
+      }
+    },
+    {
+      "node": "latency",
+      "status": "finished",
+      "ts": "2026-03-13T10:07:51.995905",
+      "payload": {
+        "latency": {
+          "total_ms": 0.08498000033796416,
+          "node_ms": {
+            "response_formatter": 0.08052000021052663
+          }
+        }
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    },
+    {
+      "tool": "core_banking.get_account_summary",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "accounts": [
+          {
+            "id": "A0001",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 98844.67,
+            "opened_at": "2023-12-28T07:37:51.313069"
+          },
+          {
+            "id": "A0051",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "DORMANT",
+            "balance": 1030.28,
+            "opened_at": "2018-12-13T07:37:51.313069"
+          },
+          {
+            "id": "A0101",
+            "customer_id": "C001",
+            "type": "SAVINGS",
+            "status": "ACTIVE",
+            "balance": 13297.34,
+            "opened_at": "2026-01-08T07:37:51.313069"
+          }
+        ],
+        "total_balance": 113172.29
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.989375",
+      "finished_at": null
+    },
+    {
+      "tool": "fraud.get_fraud_alerts",
+      "input": {
+        "customer_id": "C001"
+      },
+      "output": {
+        "customer_id": "C001",
+        "alerts": []
+      },
+      "error": null,
+      "started_at": "2026-03-13T10:07:51.991743",
+      "finished_at": null
+    }
+  ],
+  "final_response": "Detected intents: account, fraud.\nTotal balance across accounts: 113172.29\nFraud alerts found: 0",
+  "created_at": "2026-03-13T10:07:51.983293"
+}

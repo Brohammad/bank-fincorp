@@ -1,0 +1,28 @@
+{
+  "parsed": {
+    "intents": [
+      "account",
+      "loan"
+    ],
+    "customer_id": "C001",
+    "entities": {
+      "account_id": null,
+      "loan_type": null,
+      "amount": null,
+      "payee_id": null
+    },
+    "notes": "heuristic parser (swap to Gemini JSON parser chain)"
+  },
+  "intents": [
+    "account",
+    "loan"
+  ],
+  "risk_level": "low",
+  "requires_human": false,
+  "latency": {
+    "total_ms": 0.07290999928954989,
+    "node_ms": {
+      "response_formatter": 0.07023999933153391
+    }
+  }
+}

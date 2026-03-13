@@ -1,0 +1,46 @@
+{
+  "audit_id": "0b102858b6fa4baf98a71e8dffd3b1a5",
+  "conversation_id": "c3",
+  "customer_id": "C003",
+  "message": "loan eligibility",
+  "intents": [
+    "loan"
+  ],
+  "events": [
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T07:21:09.614336",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T07:21:09.614405",
+      "payload": {
+        "intents": [
+          "loan"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T07:21:09.614411",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T07:21:09.614416",
+      "payload": {
+        "selected": [
+          "loan"
+        ]
+      }
+    }
+  ],
+  "tool_calls": [],
+  "final_response": "MVP backend is running. Detected intents: loan. Next step is wiring Gemini 3.1 + MCP tools + Neo4j KG.",
+  "created_at": "2026-03-13T07:21:09.614323"
+}

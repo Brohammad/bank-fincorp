@@ -1,0 +1,8002 @@
+[
+  {
+    "id": "T000001",
+    "account_id": "A0010",
+    "customer_id": "C010",
+    "amount": 1953.27,
+    "direction": "DEBIT",
+    "ts": "2026-01-12T19:53:05.313069",
+    "payee_id": "PAYEE070",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000002",
+    "account_id": "A0069",
+    "customer_id": "C019",
+    "amount": 162.68,
+    "direction": "CREDIT",
+    "ts": "2025-09-26T04:24:05.313069",
+    "payee_id": "PAYEE017",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000003",
+    "account_id": "A0041",
+    "customer_id": "C041",
+    "amount": 3141.96,
+    "direction": "DEBIT",
+    "ts": "2026-01-09T16:42:16.313069",
+    "payee_id": "PAYEE028",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000004",
+    "account_id": "A0015",
+    "customer_id": "C015",
+    "amount": 428.55,
+    "direction": "DEBIT",
+    "ts": "2026-01-14T09:01:58.313069",
+    "payee_id": "PAYEE041",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000005",
+    "account_id": "A0039",
+    "customer_id": "C039",
+    "amount": 417.28,
+    "direction": "CREDIT",
+    "ts": "2025-12-20T04:29:20.313069",
+    "payee_id": "PAYEE005",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000006",
+    "account_id": "A0053",
+    "customer_id": "C003",
+    "amount": 1882.2,
+    "direction": "DEBIT",
+    "ts": "2025-09-30T08:26:21.313069",
+    "payee_id": "PAYEE004",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000007",
+    "account_id": "A0099",
+    "customer_id": "C049",
+    "amount": 188.45,
+    "direction": "CREDIT",
+    "ts": "2026-01-29T08:51:28.313069",
+    "payee_id": "PAYEE058",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000008",
+    "account_id": "A0059",
+    "customer_id": "C009",
+    "amount": 797.43,
+    "direction": "CREDIT",
+    "ts": "2026-03-11T07:33:15.313069",
+    "payee_id": "PAYEE028",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000009",
+    "account_id": "A0030",
+    "customer_id": "C030",
+    "amount": 638.14,
+    "direction": "DEBIT",
+    "ts": "2025-11-11T02:37:15.313069",
+    "payee_id": "PAYEE029",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000010",
+    "account_id": "A0011",
+    "customer_id": "C011",
+    "amount": 2868.42,
+    "direction": "CREDIT",
+    "ts": "2026-02-04T15:42:30.313069",
+    "payee_id": "PAYEE034",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000011",
+    "account_id": "A0064",
+    "customer_id": "C014",
+    "amount": 675.05,
+    "direction": "DEBIT",
+    "ts": "2026-02-07T23:32:38.313069",
+    "payee_id": "PAYEE002",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000012",
+    "account_id": "A0049",
+    "customer_id": "C049",
+    "amount": 66.29,
+    "direction": "DEBIT",
+    "ts": "2026-01-05T11:38:27.313069",
+    "payee_id": "PAYEE022",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000013",
+    "account_id": "A0036",
+    "customer_id": "C036",
+    "amount": 2509.94,
+    "direction": "DEBIT",
+    "ts": "2025-10-27T05:45:50.313069",
+    "payee_id": "PAYEE035",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000014",
+    "account_id": "A0062",
+    "customer_id": "C012",
+    "amount": 1854.4,
+    "direction": "CREDIT",
+    "ts": "2026-03-05T09:20:59.313069",
+    "payee_id": "PAYEE077",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000015",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 2128.98,
+    "direction": "DEBIT",
+    "ts": "2026-01-05T21:09:09.313069",
+    "payee_id": "PAYEE010",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000016",
+    "account_id": "A0037",
+    "customer_id": "C037",
+    "amount": 1951.67,
+    "direction": "CREDIT",
+    "ts": "2026-01-02T08:42:25.313069",
+    "payee_id": "PAYEE036",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000017",
+    "account_id": "A0050",
+    "customer_id": "C050",
+    "amount": 3227.33,
+    "direction": "DEBIT",
+    "ts": "2026-01-21T06:19:30.313069",
+    "payee_id": "PAYEE015",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000018",
+    "account_id": "A0081",
+    "customer_id": "C031",
+    "amount": 1161.49,
+    "direction": "CREDIT",
+    "ts": "2026-01-05T22:14:48.313069",
+    "payee_id": "PAYEE043",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000019",
+    "account_id": "A0111",
+    "customer_id": "C011",
+    "amount": 1775.4,
+    "direction": "DEBIT",
+    "ts": "2025-11-19T11:26:16.313069",
+    "payee_id": "PAYEE063",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000020",
+    "account_id": "A0011",
+    "customer_id": "C011",
+    "amount": 238.97,
+    "direction": "DEBIT",
+    "ts": "2025-11-21T14:39:29.313069",
+    "payee_id": "PAYEE007",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000021",
+    "account_id": "A0052",
+    "customer_id": "C002",
+    "amount": 121.23,
+    "direction": "CREDIT",
+    "ts": "2025-11-05T07:26:34.313069",
+    "payee_id": "PAYEE055",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000022",
+    "account_id": "A0050",
+    "customer_id": "C050",
+    "amount": 1327.38,
+    "direction": "CREDIT",
+    "ts": "2026-01-14T07:47:44.313069",
+    "payee_id": "PAYEE055",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000023",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 1103.26,
+    "direction": "CREDIT",
+    "ts": "2025-12-22T00:32:47.313069",
+    "payee_id": "PAYEE060",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000024",
+    "account_id": "A0023",
+    "customer_id": "C023",
+    "amount": 1930.47,
+    "direction": "DEBIT",
+    "ts": "2025-12-20T15:26:42.313069",
+    "payee_id": "PAYEE080",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000025",
+    "account_id": "A0005",
+    "customer_id": "C005",
+    "amount": 6091.93,
+    "direction": "DEBIT",
+    "ts": "2025-10-14T06:26:10.313069",
+    "payee_id": "PAYEE023",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000026",
+    "account_id": "A0103",
+    "customer_id": "C003",
+    "amount": 3090.49,
+    "direction": "CREDIT",
+    "ts": "2025-10-20T18:58:24.313069",
+    "payee_id": "PAYEE066",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000027",
+    "account_id": "A0077",
+    "customer_id": "C027",
+    "amount": 397.56,
+    "direction": "CREDIT",
+    "ts": "2025-11-22T16:07:33.313069",
+    "payee_id": "PAYEE078",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000028",
+    "account_id": "A0049",
+    "customer_id": "C049",
+    "amount": 6358.65,
+    "direction": "DEBIT",
+    "ts": "2025-09-20T19:13:13.313069",
+    "payee_id": "PAYEE077",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000029",
+    "account_id": "A0048",
+    "customer_id": "C048",
+    "amount": 477.29,
+    "direction": "DEBIT",
+    "ts": "2025-12-27T00:21:56.313069",
+    "payee_id": "PAYEE044",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000030",
+    "account_id": "A0083",
+    "customer_id": "C033",
+    "amount": 2041.76,
+    "direction": "CREDIT",
+    "ts": "2025-11-23T05:06:17.313069",
+    "payee_id": "PAYEE065",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000031",
+    "account_id": "A0027",
+    "customer_id": "C027",
+    "amount": 1611.51,
+    "direction": "CREDIT",
+    "ts": "2026-01-25T16:55:57.313069",
+    "payee_id": "PAYEE036",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000032",
+    "account_id": "A0101",
+    "customer_id": "C001",
+    "amount": 2961.34,
+    "direction": "DEBIT",
+    "ts": "2026-02-08T16:45:25.313069",
+    "payee_id": "PAYEE028",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000033",
+    "account_id": "A0099",
+    "customer_id": "C049",
+    "amount": 2162.62,
+    "direction": "CREDIT",
+    "ts": "2026-01-18T15:25:05.313069",
+    "payee_id": "PAYEE021",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000034",
+    "account_id": "A0008",
+    "customer_id": "C008",
+    "amount": 2913.4,
+    "direction": "DEBIT",
+    "ts": "2025-10-06T09:42:26.313069",
+    "payee_id": "PAYEE057",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000035",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 872.26,
+    "direction": "DEBIT",
+    "ts": "2026-01-02T22:59:02.313069",
+    "payee_id": "PAYEE024",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000036",
+    "account_id": "A0044",
+    "customer_id": "C044",
+    "amount": 213.77,
+    "direction": "CREDIT",
+    "ts": "2025-12-27T09:33:25.313069",
+    "payee_id": "PAYEE037",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000037",
+    "account_id": "A0078",
+    "customer_id": "C028",
+    "amount": 2451.18,
+    "direction": "CREDIT",
+    "ts": "2025-12-12T22:01:30.313069",
+    "payee_id": "PAYEE004",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000038",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 480.75,
+    "direction": "CREDIT",
+    "ts": "2025-11-03T21:23:53.313069",
+    "payee_id": "PAYEE063",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000039",
+    "account_id": "A0080",
+    "customer_id": "C030",
+    "amount": 1854.32,
+    "direction": "DEBIT",
+    "ts": "2025-12-04T02:21:45.313069",
+    "payee_id": "PAYEE018",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000040",
+    "account_id": "A0009",
+    "customer_id": "C009",
+    "amount": 3509.13,
+    "direction": "DEBIT",
+    "ts": "2026-02-13T22:55:38.313069",
+    "payee_id": "PAYEE041",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000041",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 833.28,
+    "direction": "CREDIT",
+    "ts": "2026-01-28T09:44:46.313069",
+    "payee_id": "PAYEE027",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000042",
+    "account_id": "A0002",
+    "customer_id": "C002",
+    "amount": 546.66,
+    "direction": "CREDIT",
+    "ts": "2026-01-04T14:32:11.313069",
+    "payee_id": "PAYEE005",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000043",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 113.99,
+    "direction": "DEBIT",
+    "ts": "2026-01-07T21:11:22.313069",
+    "payee_id": "PAYEE020",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000044",
+    "account_id": "A0088",
+    "customer_id": "C038",
+    "amount": 457.21,
+    "direction": "DEBIT",
+    "ts": "2025-10-02T04:21:08.313069",
+    "payee_id": "PAYEE076",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000045",
+    "account_id": "A0011",
+    "customer_id": "C011",
+    "amount": 559.83,
+    "direction": "DEBIT",
+    "ts": "2025-09-16T15:46:14.313069",
+    "payee_id": "PAYEE014",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000046",
+    "account_id": "A0051",
+    "customer_id": "C001",
+    "amount": 74.21,
+    "direction": "CREDIT",
+    "ts": "2026-02-07T15:01:49.313069",
+    "payee_id": "PAYEE005",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000047",
+    "account_id": "A0088",
+    "customer_id": "C038",
+    "amount": 1907.85,
+    "direction": "DEBIT",
+    "ts": "2025-12-13T01:50:01.313069",
+    "payee_id": "PAYEE028",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000048",
+    "account_id": "A0087",
+    "customer_id": "C037",
+    "amount": 3167.01,
+    "direction": "CREDIT",
+    "ts": "2026-02-07T11:46:22.313069",
+    "payee_id": "PAYEE068",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000049",
+    "account_id": "A0086",
+    "customer_id": "C036",
+    "amount": 4699.2,
+    "direction": "CREDIT",
+    "ts": "2026-01-03T11:20:24.313069",
+    "payee_id": "PAYEE043",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000050",
+    "account_id": "A0062",
+    "customer_id": "C012",
+    "amount": 315.37,
+    "direction": "DEBIT",
+    "ts": "2025-10-29T02:27:29.313069",
+    "payee_id": "PAYEE075",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000051",
+    "account_id": "A0042",
+    "customer_id": "C042",
+    "amount": 680.75,
+    "direction": "CREDIT",
+    "ts": "2026-02-24T20:37:38.313069",
+    "payee_id": "PAYEE054",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000052",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 4709.73,
+    "direction": "DEBIT",
+    "ts": "2025-11-23T19:57:56.313069",
+    "payee_id": "PAYEE075",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000053",
+    "account_id": "A0102",
+    "customer_id": "C002",
+    "amount": 2102.79,
+    "direction": "CREDIT",
+    "ts": "2025-10-23T13:20:34.313069",
+    "payee_id": "PAYEE027",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000054",
+    "account_id": "A0081",
+    "customer_id": "C031",
+    "amount": 174.58,
+    "direction": "CREDIT",
+    "ts": "2025-12-19T01:15:53.313069",
+    "payee_id": "PAYEE052",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000055",
+    "account_id": "A0091",
+    "customer_id": "C041",
+    "amount": 3524.82,
+    "direction": "DEBIT",
+    "ts": "2025-11-10T07:29:12.313069",
+    "payee_id": "PAYEE023",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000056",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 210.42,
+    "direction": "DEBIT",
+    "ts": "2026-03-02T07:25:58.313069",
+    "payee_id": "PAYEE064",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000057",
+    "account_id": "A0037",
+    "customer_id": "C037",
+    "amount": 638.56,
+    "direction": "DEBIT",
+    "ts": "2026-02-04T00:51:37.313069",
+    "payee_id": "PAYEE018",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000058",
+    "account_id": "A0014",
+    "customer_id": "C014",
+    "amount": 2612.04,
+    "direction": "DEBIT",
+    "ts": "2026-02-14T13:08:07.313069",
+    "payee_id": "PAYEE079",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000059",
+    "account_id": "A0100",
+    "customer_id": "C050",
+    "amount": 150.61,
+    "direction": "DEBIT",
+    "ts": "2026-01-10T01:49:11.313069",
+    "payee_id": "PAYEE054",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000060",
+    "account_id": "A0107",
+    "customer_id": "C007",
+    "amount": 1622.91,
+    "direction": "CREDIT",
+    "ts": "2025-12-04T00:26:50.313069",
+    "payee_id": "PAYEE025",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000061",
+    "account_id": "A0041",
+    "customer_id": "C041",
+    "amount": 3948.61,
+    "direction": "DEBIT",
+    "ts": "2025-10-17T00:51:12.313069",
+    "payee_id": "PAYEE047",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000062",
+    "account_id": "A0108",
+    "customer_id": "C008",
+    "amount": 496.32,
+    "direction": "CREDIT",
+    "ts": "2026-01-30T09:35:07.313069",
+    "payee_id": "PAYEE054",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000063",
+    "account_id": "A0054",
+    "customer_id": "C004",
+    "amount": 2541.81,
+    "direction": "DEBIT",
+    "ts": "2026-03-06T21:39:55.313069",
+    "payee_id": "PAYEE038",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000064",
+    "account_id": "A0090",
+    "customer_id": "C040",
+    "amount": 163.12,
+    "direction": "CREDIT",
+    "ts": "2025-10-05T16:18:00.313069",
+    "payee_id": "PAYEE039",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000065",
+    "account_id": "A0109",
+    "customer_id": "C009",
+    "amount": 212.08,
+    "direction": "DEBIT",
+    "ts": "2026-03-06T04:57:34.313069",
+    "payee_id": "PAYEE050",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000066",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 2303.28,
+    "direction": "DEBIT",
+    "ts": "2026-02-26T10:29:27.313069",
+    "payee_id": "PAYEE038",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000067",
+    "account_id": "A0068",
+    "customer_id": "C018",
+    "amount": 1047.47,
+    "direction": "DEBIT",
+    "ts": "2025-09-17T04:09:36.313069",
+    "payee_id": "PAYEE004",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000068",
+    "account_id": "A0017",
+    "customer_id": "C017",
+    "amount": 698.12,
+    "direction": "DEBIT",
+    "ts": "2025-11-21T06:57:29.313069",
+    "payee_id": "PAYEE064",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000069",
+    "account_id": "A0045",
+    "customer_id": "C045",
+    "amount": 464.47,
+    "direction": "CREDIT",
+    "ts": "2025-09-13T10:34:07.313069",
+    "payee_id": "PAYEE034",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000070",
+    "account_id": "A0107",
+    "customer_id": "C007",
+    "amount": 211.98,
+    "direction": "CREDIT",
+    "ts": "2026-03-03T04:56:06.313069",
+    "payee_id": "PAYEE057",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000071",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 8960.54,
+    "direction": "DEBIT",
+    "ts": "2025-10-04T00:52:30.313069",
+    "payee_id": "PAYEE015",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000072",
+    "account_id": "A0065",
+    "customer_id": "C015",
+    "amount": 150.51,
+    "direction": "DEBIT",
+    "ts": "2026-01-05T12:01:18.313069",
+    "payee_id": "PAYEE069",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000073",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 711.08,
+    "direction": "CREDIT",
+    "ts": "2025-09-13T14:50:44.313069",
+    "payee_id": "PAYEE002",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000074",
+    "account_id": "A0038",
+    "customer_id": "C038",
+    "amount": 1307.97,
+    "direction": "CREDIT",
+    "ts": "2025-09-19T03:06:19.313069",
+    "payee_id": "PAYEE035",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000075",
+    "account_id": "A0099",
+    "customer_id": "C049",
+    "amount": 15.15,
+    "direction": "DEBIT",
+    "ts": "2026-03-03T04:03:48.313069",
+    "payee_id": "PAYEE046",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000076",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 905.22,
+    "direction": "CREDIT",
+    "ts": "2025-10-25T12:09:54.313069",
+    "payee_id": "PAYEE046",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000077",
+    "account_id": "A0040",
+    "customer_id": "C040",
+    "amount": 256.81,
+    "direction": "DEBIT",
+    "ts": "2026-02-04T04:50:51.313069",
+    "payee_id": "PAYEE015",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000078",
+    "account_id": "A0112",
+    "customer_id": "C012",
+    "amount": 2016.63,
+    "direction": "CREDIT",
+    "ts": "2025-10-23T07:13:46.313069",
+    "payee_id": "PAYEE042",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000079",
+    "account_id": "A0081",
+    "customer_id": "C031",
+    "amount": 2284.02,
+    "direction": "CREDIT",
+    "ts": "2025-10-07T14:44:21.313069",
+    "payee_id": "PAYEE072",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000080",
+    "account_id": "A0095",
+    "customer_id": "C045",
+    "amount": 425.11,
+    "direction": "CREDIT",
+    "ts": "2025-11-06T09:12:33.313069",
+    "payee_id": "PAYEE039",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000081",
+    "account_id": "A0102",
+    "customer_id": "C002",
+    "amount": 185.22,
+    "direction": "CREDIT",
+    "ts": "2025-12-04T02:31:53.313069",
+    "payee_id": "PAYEE040",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000082",
+    "account_id": "A0109",
+    "customer_id": "C009",
+    "amount": 1063.57,
+    "direction": "DEBIT",
+    "ts": "2025-10-27T02:17:10.313069",
+    "payee_id": "PAYEE032",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000083",
+    "account_id": "A0104",
+    "customer_id": "C004",
+    "amount": 767.45,
+    "direction": "DEBIT",
+    "ts": "2025-09-22T22:56:13.313069",
+    "payee_id": "PAYEE030",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000084",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 1612.64,
+    "direction": "CREDIT",
+    "ts": "2026-02-01T13:53:45.313069",
+    "payee_id": "PAYEE010",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000085",
+    "account_id": "A0049",
+    "customer_id": "C049",
+    "amount": 377.47,
+    "direction": "CREDIT",
+    "ts": "2025-10-30T21:12:27.313069",
+    "payee_id": "PAYEE027",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000086",
+    "account_id": "A0055",
+    "customer_id": "C005",
+    "amount": 4426.79,
+    "direction": "CREDIT",
+    "ts": "2025-12-31T11:13:00.313069",
+    "payee_id": "PAYEE004",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000087",
+    "account_id": "A0002",
+    "customer_id": "C002",
+    "amount": 2110.97,
+    "direction": "CREDIT",
+    "ts": "2026-03-02T22:58:59.313069",
+    "payee_id": "PAYEE049",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000088",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 396.2,
+    "direction": "CREDIT",
+    "ts": "2026-03-13T06:41:52.313069",
+    "payee_id": "PAYEE060",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000089",
+    "account_id": "A0056",
+    "customer_id": "C006",
+    "amount": 574.09,
+    "direction": "DEBIT",
+    "ts": "2026-02-10T23:37:51.313069",
+    "payee_id": "PAYEE005",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000090",
+    "account_id": "A0056",
+    "customer_id": "C006",
+    "amount": 1731.55,
+    "direction": "CREDIT",
+    "ts": "2025-11-10T20:13:21.313069",
+    "payee_id": "PAYEE012",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000091",
+    "account_id": "A0093",
+    "customer_id": "C043",
+    "amount": 2828.68,
+    "direction": "CREDIT",
+    "ts": "2025-11-10T04:19:21.313069",
+    "payee_id": "PAYEE022",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000092",
+    "account_id": "A0003",
+    "customer_id": "C003",
+    "amount": 1148.9,
+    "direction": "DEBIT",
+    "ts": "2025-10-22T21:46:46.313069",
+    "payee_id": "PAYEE034",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000093",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 1698.3,
+    "direction": "CREDIT",
+    "ts": "2026-01-01T05:43:42.313069",
+    "payee_id": "PAYEE034",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000094",
+    "account_id": "A0002",
+    "customer_id": "C002",
+    "amount": 1448.58,
+    "direction": "CREDIT",
+    "ts": "2025-10-22T01:02:17.313069",
+    "payee_id": "PAYEE016",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000095",
+    "account_id": "A0020",
+    "customer_id": "C020",
+    "amount": 870.2,
+    "direction": "CREDIT",
+    "ts": "2026-02-21T04:51:30.313069",
+    "payee_id": "PAYEE050",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000096",
+    "account_id": "A0026",
+    "customer_id": "C026",
+    "amount": 8031.12,
+    "direction": "DEBIT",
+    "ts": "2025-12-12T11:26:24.313069",
+    "payee_id": "PAYEE070",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000097",
+    "account_id": "A0118",
+    "customer_id": "C018",
+    "amount": 4027.29,
+    "direction": "CREDIT",
+    "ts": "2026-02-18T08:32:52.313069",
+    "payee_id": "PAYEE056",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000098",
+    "account_id": "A0083",
+    "customer_id": "C033",
+    "amount": 4503.9,
+    "direction": "CREDIT",
+    "ts": "2026-02-18T23:47:17.313069",
+    "payee_id": "PAYEE064",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000099",
+    "account_id": "A0036",
+    "customer_id": "C036",
+    "amount": 2065.58,
+    "direction": "CREDIT",
+    "ts": "2026-01-15T00:45:21.313069",
+    "payee_id": "PAYEE057",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000100",
+    "account_id": "A0044",
+    "customer_id": "C044",
+    "amount": 1193.43,
+    "direction": "DEBIT",
+    "ts": "2026-01-10T21:46:59.313069",
+    "payee_id": "PAYEE015",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000101",
+    "account_id": "A0050",
+    "customer_id": "C050",
+    "amount": 1107.59,
+    "direction": "DEBIT",
+    "ts": "2026-01-05T13:50:38.313069",
+    "payee_id": "PAYEE045",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000102",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 1815.01,
+    "direction": "DEBIT",
+    "ts": "2026-02-02T03:28:38.313069",
+    "payee_id": "PAYEE013",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000103",
+    "account_id": "A0058",
+    "customer_id": "C008",
+    "amount": 137.97,
+    "direction": "DEBIT",
+    "ts": "2025-11-16T18:14:13.313069",
+    "payee_id": "PAYEE009",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000104",
+    "account_id": "A0006",
+    "customer_id": "C006",
+    "amount": 1824.28,
+    "direction": "DEBIT",
+    "ts": "2025-11-30T15:14:35.313069",
+    "payee_id": "PAYEE006",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000105",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 1254.47,
+    "direction": "DEBIT",
+    "ts": "2026-02-21T21:53:35.313069",
+    "payee_id": "PAYEE049",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000106",
+    "account_id": "A0007",
+    "customer_id": "C007",
+    "amount": 406.32,
+    "direction": "DEBIT",
+    "ts": "2026-01-22T07:44:22.313069",
+    "payee_id": "PAYEE025",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000107",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 1545.19,
+    "direction": "CREDIT",
+    "ts": "2025-11-30T01:03:14.313069",
+    "payee_id": "PAYEE007",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000108",
+    "account_id": "A0019",
+    "customer_id": "C019",
+    "amount": 6776.68,
+    "direction": "DEBIT",
+    "ts": "2025-11-08T02:08:18.313069",
+    "payee_id": "PAYEE044",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000109",
+    "account_id": "A0104",
+    "customer_id": "C004",
+    "amount": 293.39,
+    "direction": "CREDIT",
+    "ts": "2025-11-05T07:46:38.313069",
+    "payee_id": "PAYEE066",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000110",
+    "account_id": "A0098",
+    "customer_id": "C048",
+    "amount": 933.7,
+    "direction": "DEBIT",
+    "ts": "2026-01-05T14:45:20.313069",
+    "payee_id": "PAYEE056",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000111",
+    "account_id": "A0080",
+    "customer_id": "C030",
+    "amount": 2063.39,
+    "direction": "CREDIT",
+    "ts": "2026-02-10T14:12:47.313069",
+    "payee_id": "PAYEE011",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000112",
+    "account_id": "A0015",
+    "customer_id": "C015",
+    "amount": 662.83,
+    "direction": "CREDIT",
+    "ts": "2025-10-19T18:31:02.313069",
+    "payee_id": "PAYEE069",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000113",
+    "account_id": "A0034",
+    "customer_id": "C034",
+    "amount": 1113.52,
+    "direction": "DEBIT",
+    "ts": "2026-02-24T09:46:15.313069",
+    "payee_id": "PAYEE014",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000114",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 999.61,
+    "direction": "CREDIT",
+    "ts": "2026-02-09T15:05:36.313069",
+    "payee_id": "PAYEE046",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000115",
+    "account_id": "A0008",
+    "customer_id": "C008",
+    "amount": 4263.83,
+    "direction": "DEBIT",
+    "ts": "2026-02-08T23:09:02.313069",
+    "payee_id": "PAYEE006",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000116",
+    "account_id": "A0082",
+    "customer_id": "C032",
+    "amount": 591.28,
+    "direction": "DEBIT",
+    "ts": "2025-11-30T02:45:20.313069",
+    "payee_id": "PAYEE027",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000117",
+    "account_id": "A0002",
+    "customer_id": "C002",
+    "amount": 47.24,
+    "direction": "DEBIT",
+    "ts": "2025-11-06T09:09:10.313069",
+    "payee_id": "PAYEE065",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000118",
+    "account_id": "A0055",
+    "customer_id": "C005",
+    "amount": 348.4,
+    "direction": "DEBIT",
+    "ts": "2025-12-15T15:22:47.313069",
+    "payee_id": "PAYEE008",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000119",
+    "account_id": "A0052",
+    "customer_id": "C002",
+    "amount": 2599.41,
+    "direction": "DEBIT",
+    "ts": "2025-12-18T00:52:39.313069",
+    "payee_id": "PAYEE031",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000120",
+    "account_id": "A0077",
+    "customer_id": "C027",
+    "amount": 284.34,
+    "direction": "CREDIT",
+    "ts": "2025-09-28T21:07:48.313069",
+    "payee_id": "PAYEE070",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000121",
+    "account_id": "A0041",
+    "customer_id": "C041",
+    "amount": 869.75,
+    "direction": "DEBIT",
+    "ts": "2025-10-07T22:01:01.313069",
+    "payee_id": "PAYEE001",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000122",
+    "account_id": "A0111",
+    "customer_id": "C011",
+    "amount": 2097.64,
+    "direction": "CREDIT",
+    "ts": "2026-02-04T08:10:22.313069",
+    "payee_id": "PAYEE065",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000123",
+    "account_id": "A0044",
+    "customer_id": "C044",
+    "amount": 1399.44,
+    "direction": "CREDIT",
+    "ts": "2025-10-25T10:53:06.313069",
+    "payee_id": "PAYEE038",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000124",
+    "account_id": "A0048",
+    "customer_id": "C048",
+    "amount": 3834.55,
+    "direction": "DEBIT",
+    "ts": "2025-12-20T07:23:19.313069",
+    "payee_id": "PAYEE007",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000125",
+    "account_id": "A0080",
+    "customer_id": "C030",
+    "amount": 1172.33,
+    "direction": "DEBIT",
+    "ts": "2025-09-20T02:48:08.313069",
+    "payee_id": "PAYEE041",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000126",
+    "account_id": "A0065",
+    "customer_id": "C015",
+    "amount": 2758.6,
+    "direction": "CREDIT",
+    "ts": "2025-10-13T23:03:06.313069",
+    "payee_id": "PAYEE010",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000127",
+    "account_id": "A0120",
+    "customer_id": "C020",
+    "amount": 185.89,
+    "direction": "DEBIT",
+    "ts": "2026-02-03T21:00:16.313069",
+    "payee_id": "PAYEE034",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000128",
+    "account_id": "A0088",
+    "customer_id": "C038",
+    "amount": 4691.72,
+    "direction": "CREDIT",
+    "ts": "2025-10-12T02:33:13.313069",
+    "payee_id": "PAYEE054",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000129",
+    "account_id": "A0071",
+    "customer_id": "C021",
+    "amount": 1098.73,
+    "direction": "CREDIT",
+    "ts": "2025-10-07T15:29:56.313069",
+    "payee_id": "PAYEE001",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000130",
+    "account_id": "A0019",
+    "customer_id": "C019",
+    "amount": 571.61,
+    "direction": "DEBIT",
+    "ts": "2025-11-10T07:15:20.313069",
+    "payee_id": "PAYEE007",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000131",
+    "account_id": "A0010",
+    "customer_id": "C010",
+    "amount": 975.44,
+    "direction": "CREDIT",
+    "ts": "2025-12-13T11:07:18.313069",
+    "payee_id": "PAYEE058",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000132",
+    "account_id": "A0061",
+    "customer_id": "C011",
+    "amount": 3630.8,
+    "direction": "DEBIT",
+    "ts": "2025-12-09T16:20:09.313069",
+    "payee_id": "PAYEE073",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000133",
+    "account_id": "A0110",
+    "customer_id": "C010",
+    "amount": 731.16,
+    "direction": "DEBIT",
+    "ts": "2026-01-12T08:45:19.313069",
+    "payee_id": "PAYEE021",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000134",
+    "account_id": "A0076",
+    "customer_id": "C026",
+    "amount": 30.71,
+    "direction": "DEBIT",
+    "ts": "2025-11-24T17:32:47.313069",
+    "payee_id": "PAYEE063",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000135",
+    "account_id": "A0083",
+    "customer_id": "C033",
+    "amount": 852.97,
+    "direction": "CREDIT",
+    "ts": "2026-02-03T03:49:53.313069",
+    "payee_id": "PAYEE050",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000136",
+    "account_id": "A0044",
+    "customer_id": "C044",
+    "amount": 1227.3,
+    "direction": "CREDIT",
+    "ts": "2025-11-18T02:15:50.313069",
+    "payee_id": "PAYEE053",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000137",
+    "account_id": "A0118",
+    "customer_id": "C018",
+    "amount": 2056.53,
+    "direction": "DEBIT",
+    "ts": "2025-12-10T11:04:38.313069",
+    "payee_id": "PAYEE003",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000138",
+    "account_id": "A0051",
+    "customer_id": "C001",
+    "amount": 1472.16,
+    "direction": "DEBIT",
+    "ts": "2025-11-02T22:54:23.313069",
+    "payee_id": "PAYEE015",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000139",
+    "account_id": "A0073",
+    "customer_id": "C023",
+    "amount": 759.64,
+    "direction": "CREDIT",
+    "ts": "2026-01-28T00:40:41.313069",
+    "payee_id": "PAYEE017",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000140",
+    "account_id": "A0098",
+    "customer_id": "C048",
+    "amount": 4135.06,
+    "direction": "DEBIT",
+    "ts": "2025-11-23T08:55:40.313069",
+    "payee_id": "PAYEE052",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000141",
+    "account_id": "A0030",
+    "customer_id": "C030",
+    "amount": 1482.66,
+    "direction": "CREDIT",
+    "ts": "2026-01-24T20:48:54.313069",
+    "payee_id": "PAYEE035",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000142",
+    "account_id": "A0002",
+    "customer_id": "C002",
+    "amount": 597.54,
+    "direction": "DEBIT",
+    "ts": "2026-02-06T20:26:17.313069",
+    "payee_id": "PAYEE017",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000143",
+    "account_id": "A0038",
+    "customer_id": "C038",
+    "amount": 274.58,
+    "direction": "DEBIT",
+    "ts": "2025-11-26T07:16:11.313069",
+    "payee_id": "PAYEE008",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000144",
+    "account_id": "A0059",
+    "customer_id": "C009",
+    "amount": 1796.44,
+    "direction": "DEBIT",
+    "ts": "2025-10-23T20:15:03.313069",
+    "payee_id": "PAYEE066",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000145",
+    "account_id": "A0078",
+    "customer_id": "C028",
+    "amount": 1036.01,
+    "direction": "DEBIT",
+    "ts": "2026-02-17T15:39:21.313069",
+    "payee_id": "PAYEE014",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000146",
+    "account_id": "A0022",
+    "customer_id": "C022",
+    "amount": 1364.72,
+    "direction": "CREDIT",
+    "ts": "2025-12-22T03:26:35.313069",
+    "payee_id": "PAYEE037",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000147",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 428.47,
+    "direction": "DEBIT",
+    "ts": "2025-11-12T07:55:18.313069",
+    "payee_id": "PAYEE024",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000148",
+    "account_id": "A0104",
+    "customer_id": "C004",
+    "amount": 46.07,
+    "direction": "DEBIT",
+    "ts": "2025-11-11T09:56:57.313069",
+    "payee_id": "PAYEE072",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000149",
+    "account_id": "A0023",
+    "customer_id": "C023",
+    "amount": 1199.16,
+    "direction": "CREDIT",
+    "ts": "2025-10-12T15:31:19.313069",
+    "payee_id": "PAYEE033",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000150",
+    "account_id": "A0078",
+    "customer_id": "C028",
+    "amount": 112.03,
+    "direction": "DEBIT",
+    "ts": "2025-09-24T05:45:06.313069",
+    "payee_id": "PAYEE049",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000151",
+    "account_id": "A0055",
+    "customer_id": "C005",
+    "amount": 1278.38,
+    "direction": "DEBIT",
+    "ts": "2025-12-02T20:15:34.313069",
+    "payee_id": "PAYEE077",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000152",
+    "account_id": "A0081",
+    "customer_id": "C031",
+    "amount": 911.79,
+    "direction": "DEBIT",
+    "ts": "2026-02-25T15:02:35.313069",
+    "payee_id": "PAYEE033",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000153",
+    "account_id": "A0068",
+    "customer_id": "C018",
+    "amount": 216.76,
+    "direction": "DEBIT",
+    "ts": "2025-09-15T00:35:33.313069",
+    "payee_id": "PAYEE006",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000154",
+    "account_id": "A0105",
+    "customer_id": "C005",
+    "amount": 363.31,
+    "direction": "DEBIT",
+    "ts": "2025-10-30T04:20:44.313069",
+    "payee_id": "PAYEE009",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000155",
+    "account_id": "A0118",
+    "customer_id": "C018",
+    "amount": 499.81,
+    "direction": "CREDIT",
+    "ts": "2026-02-14T10:27:46.313069",
+    "payee_id": "PAYEE024",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000156",
+    "account_id": "A0105",
+    "customer_id": "C005",
+    "amount": 135.86,
+    "direction": "CREDIT",
+    "ts": "2025-10-26T01:12:18.313069",
+    "payee_id": "PAYEE028",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000157",
+    "account_id": "A0025",
+    "customer_id": "C025",
+    "amount": 3256.34,
+    "direction": "DEBIT",
+    "ts": "2025-11-20T16:29:25.313069",
+    "payee_id": "PAYEE064",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000158",
+    "account_id": "A0054",
+    "customer_id": "C004",
+    "amount": 1737.33,
+    "direction": "DEBIT",
+    "ts": "2025-10-29T07:02:37.313069",
+    "payee_id": "PAYEE009",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000159",
+    "account_id": "A0098",
+    "customer_id": "C048",
+    "amount": 185.92,
+    "direction": "CREDIT",
+    "ts": "2026-03-01T13:40:43.313069",
+    "payee_id": "PAYEE064",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000160",
+    "account_id": "A0016",
+    "customer_id": "C016",
+    "amount": 575.09,
+    "direction": "CREDIT",
+    "ts": "2026-03-08T02:41:13.313069",
+    "payee_id": "PAYEE072",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000161",
+    "account_id": "A0020",
+    "customer_id": "C020",
+    "amount": 1803.45,
+    "direction": "CREDIT",
+    "ts": "2025-12-15T20:23:19.313069",
+    "payee_id": "PAYEE015",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000162",
+    "account_id": "A0036",
+    "customer_id": "C036",
+    "amount": 3213.69,
+    "direction": "CREDIT",
+    "ts": "2025-10-13T20:51:59.313069",
+    "payee_id": "PAYEE077",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000163",
+    "account_id": "A0091",
+    "customer_id": "C041",
+    "amount": 1314.79,
+    "direction": "CREDIT",
+    "ts": "2026-03-02T05:01:34.313069",
+    "payee_id": "PAYEE062",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000164",
+    "account_id": "A0099",
+    "customer_id": "C049",
+    "amount": 3342.38,
+    "direction": "DEBIT",
+    "ts": "2025-10-21T21:58:01.313069",
+    "payee_id": "PAYEE043",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000165",
+    "account_id": "A0031",
+    "customer_id": "C031",
+    "amount": 136.98,
+    "direction": "DEBIT",
+    "ts": "2025-10-21T13:59:59.313069",
+    "payee_id": "PAYEE017",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000166",
+    "account_id": "A0002",
+    "customer_id": "C002",
+    "amount": 7748.28,
+    "direction": "DEBIT",
+    "ts": "2026-01-18T20:05:42.313069",
+    "payee_id": "PAYEE038",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000167",
+    "account_id": "A0065",
+    "customer_id": "C015",
+    "amount": 895.0,
+    "direction": "CREDIT",
+    "ts": "2025-10-02T20:38:50.313069",
+    "payee_id": "PAYEE005",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000168",
+    "account_id": "A0037",
+    "customer_id": "C037",
+    "amount": 1120.37,
+    "direction": "CREDIT",
+    "ts": "2026-01-18T22:07:38.313069",
+    "payee_id": "PAYEE025",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000169",
+    "account_id": "A0118",
+    "customer_id": "C018",
+    "amount": 2937.03,
+    "direction": "DEBIT",
+    "ts": "2026-01-25T17:58:49.313069",
+    "payee_id": "PAYEE008",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000170",
+    "account_id": "A0072",
+    "customer_id": "C022",
+    "amount": 762.26,
+    "direction": "CREDIT",
+    "ts": "2025-09-28T01:11:27.313069",
+    "payee_id": "PAYEE005",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000171",
+    "account_id": "A0078",
+    "customer_id": "C028",
+    "amount": 1860.64,
+    "direction": "CREDIT",
+    "ts": "2025-09-28T17:15:58.313069",
+    "payee_id": "PAYEE046",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000172",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 3907.54,
+    "direction": "CREDIT",
+    "ts": "2025-11-26T00:43:51.313069",
+    "payee_id": "PAYEE015",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000173",
+    "account_id": "A0049",
+    "customer_id": "C049",
+    "amount": 146.59,
+    "direction": "DEBIT",
+    "ts": "2025-10-19T17:55:09.313069",
+    "payee_id": "PAYEE076",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000174",
+    "account_id": "A0008",
+    "customer_id": "C008",
+    "amount": 1347.27,
+    "direction": "DEBIT",
+    "ts": "2026-02-08T01:49:24.313069",
+    "payee_id": "PAYEE072",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000175",
+    "account_id": "A0081",
+    "customer_id": "C031",
+    "amount": 1215.05,
+    "direction": "CREDIT",
+    "ts": "2026-02-08T10:04:50.313069",
+    "payee_id": "PAYEE034",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000176",
+    "account_id": "A0056",
+    "customer_id": "C006",
+    "amount": 527.24,
+    "direction": "DEBIT",
+    "ts": "2025-12-18T13:05:10.313069",
+    "payee_id": "PAYEE030",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000177",
+    "account_id": "A0026",
+    "customer_id": "C026",
+    "amount": 808.87,
+    "direction": "CREDIT",
+    "ts": "2025-11-10T22:13:56.313069",
+    "payee_id": "PAYEE071",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000178",
+    "account_id": "A0005",
+    "customer_id": "C005",
+    "amount": 1451.09,
+    "direction": "CREDIT",
+    "ts": "2025-09-16T03:15:46.313069",
+    "payee_id": "PAYEE036",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000179",
+    "account_id": "A0060",
+    "customer_id": "C010",
+    "amount": 2562.65,
+    "direction": "CREDIT",
+    "ts": "2026-03-12T08:35:08.313069",
+    "payee_id": "PAYEE007",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000180",
+    "account_id": "A0117",
+    "customer_id": "C017",
+    "amount": 1388.21,
+    "direction": "DEBIT",
+    "ts": "2026-02-26T23:33:46.313069",
+    "payee_id": "PAYEE056",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000181",
+    "account_id": "A0109",
+    "customer_id": "C009",
+    "amount": 110.55,
+    "direction": "DEBIT",
+    "ts": "2025-12-12T06:29:29.313069",
+    "payee_id": "PAYEE063",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000182",
+    "account_id": "A0099",
+    "customer_id": "C049",
+    "amount": 4308.82,
+    "direction": "CREDIT",
+    "ts": "2025-12-25T14:19:33.313069",
+    "payee_id": "PAYEE055",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000183",
+    "account_id": "A0062",
+    "customer_id": "C012",
+    "amount": 96.54,
+    "direction": "CREDIT",
+    "ts": "2026-02-19T13:24:15.313069",
+    "payee_id": "PAYEE048",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000184",
+    "account_id": "A0038",
+    "customer_id": "C038",
+    "amount": 2033.44,
+    "direction": "CREDIT",
+    "ts": "2026-02-16T02:52:38.313069",
+    "payee_id": "PAYEE064",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000185",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 685.85,
+    "direction": "DEBIT",
+    "ts": "2025-12-28T04:47:57.313069",
+    "payee_id": "PAYEE030",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000186",
+    "account_id": "A0011",
+    "customer_id": "C011",
+    "amount": 479.85,
+    "direction": "CREDIT",
+    "ts": "2026-02-24T21:37:53.313069",
+    "payee_id": "PAYEE038",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000187",
+    "account_id": "A0107",
+    "customer_id": "C007",
+    "amount": 757.98,
+    "direction": "CREDIT",
+    "ts": "2025-11-04T19:39:52.313069",
+    "payee_id": "PAYEE046",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000188",
+    "account_id": "A0002",
+    "customer_id": "C002",
+    "amount": 2585.85,
+    "direction": "CREDIT",
+    "ts": "2025-12-21T13:53:09.313069",
+    "payee_id": "PAYEE062",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000189",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 1517.55,
+    "direction": "CREDIT",
+    "ts": "2025-09-13T11:59:29.313069",
+    "payee_id": "PAYEE022",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000190",
+    "account_id": "A0049",
+    "customer_id": "C049",
+    "amount": 2112.55,
+    "direction": "DEBIT",
+    "ts": "2025-11-13T05:03:33.313069",
+    "payee_id": "PAYEE045",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000191",
+    "account_id": "A0031",
+    "customer_id": "C031",
+    "amount": 1223.84,
+    "direction": "CREDIT",
+    "ts": "2025-12-25T04:01:31.313069",
+    "payee_id": "PAYEE049",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000192",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 532.72,
+    "direction": "CREDIT",
+    "ts": "2026-01-09T23:18:34.313069",
+    "payee_id": "PAYEE060",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000193",
+    "account_id": "A0036",
+    "customer_id": "C036",
+    "amount": 5188.88,
+    "direction": "CREDIT",
+    "ts": "2026-01-24T15:51:13.313069",
+    "payee_id": "PAYEE067",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000194",
+    "account_id": "A0085",
+    "customer_id": "C035",
+    "amount": 123.7,
+    "direction": "DEBIT",
+    "ts": "2025-10-04T15:56:23.313069",
+    "payee_id": "PAYEE021",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000195",
+    "account_id": "A0083",
+    "customer_id": "C033",
+    "amount": 190.01,
+    "direction": "DEBIT",
+    "ts": "2025-11-13T16:20:25.313069",
+    "payee_id": "PAYEE040",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000196",
+    "account_id": "A0114",
+    "customer_id": "C014",
+    "amount": 95.05,
+    "direction": "CREDIT",
+    "ts": "2025-11-26T06:05:53.313069",
+    "payee_id": "PAYEE071",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000197",
+    "account_id": "A0027",
+    "customer_id": "C027",
+    "amount": 125.6,
+    "direction": "DEBIT",
+    "ts": "2026-02-24T17:34:44.313069",
+    "payee_id": "PAYEE059",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000198",
+    "account_id": "A0038",
+    "customer_id": "C038",
+    "amount": 1688.05,
+    "direction": "CREDIT",
+    "ts": "2025-12-14T19:31:19.313069",
+    "payee_id": "PAYEE060",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000199",
+    "account_id": "A0114",
+    "customer_id": "C014",
+    "amount": 3102.98,
+    "direction": "CREDIT",
+    "ts": "2026-03-09T22:33:31.313069",
+    "payee_id": "PAYEE043",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000200",
+    "account_id": "A0066",
+    "customer_id": "C016",
+    "amount": 118924.21,
+    "direction": "DEBIT",
+    "ts": "2026-02-04T17:49:25.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000201",
+    "account_id": "A0045",
+    "customer_id": "C045",
+    "amount": 123309.35,
+    "direction": "DEBIT",
+    "ts": "2025-10-24T22:59:51.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000202",
+    "account_id": "A0032",
+    "customer_id": "C032",
+    "amount": 102627.81,
+    "direction": "DEBIT",
+    "ts": "2026-01-06T05:53:25.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000203",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 114883.97,
+    "direction": "DEBIT",
+    "ts": "2026-01-01T01:46:28.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000204",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 120633.76,
+    "direction": "DEBIT",
+    "ts": "2025-09-22T19:06:20.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000205",
+    "account_id": "A0100",
+    "customer_id": "C050",
+    "amount": 97559.4,
+    "direction": "DEBIT",
+    "ts": "2026-02-03T10:53:00.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000206",
+    "account_id": "A0082",
+    "customer_id": "C032",
+    "amount": 109436.03,
+    "direction": "DEBIT",
+    "ts": "2025-11-11T07:35:12.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000207",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 102223.8,
+    "direction": "DEBIT",
+    "ts": "2026-01-14T10:49:42.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000208",
+    "account_id": "A0004",
+    "customer_id": "C004",
+    "amount": 108740.18,
+    "direction": "DEBIT",
+    "ts": "2025-12-24T19:28:03.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000209",
+    "account_id": "A0008",
+    "customer_id": "C008",
+    "amount": 106098.61,
+    "direction": "DEBIT",
+    "ts": "2026-02-01T09:43:07.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000210",
+    "account_id": "A0042",
+    "customer_id": "C042",
+    "amount": 107445.68,
+    "direction": "DEBIT",
+    "ts": "2025-09-18T08:31:07.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000211",
+    "account_id": "A0059",
+    "customer_id": "C009",
+    "amount": 115256.68,
+    "direction": "DEBIT",
+    "ts": "2025-12-23T09:48:19.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000212",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 121094.15,
+    "direction": "DEBIT",
+    "ts": "2025-10-06T08:50:07.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000213",
+    "account_id": "A0009",
+    "customer_id": "C009",
+    "amount": 118943.62,
+    "direction": "DEBIT",
+    "ts": "2025-09-26T21:00:51.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000214",
+    "account_id": "A0074",
+    "customer_id": "C024",
+    "amount": 123086.7,
+    "direction": "DEBIT",
+    "ts": "2026-02-16T20:48:09.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000215",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 99295.09,
+    "direction": "DEBIT",
+    "ts": "2025-11-06T16:43:45.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000216",
+    "account_id": "A0052",
+    "customer_id": "C002",
+    "amount": 110461.19,
+    "direction": "DEBIT",
+    "ts": "2026-01-06T21:47:48.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000217",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 118720.7,
+    "direction": "DEBIT",
+    "ts": "2026-01-26T20:28:53.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000218",
+    "account_id": "A0075",
+    "customer_id": "C025",
+    "amount": 112063.86,
+    "direction": "DEBIT",
+    "ts": "2026-01-20T18:08:43.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000219",
+    "account_id": "A0005",
+    "customer_id": "C005",
+    "amount": 116190.02,
+    "direction": "DEBIT",
+    "ts": "2025-10-05T06:46:15.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000220",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 101053.37,
+    "direction": "DEBIT",
+    "ts": "2026-03-10T01:00:27.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000221",
+    "account_id": "A0018",
+    "customer_id": "C018",
+    "amount": 112186.76,
+    "direction": "DEBIT",
+    "ts": "2026-01-03T04:55:44.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000222",
+    "account_id": "A0021",
+    "customer_id": "C021",
+    "amount": 107382.54,
+    "direction": "DEBIT",
+    "ts": "2025-11-01T03:55:42.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000223",
+    "account_id": "A0104",
+    "customer_id": "C004",
+    "amount": 99917.97,
+    "direction": "DEBIT",
+    "ts": "2026-01-07T16:05:53.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000224",
+    "account_id": "A0025",
+    "customer_id": "C025",
+    "amount": 112053.81,
+    "direction": "DEBIT",
+    "ts": "2026-01-19T02:59:04.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000225",
+    "account_id": "A0063",
+    "customer_id": "C013",
+    "amount": 101135.41,
+    "direction": "DEBIT",
+    "ts": "2026-01-28T23:32:42.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000226",
+    "account_id": "A0066",
+    "customer_id": "C016",
+    "amount": 119067.25,
+    "direction": "DEBIT",
+    "ts": "2026-01-22T12:18:09.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000227",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 107240.75,
+    "direction": "DEBIT",
+    "ts": "2025-12-25T07:56:20.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000228",
+    "account_id": "A0064",
+    "customer_id": "C014",
+    "amount": 115478.63,
+    "direction": "DEBIT",
+    "ts": "2025-11-12T03:02:19.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000229",
+    "account_id": "A0067",
+    "customer_id": "C017",
+    "amount": 123434.45,
+    "direction": "DEBIT",
+    "ts": "2025-12-13T14:50:48.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000230",
+    "account_id": "A0041",
+    "customer_id": "C041",
+    "amount": 102637.23,
+    "direction": "DEBIT",
+    "ts": "2025-10-02T12:05:55.313069",
+    "payee_id": "PAYEE_SUSPICIOUS",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000231",
+    "account_id": "A0086",
+    "customer_id": "C036",
+    "amount": 1205.17,
+    "direction": "DEBIT",
+    "ts": "2025-12-07T21:07:53.313069",
+    "payee_id": "PAYEE007",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000232",
+    "account_id": "A0006",
+    "customer_id": "C006",
+    "amount": 2320.41,
+    "direction": "CREDIT",
+    "ts": "2025-12-04T17:36:22.313069",
+    "payee_id": "PAYEE022",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000233",
+    "account_id": "A0035",
+    "customer_id": "C035",
+    "amount": 1172.2,
+    "direction": "DEBIT",
+    "ts": "2026-02-04T23:11:32.313069",
+    "payee_id": "PAYEE030",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000234",
+    "account_id": "A0120",
+    "customer_id": "C020",
+    "amount": 2064.86,
+    "direction": "DEBIT",
+    "ts": "2025-10-05T00:01:54.313069",
+    "payee_id": "PAYEE039",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000235",
+    "account_id": "A0055",
+    "customer_id": "C005",
+    "amount": 974.02,
+    "direction": "CREDIT",
+    "ts": "2026-01-12T17:26:44.313069",
+    "payee_id": "PAYEE029",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000236",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 201.74,
+    "direction": "DEBIT",
+    "ts": "2025-10-30T13:52:27.313069",
+    "payee_id": "PAYEE069",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000237",
+    "account_id": "A0044",
+    "customer_id": "C044",
+    "amount": 6631.6,
+    "direction": "CREDIT",
+    "ts": "2026-02-18T07:42:18.313069",
+    "payee_id": "PAYEE041",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000238",
+    "account_id": "A0077",
+    "customer_id": "C027",
+    "amount": 2735.33,
+    "direction": "DEBIT",
+    "ts": "2025-11-09T21:34:41.313069",
+    "payee_id": "PAYEE067",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000239",
+    "account_id": "A0069",
+    "customer_id": "C019",
+    "amount": 2088.18,
+    "direction": "CREDIT",
+    "ts": "2025-10-17T20:53:34.313069",
+    "payee_id": "PAYEE029",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000240",
+    "account_id": "A0060",
+    "customer_id": "C010",
+    "amount": 251.5,
+    "direction": "DEBIT",
+    "ts": "2025-10-02T12:57:28.313069",
+    "payee_id": "PAYEE071",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000241",
+    "account_id": "A0005",
+    "customer_id": "C005",
+    "amount": 2059.09,
+    "direction": "DEBIT",
+    "ts": "2026-02-28T07:56:26.313069",
+    "payee_id": "PAYEE018",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000242",
+    "account_id": "A0097",
+    "customer_id": "C047",
+    "amount": 966.94,
+    "direction": "DEBIT",
+    "ts": "2025-09-27T16:01:02.313069",
+    "payee_id": "PAYEE055",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000243",
+    "account_id": "A0116",
+    "customer_id": "C016",
+    "amount": 763.9,
+    "direction": "DEBIT",
+    "ts": "2025-10-07T01:54:16.313069",
+    "payee_id": "PAYEE010",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000244",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 18.92,
+    "direction": "CREDIT",
+    "ts": "2025-12-21T06:13:26.313069",
+    "payee_id": "PAYEE016",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000245",
+    "account_id": "A0045",
+    "customer_id": "C045",
+    "amount": 70.48,
+    "direction": "CREDIT",
+    "ts": "2026-01-18T16:10:28.313069",
+    "payee_id": "PAYEE031",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000246",
+    "account_id": "A0079",
+    "customer_id": "C029",
+    "amount": 883.2,
+    "direction": "DEBIT",
+    "ts": "2026-02-24T09:34:24.313069",
+    "payee_id": "PAYEE038",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000247",
+    "account_id": "A0115",
+    "customer_id": "C015",
+    "amount": 385.27,
+    "direction": "CREDIT",
+    "ts": "2025-10-02T01:10:29.313069",
+    "payee_id": "PAYEE003",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000248",
+    "account_id": "A0052",
+    "customer_id": "C002",
+    "amount": 5128.6,
+    "direction": "DEBIT",
+    "ts": "2025-11-16T21:07:07.313069",
+    "payee_id": "PAYEE035",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000249",
+    "account_id": "A0015",
+    "customer_id": "C015",
+    "amount": 2484.02,
+    "direction": "CREDIT",
+    "ts": "2026-01-11T15:12:44.313069",
+    "payee_id": "PAYEE077",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000250",
+    "account_id": "A0101",
+    "customer_id": "C001",
+    "amount": 98.44,
+    "direction": "CREDIT",
+    "ts": "2025-10-05T11:16:26.313069",
+    "payee_id": "PAYEE070",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000251",
+    "account_id": "A0107",
+    "customer_id": "C007",
+    "amount": 1206.37,
+    "direction": "CREDIT",
+    "ts": "2025-11-21T02:08:37.313069",
+    "payee_id": "PAYEE050",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000252",
+    "account_id": "A0108",
+    "customer_id": "C008",
+    "amount": 3620.95,
+    "direction": "CREDIT",
+    "ts": "2026-01-24T11:51:14.313069",
+    "payee_id": "PAYEE040",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000253",
+    "account_id": "A0104",
+    "customer_id": "C004",
+    "amount": 148.19,
+    "direction": "CREDIT",
+    "ts": "2026-01-06T14:58:53.313069",
+    "payee_id": "PAYEE014",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000254",
+    "account_id": "A0010",
+    "customer_id": "C010",
+    "amount": 2402.01,
+    "direction": "CREDIT",
+    "ts": "2025-09-22T05:54:36.313069",
+    "payee_id": "PAYEE071",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000255",
+    "account_id": "A0003",
+    "customer_id": "C003",
+    "amount": 1060.78,
+    "direction": "CREDIT",
+    "ts": "2025-11-21T18:10:57.313069",
+    "payee_id": "PAYEE015",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000256",
+    "account_id": "A0048",
+    "customer_id": "C048",
+    "amount": 800.78,
+    "direction": "DEBIT",
+    "ts": "2025-10-24T19:22:42.313069",
+    "payee_id": "PAYEE057",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000257",
+    "account_id": "A0008",
+    "customer_id": "C008",
+    "amount": 262.11,
+    "direction": "CREDIT",
+    "ts": "2026-02-23T10:42:04.313069",
+    "payee_id": "PAYEE054",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000258",
+    "account_id": "A0024",
+    "customer_id": "C024",
+    "amount": 110.2,
+    "direction": "DEBIT",
+    "ts": "2025-10-03T19:45:34.313069",
+    "payee_id": "PAYEE026",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000259",
+    "account_id": "A0032",
+    "customer_id": "C032",
+    "amount": 1235.75,
+    "direction": "DEBIT",
+    "ts": "2026-03-01T10:10:41.313069",
+    "payee_id": "PAYEE043",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000260",
+    "account_id": "A0030",
+    "customer_id": "C030",
+    "amount": 875.62,
+    "direction": "CREDIT",
+    "ts": "2026-01-14T20:17:46.313069",
+    "payee_id": "PAYEE036",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000261",
+    "account_id": "A0103",
+    "customer_id": "C003",
+    "amount": 60.9,
+    "direction": "CREDIT",
+    "ts": "2026-03-11T09:40:23.313069",
+    "payee_id": "PAYEE075",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000262",
+    "account_id": "A0009",
+    "customer_id": "C009",
+    "amount": 4588.72,
+    "direction": "CREDIT",
+    "ts": "2025-12-09T17:10:56.313069",
+    "payee_id": "PAYEE001",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000263",
+    "account_id": "A0104",
+    "customer_id": "C004",
+    "amount": 599.1,
+    "direction": "DEBIT",
+    "ts": "2025-10-25T10:21:11.313069",
+    "payee_id": "PAYEE052",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000264",
+    "account_id": "A0094",
+    "customer_id": "C044",
+    "amount": 920.5,
+    "direction": "CREDIT",
+    "ts": "2026-03-01T01:49:10.313069",
+    "payee_id": "PAYEE017",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000265",
+    "account_id": "A0006",
+    "customer_id": "C006",
+    "amount": 711.57,
+    "direction": "CREDIT",
+    "ts": "2025-12-15T02:11:03.313069",
+    "payee_id": "PAYEE020",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000266",
+    "account_id": "A0014",
+    "customer_id": "C014",
+    "amount": 4020.32,
+    "direction": "CREDIT",
+    "ts": "2026-02-20T05:47:39.313069",
+    "payee_id": "PAYEE004",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000267",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 2809.45,
+    "direction": "CREDIT",
+    "ts": "2025-10-29T21:59:14.313069",
+    "payee_id": "PAYEE016",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000268",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 2988.38,
+    "direction": "CREDIT",
+    "ts": "2026-01-08T02:14:19.313069",
+    "payee_id": "PAYEE009",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000269",
+    "account_id": "A0037",
+    "customer_id": "C037",
+    "amount": 1696.56,
+    "direction": "CREDIT",
+    "ts": "2026-01-05T09:53:05.313069",
+    "payee_id": "PAYEE071",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000270",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 4957.48,
+    "direction": "DEBIT",
+    "ts": "2025-12-12T07:15:34.313069",
+    "payee_id": "PAYEE055",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000271",
+    "account_id": "A0098",
+    "customer_id": "C048",
+    "amount": 249.82,
+    "direction": "DEBIT",
+    "ts": "2025-11-12T21:10:25.313069",
+    "payee_id": "PAYEE051",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000272",
+    "account_id": "A0085",
+    "customer_id": "C035",
+    "amount": 4777.33,
+    "direction": "CREDIT",
+    "ts": "2025-11-17T16:50:14.313069",
+    "payee_id": "PAYEE009",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000273",
+    "account_id": "A0095",
+    "customer_id": "C045",
+    "amount": 119.3,
+    "direction": "DEBIT",
+    "ts": "2026-03-03T20:15:42.313069",
+    "payee_id": "PAYEE005",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000274",
+    "account_id": "A0060",
+    "customer_id": "C010",
+    "amount": 186.77,
+    "direction": "CREDIT",
+    "ts": "2025-12-03T17:26:07.313069",
+    "payee_id": "PAYEE011",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000275",
+    "account_id": "A0099",
+    "customer_id": "C049",
+    "amount": 1657.03,
+    "direction": "DEBIT",
+    "ts": "2025-11-05T17:57:46.313069",
+    "payee_id": "PAYEE069",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000276",
+    "account_id": "A0014",
+    "customer_id": "C014",
+    "amount": 2318.34,
+    "direction": "DEBIT",
+    "ts": "2025-10-03T13:57:51.313069",
+    "payee_id": "PAYEE061",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000277",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 2397.71,
+    "direction": "DEBIT",
+    "ts": "2026-02-03T16:18:17.313069",
+    "payee_id": "PAYEE049",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000278",
+    "account_id": "A0114",
+    "customer_id": "C014",
+    "amount": 5016.15,
+    "direction": "DEBIT",
+    "ts": "2025-11-11T18:37:04.313069",
+    "payee_id": "PAYEE046",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000279",
+    "account_id": "A0017",
+    "customer_id": "C017",
+    "amount": 2095.69,
+    "direction": "DEBIT",
+    "ts": "2026-01-17T06:03:19.313069",
+    "payee_id": "PAYEE024",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000280",
+    "account_id": "A0036",
+    "customer_id": "C036",
+    "amount": 926.15,
+    "direction": "DEBIT",
+    "ts": "2026-02-24T21:58:50.313069",
+    "payee_id": "PAYEE051",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000281",
+    "account_id": "A0045",
+    "customer_id": "C045",
+    "amount": 3419.9,
+    "direction": "CREDIT",
+    "ts": "2026-02-09T01:55:46.313069",
+    "payee_id": "PAYEE056",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000282",
+    "account_id": "A0088",
+    "customer_id": "C038",
+    "amount": 4196.77,
+    "direction": "DEBIT",
+    "ts": "2026-02-15T09:12:46.313069",
+    "payee_id": "PAYEE009",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000283",
+    "account_id": "A0101",
+    "customer_id": "C001",
+    "amount": 2077.41,
+    "direction": "CREDIT",
+    "ts": "2026-01-14T23:27:21.313069",
+    "payee_id": "PAYEE077",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000284",
+    "account_id": "A0091",
+    "customer_id": "C041",
+    "amount": 1164.76,
+    "direction": "DEBIT",
+    "ts": "2026-02-27T00:28:36.313069",
+    "payee_id": "PAYEE048",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000285",
+    "account_id": "A0006",
+    "customer_id": "C006",
+    "amount": 1573.83,
+    "direction": "DEBIT",
+    "ts": "2025-12-08T08:33:17.313069",
+    "payee_id": "PAYEE017",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000286",
+    "account_id": "A0062",
+    "customer_id": "C012",
+    "amount": 983.72,
+    "direction": "CREDIT",
+    "ts": "2026-02-03T03:58:44.313069",
+    "payee_id": "PAYEE020",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000287",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 2915.77,
+    "direction": "DEBIT",
+    "ts": "2026-01-11T02:18:34.313069",
+    "payee_id": "PAYEE046",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000288",
+    "account_id": "A0114",
+    "customer_id": "C014",
+    "amount": 523.71,
+    "direction": "CREDIT",
+    "ts": "2026-01-18T10:58:17.313069",
+    "payee_id": "PAYEE056",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000289",
+    "account_id": "A0110",
+    "customer_id": "C010",
+    "amount": 2415.03,
+    "direction": "DEBIT",
+    "ts": "2026-01-09T14:00:44.313069",
+    "payee_id": "PAYEE057",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000290",
+    "account_id": "A0056",
+    "customer_id": "C006",
+    "amount": 1748.74,
+    "direction": "DEBIT",
+    "ts": "2025-12-31T04:43:27.313069",
+    "payee_id": "PAYEE024",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000291",
+    "account_id": "A0037",
+    "customer_id": "C037",
+    "amount": 2357.15,
+    "direction": "DEBIT",
+    "ts": "2026-01-16T16:47:55.313069",
+    "payee_id": "PAYEE062",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000292",
+    "account_id": "A0111",
+    "customer_id": "C011",
+    "amount": 4820.46,
+    "direction": "CREDIT",
+    "ts": "2026-01-22T06:53:51.313069",
+    "payee_id": "PAYEE004",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000293",
+    "account_id": "A0022",
+    "customer_id": "C022",
+    "amount": 812.51,
+    "direction": "CREDIT",
+    "ts": "2025-12-05T08:02:39.313069",
+    "payee_id": "PAYEE039",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000294",
+    "account_id": "A0083",
+    "customer_id": "C033",
+    "amount": 2055.03,
+    "direction": "DEBIT",
+    "ts": "2026-01-02T20:12:43.313069",
+    "payee_id": "PAYEE029",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000295",
+    "account_id": "A0002",
+    "customer_id": "C002",
+    "amount": 1484.65,
+    "direction": "CREDIT",
+    "ts": "2026-02-25T22:34:33.313069",
+    "payee_id": "PAYEE074",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000296",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 1149.67,
+    "direction": "CREDIT",
+    "ts": "2026-02-20T18:19:22.313069",
+    "payee_id": "PAYEE037",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000297",
+    "account_id": "A0021",
+    "customer_id": "C021",
+    "amount": 727.31,
+    "direction": "CREDIT",
+    "ts": "2025-12-03T23:26:25.313069",
+    "payee_id": "PAYEE011",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000298",
+    "account_id": "A0068",
+    "customer_id": "C018",
+    "amount": 1000.89,
+    "direction": "CREDIT",
+    "ts": "2026-01-21T05:36:35.313069",
+    "payee_id": "PAYEE061",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000299",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 2737.78,
+    "direction": "DEBIT",
+    "ts": "2025-11-21T22:29:55.313069",
+    "payee_id": "PAYEE024",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000300",
+    "account_id": "A0058",
+    "customer_id": "C008",
+    "amount": 2602.83,
+    "direction": "CREDIT",
+    "ts": "2026-01-20T10:55:26.313069",
+    "payee_id": "PAYEE004",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000301",
+    "account_id": "A0104",
+    "customer_id": "C004",
+    "amount": 1437.57,
+    "direction": "CREDIT",
+    "ts": "2025-11-24T15:06:48.313069",
+    "payee_id": "PAYEE024",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000302",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 285.93,
+    "direction": "DEBIT",
+    "ts": "2025-12-03T02:36:08.313069",
+    "payee_id": "PAYEE022",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000303",
+    "account_id": "A0100",
+    "customer_id": "C050",
+    "amount": 4523.5,
+    "direction": "DEBIT",
+    "ts": "2026-01-13T18:40:18.313069",
+    "payee_id": "PAYEE004",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000304",
+    "account_id": "A0085",
+    "customer_id": "C035",
+    "amount": 1907.36,
+    "direction": "CREDIT",
+    "ts": "2025-11-10T21:02:05.313069",
+    "payee_id": "PAYEE061",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000305",
+    "account_id": "A0082",
+    "customer_id": "C032",
+    "amount": 201.65,
+    "direction": "CREDIT",
+    "ts": "2026-03-11T23:38:02.313069",
+    "payee_id": "PAYEE064",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000306",
+    "account_id": "A0035",
+    "customer_id": "C035",
+    "amount": 4111.97,
+    "direction": "DEBIT",
+    "ts": "2025-10-21T21:57:34.313069",
+    "payee_id": "PAYEE039",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000307",
+    "account_id": "A0042",
+    "customer_id": "C042",
+    "amount": 1147.82,
+    "direction": "CREDIT",
+    "ts": "2025-12-06T19:10:59.313069",
+    "payee_id": "PAYEE035",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000308",
+    "account_id": "A0116",
+    "customer_id": "C016",
+    "amount": 1742.19,
+    "direction": "DEBIT",
+    "ts": "2025-11-11T01:35:08.313069",
+    "payee_id": "PAYEE047",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000309",
+    "account_id": "A0023",
+    "customer_id": "C023",
+    "amount": 287.12,
+    "direction": "CREDIT",
+    "ts": "2025-12-06T05:13:06.313069",
+    "payee_id": "PAYEE060",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000310",
+    "account_id": "A0053",
+    "customer_id": "C003",
+    "amount": 5287.44,
+    "direction": "CREDIT",
+    "ts": "2025-10-02T21:23:37.313069",
+    "payee_id": "PAYEE068",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000311",
+    "account_id": "A0069",
+    "customer_id": "C019",
+    "amount": 686.73,
+    "direction": "DEBIT",
+    "ts": "2025-09-24T23:02:59.313069",
+    "payee_id": "PAYEE044",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000312",
+    "account_id": "A0019",
+    "customer_id": "C019",
+    "amount": 285.11,
+    "direction": "CREDIT",
+    "ts": "2025-10-27T17:45:56.313069",
+    "payee_id": "PAYEE050",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000313",
+    "account_id": "A0060",
+    "customer_id": "C010",
+    "amount": 332.82,
+    "direction": "DEBIT",
+    "ts": "2025-10-04T21:53:21.313069",
+    "payee_id": "PAYEE009",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000314",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 1374.52,
+    "direction": "DEBIT",
+    "ts": "2026-01-01T15:16:04.313069",
+    "payee_id": "PAYEE025",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000315",
+    "account_id": "A0081",
+    "customer_id": "C031",
+    "amount": 435.82,
+    "direction": "DEBIT",
+    "ts": "2025-11-04T22:45:47.313069",
+    "payee_id": "PAYEE063",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000316",
+    "account_id": "A0007",
+    "customer_id": "C007",
+    "amount": 774.17,
+    "direction": "DEBIT",
+    "ts": "2025-12-20T18:44:21.313069",
+    "payee_id": "PAYEE020",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000317",
+    "account_id": "A0014",
+    "customer_id": "C014",
+    "amount": 1650.47,
+    "direction": "CREDIT",
+    "ts": "2025-12-09T23:47:26.313069",
+    "payee_id": "PAYEE047",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000318",
+    "account_id": "A0079",
+    "customer_id": "C029",
+    "amount": 37.22,
+    "direction": "DEBIT",
+    "ts": "2025-10-11T19:29:17.313069",
+    "payee_id": "PAYEE033",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000319",
+    "account_id": "A0095",
+    "customer_id": "C045",
+    "amount": 337.82,
+    "direction": "DEBIT",
+    "ts": "2026-01-07T23:31:58.313069",
+    "payee_id": "PAYEE034",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000320",
+    "account_id": "A0083",
+    "customer_id": "C033",
+    "amount": 4055.18,
+    "direction": "DEBIT",
+    "ts": "2026-02-01T10:18:35.313069",
+    "payee_id": "PAYEE072",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000321",
+    "account_id": "A0016",
+    "customer_id": "C016",
+    "amount": 622.54,
+    "direction": "DEBIT",
+    "ts": "2025-12-03T22:24:56.313069",
+    "payee_id": "PAYEE060",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000322",
+    "account_id": "A0094",
+    "customer_id": "C044",
+    "amount": 487.39,
+    "direction": "CREDIT",
+    "ts": "2026-01-27T00:21:54.313069",
+    "payee_id": "PAYEE025",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000323",
+    "account_id": "A0075",
+    "customer_id": "C025",
+    "amount": 108.36,
+    "direction": "DEBIT",
+    "ts": "2025-11-27T06:36:17.313069",
+    "payee_id": "PAYEE009",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000324",
+    "account_id": "A0024",
+    "customer_id": "C024",
+    "amount": 548.9,
+    "direction": "CREDIT",
+    "ts": "2026-02-21T22:39:54.313069",
+    "payee_id": "PAYEE036",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000325",
+    "account_id": "A0047",
+    "customer_id": "C047",
+    "amount": 572.51,
+    "direction": "CREDIT",
+    "ts": "2025-12-20T12:08:07.313069",
+    "payee_id": "PAYEE052",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000326",
+    "account_id": "A0064",
+    "customer_id": "C014",
+    "amount": 6068.0,
+    "direction": "CREDIT",
+    "ts": "2026-02-28T02:19:40.313069",
+    "payee_id": "PAYEE059",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000327",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 229.9,
+    "direction": "CREDIT",
+    "ts": "2025-09-17T22:54:01.313069",
+    "payee_id": "PAYEE023",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000328",
+    "account_id": "A0061",
+    "customer_id": "C011",
+    "amount": 1103.58,
+    "direction": "DEBIT",
+    "ts": "2026-03-02T17:36:18.313069",
+    "payee_id": "PAYEE066",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000329",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 4849.52,
+    "direction": "CREDIT",
+    "ts": "2025-12-18T01:06:58.313069",
+    "payee_id": "PAYEE062",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000330",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 5091.39,
+    "direction": "DEBIT",
+    "ts": "2025-12-05T12:23:56.313069",
+    "payee_id": "PAYEE019",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000331",
+    "account_id": "A0108",
+    "customer_id": "C008",
+    "amount": 2900.5,
+    "direction": "CREDIT",
+    "ts": "2026-01-14T16:14:26.313069",
+    "payee_id": "PAYEE059",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000332",
+    "account_id": "A0021",
+    "customer_id": "C021",
+    "amount": 6982.99,
+    "direction": "DEBIT",
+    "ts": "2025-11-08T02:14:21.313069",
+    "payee_id": "PAYEE059",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000333",
+    "account_id": "A0039",
+    "customer_id": "C039",
+    "amount": 993.68,
+    "direction": "DEBIT",
+    "ts": "2026-01-06T16:12:17.313069",
+    "payee_id": "PAYEE054",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000334",
+    "account_id": "A0061",
+    "customer_id": "C011",
+    "amount": 154.97,
+    "direction": "CREDIT",
+    "ts": "2026-03-11T01:31:48.313069",
+    "payee_id": "PAYEE003",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000335",
+    "account_id": "A0055",
+    "customer_id": "C005",
+    "amount": 1908.62,
+    "direction": "CREDIT",
+    "ts": "2026-03-09T09:15:59.313069",
+    "payee_id": "PAYEE004",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000336",
+    "account_id": "A0047",
+    "customer_id": "C047",
+    "amount": 1519.57,
+    "direction": "DEBIT",
+    "ts": "2026-03-01T06:28:50.313069",
+    "payee_id": "PAYEE038",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000337",
+    "account_id": "A0048",
+    "customer_id": "C048",
+    "amount": 2160.96,
+    "direction": "DEBIT",
+    "ts": "2025-11-05T08:45:46.313069",
+    "payee_id": "PAYEE053",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000338",
+    "account_id": "A0110",
+    "customer_id": "C010",
+    "amount": 1561.7,
+    "direction": "DEBIT",
+    "ts": "2025-11-16T15:16:07.313069",
+    "payee_id": "PAYEE017",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000339",
+    "account_id": "A0112",
+    "customer_id": "C012",
+    "amount": 219.18,
+    "direction": "DEBIT",
+    "ts": "2025-12-26T12:42:09.313069",
+    "payee_id": "PAYEE040",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000340",
+    "account_id": "A0010",
+    "customer_id": "C010",
+    "amount": 412.28,
+    "direction": "CREDIT",
+    "ts": "2026-02-10T03:46:03.313069",
+    "payee_id": "PAYEE014",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000341",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 2413.56,
+    "direction": "DEBIT",
+    "ts": "2026-03-01T17:49:16.313069",
+    "payee_id": "PAYEE077",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000342",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 2568.3,
+    "direction": "DEBIT",
+    "ts": "2025-11-23T15:37:04.313069",
+    "payee_id": "PAYEE040",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000343",
+    "account_id": "A0100",
+    "customer_id": "C050",
+    "amount": 2934.91,
+    "direction": "DEBIT",
+    "ts": "2026-02-02T06:10:42.313069",
+    "payee_id": "PAYEE002",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000344",
+    "account_id": "A0050",
+    "customer_id": "C050",
+    "amount": 2618.55,
+    "direction": "DEBIT",
+    "ts": "2026-03-11T00:34:21.313069",
+    "payee_id": "PAYEE022",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000345",
+    "account_id": "A0106",
+    "customer_id": "C006",
+    "amount": 1252.03,
+    "direction": "DEBIT",
+    "ts": "2025-11-07T01:09:44.313069",
+    "payee_id": "PAYEE049",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000346",
+    "account_id": "A0009",
+    "customer_id": "C009",
+    "amount": 1417.12,
+    "direction": "DEBIT",
+    "ts": "2025-11-20T17:57:07.313069",
+    "payee_id": "PAYEE043",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000347",
+    "account_id": "A0080",
+    "customer_id": "C030",
+    "amount": 1595.55,
+    "direction": "DEBIT",
+    "ts": "2025-12-13T13:41:52.313069",
+    "payee_id": "PAYEE015",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000348",
+    "account_id": "A0023",
+    "customer_id": "C023",
+    "amount": 1422.17,
+    "direction": "DEBIT",
+    "ts": "2026-01-10T23:52:29.313069",
+    "payee_id": "PAYEE011",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000349",
+    "account_id": "A0054",
+    "customer_id": "C004",
+    "amount": 1081.44,
+    "direction": "DEBIT",
+    "ts": "2025-11-13T14:20:28.313069",
+    "payee_id": "PAYEE002",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000350",
+    "account_id": "A0106",
+    "customer_id": "C006",
+    "amount": 3838.59,
+    "direction": "DEBIT",
+    "ts": "2025-10-27T01:25:07.313069",
+    "payee_id": "PAYEE048",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000351",
+    "account_id": "A0037",
+    "customer_id": "C037",
+    "amount": 58.76,
+    "direction": "CREDIT",
+    "ts": "2026-02-11T16:50:34.313069",
+    "payee_id": "PAYEE059",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000352",
+    "account_id": "A0120",
+    "customer_id": "C020",
+    "amount": 1542.68,
+    "direction": "CREDIT",
+    "ts": "2025-12-13T22:10:42.313069",
+    "payee_id": "PAYEE060",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000353",
+    "account_id": "A0022",
+    "customer_id": "C022",
+    "amount": 952.37,
+    "direction": "DEBIT",
+    "ts": "2026-02-12T15:55:07.313069",
+    "payee_id": "PAYEE049",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000354",
+    "account_id": "A0101",
+    "customer_id": "C001",
+    "amount": 1521.82,
+    "direction": "DEBIT",
+    "ts": "2026-02-27T18:01:18.313069",
+    "payee_id": "PAYEE062",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000355",
+    "account_id": "A0018",
+    "customer_id": "C018",
+    "amount": 3097.43,
+    "direction": "CREDIT",
+    "ts": "2025-10-31T01:19:14.313069",
+    "payee_id": "PAYEE056",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000356",
+    "account_id": "A0100",
+    "customer_id": "C050",
+    "amount": 222.19,
+    "direction": "CREDIT",
+    "ts": "2025-10-07T23:42:21.313069",
+    "payee_id": "PAYEE041",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000357",
+    "account_id": "A0075",
+    "customer_id": "C025",
+    "amount": 2829.23,
+    "direction": "DEBIT",
+    "ts": "2026-01-09T00:31:38.313069",
+    "payee_id": "PAYEE060",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000358",
+    "account_id": "A0078",
+    "customer_id": "C028",
+    "amount": 3198.7,
+    "direction": "DEBIT",
+    "ts": "2026-03-04T07:38:44.313069",
+    "payee_id": "PAYEE010",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000359",
+    "account_id": "A0012",
+    "customer_id": "C012",
+    "amount": 1781.67,
+    "direction": "DEBIT",
+    "ts": "2025-11-28T16:04:59.313069",
+    "payee_id": "PAYEE011",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000360",
+    "account_id": "A0107",
+    "customer_id": "C007",
+    "amount": 2112.36,
+    "direction": "CREDIT",
+    "ts": "2026-01-06T04:21:43.313069",
+    "payee_id": "PAYEE033",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000361",
+    "account_id": "A0077",
+    "customer_id": "C027",
+    "amount": 2169.32,
+    "direction": "CREDIT",
+    "ts": "2026-02-21T08:14:43.313069",
+    "payee_id": "PAYEE008",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000362",
+    "account_id": "A0008",
+    "customer_id": "C008",
+    "amount": 360.49,
+    "direction": "CREDIT",
+    "ts": "2025-12-01T20:40:30.313069",
+    "payee_id": "PAYEE014",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000363",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 382.55,
+    "direction": "CREDIT",
+    "ts": "2025-11-01T20:30:27.313069",
+    "payee_id": "PAYEE031",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000364",
+    "account_id": "A0077",
+    "customer_id": "C027",
+    "amount": 55.74,
+    "direction": "CREDIT",
+    "ts": "2025-10-23T21:54:26.313069",
+    "payee_id": "PAYEE070",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000365",
+    "account_id": "A0090",
+    "customer_id": "C040",
+    "amount": 941.85,
+    "direction": "CREDIT",
+    "ts": "2026-01-30T04:21:48.313069",
+    "payee_id": "PAYEE031",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000366",
+    "account_id": "A0106",
+    "customer_id": "C006",
+    "amount": 763.14,
+    "direction": "DEBIT",
+    "ts": "2026-01-15T20:01:16.313069",
+    "payee_id": "PAYEE078",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000367",
+    "account_id": "A0035",
+    "customer_id": "C035",
+    "amount": 1652.82,
+    "direction": "CREDIT",
+    "ts": "2026-03-08T19:22:37.313069",
+    "payee_id": "PAYEE015",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000368",
+    "account_id": "A0006",
+    "customer_id": "C006",
+    "amount": 314.45,
+    "direction": "DEBIT",
+    "ts": "2025-09-16T02:54:34.313069",
+    "payee_id": "PAYEE030",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000369",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 1763.47,
+    "direction": "DEBIT",
+    "ts": "2025-11-01T03:49:29.313069",
+    "payee_id": "PAYEE020",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000370",
+    "account_id": "A0116",
+    "customer_id": "C016",
+    "amount": 161.76,
+    "direction": "DEBIT",
+    "ts": "2026-02-01T13:16:47.313069",
+    "payee_id": "PAYEE016",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000371",
+    "account_id": "A0099",
+    "customer_id": "C049",
+    "amount": 1060.49,
+    "direction": "CREDIT",
+    "ts": "2025-12-20T09:07:36.313069",
+    "payee_id": "PAYEE011",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000372",
+    "account_id": "A0030",
+    "customer_id": "C030",
+    "amount": 250.93,
+    "direction": "CREDIT",
+    "ts": "2025-12-16T01:22:20.313069",
+    "payee_id": "PAYEE003",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000373",
+    "account_id": "A0079",
+    "customer_id": "C029",
+    "amount": 2606.56,
+    "direction": "CREDIT",
+    "ts": "2025-10-30T23:49:02.313069",
+    "payee_id": "PAYEE007",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000374",
+    "account_id": "A0081",
+    "customer_id": "C031",
+    "amount": 319.88,
+    "direction": "DEBIT",
+    "ts": "2025-12-19T08:31:31.313069",
+    "payee_id": "PAYEE026",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000375",
+    "account_id": "A0120",
+    "customer_id": "C020",
+    "amount": 3075.86,
+    "direction": "CREDIT",
+    "ts": "2026-01-16T03:24:27.313069",
+    "payee_id": "PAYEE050",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000376",
+    "account_id": "A0109",
+    "customer_id": "C009",
+    "amount": 301.96,
+    "direction": "DEBIT",
+    "ts": "2026-01-31T12:02:04.313069",
+    "payee_id": "PAYEE028",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000377",
+    "account_id": "A0039",
+    "customer_id": "C039",
+    "amount": 987.91,
+    "direction": "CREDIT",
+    "ts": "2026-03-07T01:10:52.313069",
+    "payee_id": "PAYEE030",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000378",
+    "account_id": "A0023",
+    "customer_id": "C023",
+    "amount": 150.13,
+    "direction": "DEBIT",
+    "ts": "2026-02-22T12:51:15.313069",
+    "payee_id": "PAYEE014",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000379",
+    "account_id": "A0106",
+    "customer_id": "C006",
+    "amount": 1222.16,
+    "direction": "DEBIT",
+    "ts": "2025-09-23T11:14:58.313069",
+    "payee_id": "PAYEE053",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000380",
+    "account_id": "A0039",
+    "customer_id": "C039",
+    "amount": 412.61,
+    "direction": "DEBIT",
+    "ts": "2026-02-13T09:59:21.313069",
+    "payee_id": "PAYEE031",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000381",
+    "account_id": "A0021",
+    "customer_id": "C021",
+    "amount": 533.95,
+    "direction": "CREDIT",
+    "ts": "2025-11-27T01:55:32.313069",
+    "payee_id": "PAYEE065",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000382",
+    "account_id": "A0118",
+    "customer_id": "C018",
+    "amount": 255.96,
+    "direction": "CREDIT",
+    "ts": "2025-10-23T23:01:03.313069",
+    "payee_id": "PAYEE064",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000383",
+    "account_id": "A0095",
+    "customer_id": "C045",
+    "amount": 2812.78,
+    "direction": "CREDIT",
+    "ts": "2026-03-13T02:47:16.313069",
+    "payee_id": "PAYEE051",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000384",
+    "account_id": "A0079",
+    "customer_id": "C029",
+    "amount": 252.02,
+    "direction": "DEBIT",
+    "ts": "2025-10-26T14:23:29.313069",
+    "payee_id": "PAYEE063",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000385",
+    "account_id": "A0108",
+    "customer_id": "C008",
+    "amount": 618.46,
+    "direction": "CREDIT",
+    "ts": "2025-10-20T21:21:46.313069",
+    "payee_id": "PAYEE014",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000386",
+    "account_id": "A0017",
+    "customer_id": "C017",
+    "amount": 87.1,
+    "direction": "DEBIT",
+    "ts": "2025-10-19T17:04:13.313069",
+    "payee_id": "PAYEE026",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000387",
+    "account_id": "A0026",
+    "customer_id": "C026",
+    "amount": 1700.13,
+    "direction": "CREDIT",
+    "ts": "2025-10-26T08:56:01.313069",
+    "payee_id": "PAYEE022",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000388",
+    "account_id": "A0058",
+    "customer_id": "C008",
+    "amount": 2038.07,
+    "direction": "DEBIT",
+    "ts": "2025-12-12T11:04:12.313069",
+    "payee_id": "PAYEE012",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000389",
+    "account_id": "A0025",
+    "customer_id": "C025",
+    "amount": 1036.95,
+    "direction": "DEBIT",
+    "ts": "2025-12-27T17:32:56.313069",
+    "payee_id": "PAYEE055",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000390",
+    "account_id": "A0097",
+    "customer_id": "C047",
+    "amount": 94.7,
+    "direction": "CREDIT",
+    "ts": "2025-11-23T08:47:48.313069",
+    "payee_id": "PAYEE037",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000391",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 2269.73,
+    "direction": "DEBIT",
+    "ts": "2026-03-12T09:27:44.313069",
+    "payee_id": "PAYEE004",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000392",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 44.4,
+    "direction": "CREDIT",
+    "ts": "2025-11-05T09:45:59.313069",
+    "payee_id": "PAYEE058",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000393",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 99.9,
+    "direction": "CREDIT",
+    "ts": "2026-02-10T18:45:13.313069",
+    "payee_id": "PAYEE080",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000394",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 488.87,
+    "direction": "CREDIT",
+    "ts": "2026-01-20T08:18:36.313069",
+    "payee_id": "PAYEE050",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000395",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 1732.25,
+    "direction": "CREDIT",
+    "ts": "2025-11-21T00:28:47.313069",
+    "payee_id": "PAYEE062",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000396",
+    "account_id": "A0061",
+    "customer_id": "C011",
+    "amount": 1567.39,
+    "direction": "CREDIT",
+    "ts": "2025-11-08T05:38:02.313069",
+    "payee_id": "PAYEE040",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000397",
+    "account_id": "A0017",
+    "customer_id": "C017",
+    "amount": 144.16,
+    "direction": "CREDIT",
+    "ts": "2025-11-29T20:53:18.313069",
+    "payee_id": "PAYEE044",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000398",
+    "account_id": "A0076",
+    "customer_id": "C026",
+    "amount": 262.58,
+    "direction": "CREDIT",
+    "ts": "2026-02-03T10:48:51.313069",
+    "payee_id": "PAYEE074",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000399",
+    "account_id": "A0044",
+    "customer_id": "C044",
+    "amount": 1717.88,
+    "direction": "CREDIT",
+    "ts": "2026-01-12T22:44:12.313069",
+    "payee_id": "PAYEE054",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000400",
+    "account_id": "A0102",
+    "customer_id": "C002",
+    "amount": 642.53,
+    "direction": "CREDIT",
+    "ts": "2025-12-27T13:33:42.313069",
+    "payee_id": "PAYEE040",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000401",
+    "account_id": "A0007",
+    "customer_id": "C007",
+    "amount": 692.45,
+    "direction": "DEBIT",
+    "ts": "2026-02-26T15:25:46.313069",
+    "payee_id": "PAYEE070",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000402",
+    "account_id": "A0052",
+    "customer_id": "C002",
+    "amount": 2815.41,
+    "direction": "CREDIT",
+    "ts": "2025-11-11T01:42:23.313069",
+    "payee_id": "PAYEE012",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000403",
+    "account_id": "A0115",
+    "customer_id": "C015",
+    "amount": 826.72,
+    "direction": "DEBIT",
+    "ts": "2025-11-08T16:57:30.313069",
+    "payee_id": "PAYEE067",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000404",
+    "account_id": "A0051",
+    "customer_id": "C001",
+    "amount": 152.16,
+    "direction": "CREDIT",
+    "ts": "2025-12-13T07:52:36.313069",
+    "payee_id": "PAYEE032",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000405",
+    "account_id": "A0019",
+    "customer_id": "C019",
+    "amount": 84.44,
+    "direction": "DEBIT",
+    "ts": "2026-01-14T15:53:50.313069",
+    "payee_id": "PAYEE047",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000406",
+    "account_id": "A0063",
+    "customer_id": "C013",
+    "amount": 227.11,
+    "direction": "DEBIT",
+    "ts": "2025-10-15T04:24:54.313069",
+    "payee_id": "PAYEE025",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000407",
+    "account_id": "A0063",
+    "customer_id": "C013",
+    "amount": 401.59,
+    "direction": "CREDIT",
+    "ts": "2026-01-30T20:52:53.313069",
+    "payee_id": "PAYEE049",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000408",
+    "account_id": "A0117",
+    "customer_id": "C017",
+    "amount": 1917.78,
+    "direction": "CREDIT",
+    "ts": "2025-12-05T14:27:50.313069",
+    "payee_id": "PAYEE014",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000409",
+    "account_id": "A0028",
+    "customer_id": "C028",
+    "amount": 1625.49,
+    "direction": "DEBIT",
+    "ts": "2025-12-11T21:02:49.313069",
+    "payee_id": "PAYEE047",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000410",
+    "account_id": "A0019",
+    "customer_id": "C019",
+    "amount": 2297.53,
+    "direction": "DEBIT",
+    "ts": "2025-10-16T17:02:44.313069",
+    "payee_id": "PAYEE059",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000411",
+    "account_id": "A0039",
+    "customer_id": "C039",
+    "amount": 1319.86,
+    "direction": "CREDIT",
+    "ts": "2025-12-02T08:41:46.313069",
+    "payee_id": "PAYEE013",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000412",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 33.75,
+    "direction": "DEBIT",
+    "ts": "2025-11-20T12:46:11.313069",
+    "payee_id": "PAYEE062",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000413",
+    "account_id": "A0045",
+    "customer_id": "C045",
+    "amount": 350.56,
+    "direction": "DEBIT",
+    "ts": "2025-12-29T04:29:28.313069",
+    "payee_id": "PAYEE032",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000414",
+    "account_id": "A0100",
+    "customer_id": "C050",
+    "amount": 532.75,
+    "direction": "DEBIT",
+    "ts": "2026-01-07T11:22:45.313069",
+    "payee_id": "PAYEE059",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000415",
+    "account_id": "A0087",
+    "customer_id": "C037",
+    "amount": 139.83,
+    "direction": "CREDIT",
+    "ts": "2025-12-16T08:01:57.313069",
+    "payee_id": "PAYEE025",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000416",
+    "account_id": "A0028",
+    "customer_id": "C028",
+    "amount": 1919.25,
+    "direction": "DEBIT",
+    "ts": "2025-10-09T12:08:55.313069",
+    "payee_id": "PAYEE070",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000417",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 3092.65,
+    "direction": "CREDIT",
+    "ts": "2025-09-16T10:24:29.313069",
+    "payee_id": "PAYEE003",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000418",
+    "account_id": "A0054",
+    "customer_id": "C004",
+    "amount": 800.61,
+    "direction": "CREDIT",
+    "ts": "2026-03-03T21:13:28.313069",
+    "payee_id": "PAYEE036",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000419",
+    "account_id": "A0085",
+    "customer_id": "C035",
+    "amount": 4941.62,
+    "direction": "CREDIT",
+    "ts": "2026-01-14T09:13:11.313069",
+    "payee_id": "PAYEE021",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000420",
+    "account_id": "A0102",
+    "customer_id": "C002",
+    "amount": 463.88,
+    "direction": "CREDIT",
+    "ts": "2025-11-14T08:16:44.313069",
+    "payee_id": "PAYEE034",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000421",
+    "account_id": "A0016",
+    "customer_id": "C016",
+    "amount": 2879.06,
+    "direction": "DEBIT",
+    "ts": "2026-01-27T02:03:55.313069",
+    "payee_id": "PAYEE024",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000422",
+    "account_id": "A0080",
+    "customer_id": "C030",
+    "amount": 549.24,
+    "direction": "DEBIT",
+    "ts": "2025-10-05T16:25:34.313069",
+    "payee_id": "PAYEE017",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000423",
+    "account_id": "A0004",
+    "customer_id": "C004",
+    "amount": 1061.11,
+    "direction": "CREDIT",
+    "ts": "2025-10-01T21:58:16.313069",
+    "payee_id": "PAYEE020",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000424",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 1924.9,
+    "direction": "CREDIT",
+    "ts": "2025-10-29T15:28:04.313069",
+    "payee_id": "PAYEE060",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000425",
+    "account_id": "A0106",
+    "customer_id": "C006",
+    "amount": 522.18,
+    "direction": "DEBIT",
+    "ts": "2026-01-03T13:01:45.313069",
+    "payee_id": "PAYEE007",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000426",
+    "account_id": "A0044",
+    "customer_id": "C044",
+    "amount": 400.0,
+    "direction": "CREDIT",
+    "ts": "2025-10-06T06:26:49.313069",
+    "payee_id": "PAYEE004",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000427",
+    "account_id": "A0044",
+    "customer_id": "C044",
+    "amount": 55.55,
+    "direction": "DEBIT",
+    "ts": "2025-10-21T22:44:39.313069",
+    "payee_id": "PAYEE002",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000428",
+    "account_id": "A0035",
+    "customer_id": "C035",
+    "amount": 1229.41,
+    "direction": "DEBIT",
+    "ts": "2025-09-23T06:56:45.313069",
+    "payee_id": "PAYEE013",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000429",
+    "account_id": "A0004",
+    "customer_id": "C004",
+    "amount": 1107.36,
+    "direction": "CREDIT",
+    "ts": "2026-01-16T07:11:01.313069",
+    "payee_id": "PAYEE070",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000430",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 658.16,
+    "direction": "DEBIT",
+    "ts": "2025-12-11T19:30:05.313069",
+    "payee_id": "PAYEE068",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000431",
+    "account_id": "A0067",
+    "customer_id": "C017",
+    "amount": 999.85,
+    "direction": "CREDIT",
+    "ts": "2025-10-17T16:39:26.313069",
+    "payee_id": "PAYEE065",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000432",
+    "account_id": "A0016",
+    "customer_id": "C016",
+    "amount": 660.27,
+    "direction": "DEBIT",
+    "ts": "2026-01-11T20:06:32.313069",
+    "payee_id": "PAYEE025",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000433",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 674.58,
+    "direction": "CREDIT",
+    "ts": "2025-10-09T23:34:02.313069",
+    "payee_id": "PAYEE049",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000434",
+    "account_id": "A0106",
+    "customer_id": "C006",
+    "amount": 820.49,
+    "direction": "DEBIT",
+    "ts": "2025-10-17T01:23:24.313069",
+    "payee_id": "PAYEE025",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000435",
+    "account_id": "A0011",
+    "customer_id": "C011",
+    "amount": 1048.95,
+    "direction": "DEBIT",
+    "ts": "2025-12-08T15:37:39.313069",
+    "payee_id": "PAYEE077",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000436",
+    "account_id": "A0062",
+    "customer_id": "C012",
+    "amount": 4462.62,
+    "direction": "CREDIT",
+    "ts": "2025-09-17T15:58:28.313069",
+    "payee_id": "PAYEE049",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000437",
+    "account_id": "A0070",
+    "customer_id": "C020",
+    "amount": 461.67,
+    "direction": "CREDIT",
+    "ts": "2025-10-24T04:11:36.313069",
+    "payee_id": "PAYEE078",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000438",
+    "account_id": "A0015",
+    "customer_id": "C015",
+    "amount": 977.49,
+    "direction": "DEBIT",
+    "ts": "2025-11-30T10:17:02.313069",
+    "payee_id": "PAYEE029",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000439",
+    "account_id": "A0010",
+    "customer_id": "C010",
+    "amount": 212.0,
+    "direction": "CREDIT",
+    "ts": "2025-10-07T06:45:25.313069",
+    "payee_id": "PAYEE060",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000440",
+    "account_id": "A0077",
+    "customer_id": "C027",
+    "amount": 476.88,
+    "direction": "CREDIT",
+    "ts": "2025-12-21T05:40:57.313069",
+    "payee_id": "PAYEE030",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000441",
+    "account_id": "A0075",
+    "customer_id": "C025",
+    "amount": 806.21,
+    "direction": "CREDIT",
+    "ts": "2025-10-15T13:53:23.313069",
+    "payee_id": "PAYEE024",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000442",
+    "account_id": "A0086",
+    "customer_id": "C036",
+    "amount": 2757.59,
+    "direction": "CREDIT",
+    "ts": "2025-10-13T02:18:04.313069",
+    "payee_id": "PAYEE059",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000443",
+    "account_id": "A0027",
+    "customer_id": "C027",
+    "amount": 1470.58,
+    "direction": "CREDIT",
+    "ts": "2025-11-09T23:30:41.313069",
+    "payee_id": "PAYEE044",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000444",
+    "account_id": "A0063",
+    "customer_id": "C013",
+    "amount": 1212.58,
+    "direction": "CREDIT",
+    "ts": "2026-01-20T15:22:40.313069",
+    "payee_id": "PAYEE012",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000445",
+    "account_id": "A0041",
+    "customer_id": "C041",
+    "amount": 1822.24,
+    "direction": "CREDIT",
+    "ts": "2026-01-29T06:49:08.313069",
+    "payee_id": "PAYEE034",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000446",
+    "account_id": "A0007",
+    "customer_id": "C007",
+    "amount": 2147.52,
+    "direction": "CREDIT",
+    "ts": "2026-02-02T09:56:52.313069",
+    "payee_id": "PAYEE045",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000447",
+    "account_id": "A0056",
+    "customer_id": "C006",
+    "amount": 3221.12,
+    "direction": "DEBIT",
+    "ts": "2025-12-22T09:16:10.313069",
+    "payee_id": "PAYEE040",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000448",
+    "account_id": "A0014",
+    "customer_id": "C014",
+    "amount": 2933.19,
+    "direction": "CREDIT",
+    "ts": "2025-09-13T20:07:59.313069",
+    "payee_id": "PAYEE015",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000449",
+    "account_id": "A0031",
+    "customer_id": "C031",
+    "amount": 3772.43,
+    "direction": "CREDIT",
+    "ts": "2025-09-24T07:41:09.313069",
+    "payee_id": "PAYEE022",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000450",
+    "account_id": "A0038",
+    "customer_id": "C038",
+    "amount": 1600.58,
+    "direction": "DEBIT",
+    "ts": "2025-10-01T23:03:59.313069",
+    "payee_id": "PAYEE018",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000451",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 183.6,
+    "direction": "CREDIT",
+    "ts": "2025-11-26T22:52:27.313069",
+    "payee_id": "PAYEE079",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000452",
+    "account_id": "A0061",
+    "customer_id": "C011",
+    "amount": 146.81,
+    "direction": "DEBIT",
+    "ts": "2026-02-07T03:20:52.313069",
+    "payee_id": "PAYEE017",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000453",
+    "account_id": "A0069",
+    "customer_id": "C019",
+    "amount": 1274.21,
+    "direction": "DEBIT",
+    "ts": "2025-10-25T16:53:08.313069",
+    "payee_id": "PAYEE063",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000454",
+    "account_id": "A0049",
+    "customer_id": "C049",
+    "amount": 2066.65,
+    "direction": "CREDIT",
+    "ts": "2025-12-09T22:30:12.313069",
+    "payee_id": "PAYEE055",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000455",
+    "account_id": "A0066",
+    "customer_id": "C016",
+    "amount": 1219.35,
+    "direction": "CREDIT",
+    "ts": "2026-03-09T21:50:29.313069",
+    "payee_id": "PAYEE076",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000456",
+    "account_id": "A0107",
+    "customer_id": "C007",
+    "amount": 750.71,
+    "direction": "CREDIT",
+    "ts": "2025-12-04T08:37:07.313069",
+    "payee_id": "PAYEE012",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000457",
+    "account_id": "A0038",
+    "customer_id": "C038",
+    "amount": 163.46,
+    "direction": "DEBIT",
+    "ts": "2025-10-06T22:46:11.313069",
+    "payee_id": "PAYEE050",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000458",
+    "account_id": "A0080",
+    "customer_id": "C030",
+    "amount": 1967.35,
+    "direction": "CREDIT",
+    "ts": "2026-02-27T08:35:50.313069",
+    "payee_id": "PAYEE064",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000459",
+    "account_id": "A0099",
+    "customer_id": "C049",
+    "amount": 343.55,
+    "direction": "DEBIT",
+    "ts": "2025-12-13T15:01:36.313069",
+    "payee_id": "PAYEE010",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000460",
+    "account_id": "A0092",
+    "customer_id": "C042",
+    "amount": 26.97,
+    "direction": "DEBIT",
+    "ts": "2025-12-23T18:53:04.313069",
+    "payee_id": "PAYEE056",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000461",
+    "account_id": "A0006",
+    "customer_id": "C006",
+    "amount": 1082.79,
+    "direction": "DEBIT",
+    "ts": "2026-01-30T00:13:32.313069",
+    "payee_id": "PAYEE045",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000462",
+    "account_id": "A0118",
+    "customer_id": "C018",
+    "amount": 165.92,
+    "direction": "CREDIT",
+    "ts": "2025-09-17T18:35:41.313069",
+    "payee_id": "PAYEE080",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000463",
+    "account_id": "A0027",
+    "customer_id": "C027",
+    "amount": 1644.75,
+    "direction": "DEBIT",
+    "ts": "2025-12-20T04:34:14.313069",
+    "payee_id": "PAYEE028",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000464",
+    "account_id": "A0064",
+    "customer_id": "C014",
+    "amount": 3327.42,
+    "direction": "CREDIT",
+    "ts": "2025-10-07T02:27:51.313069",
+    "payee_id": "PAYEE039",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000465",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 746.46,
+    "direction": "CREDIT",
+    "ts": "2026-01-27T10:10:55.313069",
+    "payee_id": "PAYEE020",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000466",
+    "account_id": "A0081",
+    "customer_id": "C031",
+    "amount": 191.98,
+    "direction": "DEBIT",
+    "ts": "2025-11-24T02:18:00.313069",
+    "payee_id": "PAYEE015",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000467",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 401.63,
+    "direction": "DEBIT",
+    "ts": "2025-11-23T22:35:32.313069",
+    "payee_id": "PAYEE032",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000468",
+    "account_id": "A0014",
+    "customer_id": "C014",
+    "amount": 7863.47,
+    "direction": "CREDIT",
+    "ts": "2025-12-09T02:34:58.313069",
+    "payee_id": "PAYEE061",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000469",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 542.68,
+    "direction": "CREDIT",
+    "ts": "2026-02-01T17:32:08.313069",
+    "payee_id": "PAYEE049",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000470",
+    "account_id": "A0041",
+    "customer_id": "C041",
+    "amount": 5420.77,
+    "direction": "DEBIT",
+    "ts": "2025-12-08T03:40:34.313069",
+    "payee_id": "PAYEE077",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000471",
+    "account_id": "A0063",
+    "customer_id": "C013",
+    "amount": 80.83,
+    "direction": "CREDIT",
+    "ts": "2025-11-07T13:51:35.313069",
+    "payee_id": "PAYEE063",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000472",
+    "account_id": "A0120",
+    "customer_id": "C020",
+    "amount": 696.79,
+    "direction": "CREDIT",
+    "ts": "2025-10-09T18:52:17.313069",
+    "payee_id": "PAYEE043",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000473",
+    "account_id": "A0115",
+    "customer_id": "C015",
+    "amount": 436.5,
+    "direction": "DEBIT",
+    "ts": "2025-11-06T13:05:12.313069",
+    "payee_id": "PAYEE050",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000474",
+    "account_id": "A0027",
+    "customer_id": "C027",
+    "amount": 254.07,
+    "direction": "CREDIT",
+    "ts": "2026-01-21T07:54:52.313069",
+    "payee_id": "PAYEE072",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000475",
+    "account_id": "A0114",
+    "customer_id": "C014",
+    "amount": 349.16,
+    "direction": "CREDIT",
+    "ts": "2025-10-20T07:21:02.313069",
+    "payee_id": "PAYEE034",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000476",
+    "account_id": "A0021",
+    "customer_id": "C021",
+    "amount": 524.95,
+    "direction": "DEBIT",
+    "ts": "2025-10-13T22:13:02.313069",
+    "payee_id": "PAYEE022",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000477",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 24.69,
+    "direction": "DEBIT",
+    "ts": "2025-10-15T18:10:55.313069",
+    "payee_id": "PAYEE062",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000478",
+    "account_id": "A0055",
+    "customer_id": "C005",
+    "amount": 733.57,
+    "direction": "DEBIT",
+    "ts": "2026-01-27T00:04:40.313069",
+    "payee_id": "PAYEE004",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000479",
+    "account_id": "A0082",
+    "customer_id": "C032",
+    "amount": 570.1,
+    "direction": "DEBIT",
+    "ts": "2026-01-25T08:08:25.313069",
+    "payee_id": "PAYEE019",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000480",
+    "account_id": "A0022",
+    "customer_id": "C022",
+    "amount": 67.63,
+    "direction": "CREDIT",
+    "ts": "2026-01-20T11:32:21.313069",
+    "payee_id": "PAYEE028",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000481",
+    "account_id": "A0116",
+    "customer_id": "C016",
+    "amount": 1723.51,
+    "direction": "CREDIT",
+    "ts": "2026-01-07T08:11:17.313069",
+    "payee_id": "PAYEE063",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000482",
+    "account_id": "A0032",
+    "customer_id": "C032",
+    "amount": 2863.13,
+    "direction": "CREDIT",
+    "ts": "2026-02-06T22:08:15.313069",
+    "payee_id": "PAYEE025",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000483",
+    "account_id": "A0090",
+    "customer_id": "C040",
+    "amount": 1205.63,
+    "direction": "DEBIT",
+    "ts": "2026-02-02T09:23:12.313069",
+    "payee_id": "PAYEE048",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000484",
+    "account_id": "A0026",
+    "customer_id": "C026",
+    "amount": 7261.73,
+    "direction": "CREDIT",
+    "ts": "2025-11-24T07:34:53.313069",
+    "payee_id": "PAYEE049",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000485",
+    "account_id": "A0034",
+    "customer_id": "C034",
+    "amount": 1458.81,
+    "direction": "DEBIT",
+    "ts": "2025-12-18T08:23:24.313069",
+    "payee_id": "PAYEE038",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000486",
+    "account_id": "A0118",
+    "customer_id": "C018",
+    "amount": 3341.19,
+    "direction": "DEBIT",
+    "ts": "2026-02-10T16:00:46.313069",
+    "payee_id": "PAYEE045",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000487",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 1134.2,
+    "direction": "CREDIT",
+    "ts": "2025-10-05T11:45:04.313069",
+    "payee_id": "PAYEE051",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000488",
+    "account_id": "A0034",
+    "customer_id": "C034",
+    "amount": 1193.68,
+    "direction": "DEBIT",
+    "ts": "2025-11-03T17:40:21.313069",
+    "payee_id": "PAYEE005",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000489",
+    "account_id": "A0070",
+    "customer_id": "C020",
+    "amount": 2493.84,
+    "direction": "CREDIT",
+    "ts": "2025-11-21T18:34:31.313069",
+    "payee_id": "PAYEE079",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000490",
+    "account_id": "A0097",
+    "customer_id": "C047",
+    "amount": 106.35,
+    "direction": "DEBIT",
+    "ts": "2026-01-17T13:11:07.313069",
+    "payee_id": "PAYEE057",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000491",
+    "account_id": "A0108",
+    "customer_id": "C008",
+    "amount": 574.87,
+    "direction": "CREDIT",
+    "ts": "2025-09-21T08:21:25.313069",
+    "payee_id": "PAYEE049",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000492",
+    "account_id": "A0075",
+    "customer_id": "C025",
+    "amount": 4059.97,
+    "direction": "CREDIT",
+    "ts": "2026-01-31T22:33:05.313069",
+    "payee_id": "PAYEE053",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000493",
+    "account_id": "A0083",
+    "customer_id": "C033",
+    "amount": 1283.52,
+    "direction": "CREDIT",
+    "ts": "2026-03-01T11:41:09.313069",
+    "payee_id": "PAYEE061",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000494",
+    "account_id": "A0003",
+    "customer_id": "C003",
+    "amount": 6469.84,
+    "direction": "CREDIT",
+    "ts": "2026-02-21T06:41:01.313069",
+    "payee_id": "PAYEE047",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000495",
+    "account_id": "A0073",
+    "customer_id": "C023",
+    "amount": 700.85,
+    "direction": "DEBIT",
+    "ts": "2025-12-30T23:04:22.313069",
+    "payee_id": "PAYEE012",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000496",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 84.35,
+    "direction": "DEBIT",
+    "ts": "2025-11-11T21:09:33.313069",
+    "payee_id": "PAYEE052",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000497",
+    "account_id": "A0014",
+    "customer_id": "C014",
+    "amount": 2775.37,
+    "direction": "CREDIT",
+    "ts": "2026-02-08T11:46:27.313069",
+    "payee_id": "PAYEE026",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000498",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 330.9,
+    "direction": "DEBIT",
+    "ts": "2025-12-21T04:34:14.313069",
+    "payee_id": "PAYEE002",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000499",
+    "account_id": "A0023",
+    "customer_id": "C023",
+    "amount": 2295.45,
+    "direction": "DEBIT",
+    "ts": "2026-02-07T06:14:08.313069",
+    "payee_id": "PAYEE055",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000500",
+    "account_id": "A0073",
+    "customer_id": "C023",
+    "amount": 4628.95,
+    "direction": "DEBIT",
+    "ts": "2025-12-28T15:52:19.313069",
+    "payee_id": "PAYEE033",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000501",
+    "account_id": "A0019",
+    "customer_id": "C019",
+    "amount": 304.97,
+    "direction": "CREDIT",
+    "ts": "2026-02-06T05:15:54.313069",
+    "payee_id": "PAYEE006",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000502",
+    "account_id": "A0077",
+    "customer_id": "C027",
+    "amount": 1361.14,
+    "direction": "DEBIT",
+    "ts": "2025-11-14T08:54:13.313069",
+    "payee_id": "PAYEE011",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000503",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 2380.67,
+    "direction": "CREDIT",
+    "ts": "2025-12-06T08:19:21.313069",
+    "payee_id": "PAYEE051",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000504",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 3305.55,
+    "direction": "CREDIT",
+    "ts": "2025-09-26T23:54:53.313069",
+    "payee_id": "PAYEE013",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000505",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 191.24,
+    "direction": "DEBIT",
+    "ts": "2025-10-01T10:52:35.313069",
+    "payee_id": "PAYEE072",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000506",
+    "account_id": "A0042",
+    "customer_id": "C042",
+    "amount": 3826.46,
+    "direction": "DEBIT",
+    "ts": "2026-02-22T00:45:21.313069",
+    "payee_id": "PAYEE020",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000507",
+    "account_id": "A0098",
+    "customer_id": "C048",
+    "amount": 289.14,
+    "direction": "CREDIT",
+    "ts": "2025-10-02T15:37:21.313069",
+    "payee_id": "PAYEE018",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000508",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 1067.96,
+    "direction": "DEBIT",
+    "ts": "2025-11-20T04:43:24.313069",
+    "payee_id": "PAYEE071",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000509",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 352.96,
+    "direction": "DEBIT",
+    "ts": "2025-09-17T02:57:33.313069",
+    "payee_id": "PAYEE076",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000510",
+    "account_id": "A0039",
+    "customer_id": "C039",
+    "amount": 253.4,
+    "direction": "CREDIT",
+    "ts": "2025-09-19T03:58:41.313069",
+    "payee_id": "PAYEE072",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000511",
+    "account_id": "A0026",
+    "customer_id": "C026",
+    "amount": 435.91,
+    "direction": "CREDIT",
+    "ts": "2025-12-22T15:29:37.313069",
+    "payee_id": "PAYEE048",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000512",
+    "account_id": "A0052",
+    "customer_id": "C002",
+    "amount": 23.97,
+    "direction": "CREDIT",
+    "ts": "2025-09-30T15:59:22.313069",
+    "payee_id": "PAYEE066",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000513",
+    "account_id": "A0064",
+    "customer_id": "C014",
+    "amount": 1497.09,
+    "direction": "CREDIT",
+    "ts": "2026-02-02T08:23:07.313069",
+    "payee_id": "PAYEE030",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000514",
+    "account_id": "A0108",
+    "customer_id": "C008",
+    "amount": 3155.04,
+    "direction": "DEBIT",
+    "ts": "2025-10-08T22:31:33.313069",
+    "payee_id": "PAYEE068",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000515",
+    "account_id": "A0005",
+    "customer_id": "C005",
+    "amount": 2220.12,
+    "direction": "DEBIT",
+    "ts": "2026-01-15T07:59:28.313069",
+    "payee_id": "PAYEE003",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000516",
+    "account_id": "A0055",
+    "customer_id": "C005",
+    "amount": 2358.52,
+    "direction": "CREDIT",
+    "ts": "2025-10-08T16:14:46.313069",
+    "payee_id": "PAYEE030",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000517",
+    "account_id": "A0005",
+    "customer_id": "C005",
+    "amount": 1060.66,
+    "direction": "CREDIT",
+    "ts": "2025-09-23T16:24:24.313069",
+    "payee_id": "PAYEE031",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000518",
+    "account_id": "A0042",
+    "customer_id": "C042",
+    "amount": 2446.55,
+    "direction": "CREDIT",
+    "ts": "2025-11-22T02:11:22.313069",
+    "payee_id": "PAYEE023",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000519",
+    "account_id": "A0035",
+    "customer_id": "C035",
+    "amount": 3088.73,
+    "direction": "DEBIT",
+    "ts": "2025-12-05T23:37:56.313069",
+    "payee_id": "PAYEE065",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000520",
+    "account_id": "A0003",
+    "customer_id": "C003",
+    "amount": 861.21,
+    "direction": "DEBIT",
+    "ts": "2025-11-29T09:51:26.313069",
+    "payee_id": "PAYEE011",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000521",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 1410.49,
+    "direction": "CREDIT",
+    "ts": "2026-01-14T10:52:37.313069",
+    "payee_id": "PAYEE057",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000522",
+    "account_id": "A0032",
+    "customer_id": "C032",
+    "amount": 2061.51,
+    "direction": "DEBIT",
+    "ts": "2025-11-24T01:10:29.313069",
+    "payee_id": "PAYEE042",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000523",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 1541.59,
+    "direction": "CREDIT",
+    "ts": "2026-03-08T17:51:21.313069",
+    "payee_id": "PAYEE059",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000524",
+    "account_id": "A0023",
+    "customer_id": "C023",
+    "amount": 410.71,
+    "direction": "DEBIT",
+    "ts": "2025-11-30T15:06:45.313069",
+    "payee_id": "PAYEE037",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000525",
+    "account_id": "A0009",
+    "customer_id": "C009",
+    "amount": 3911.8,
+    "direction": "CREDIT",
+    "ts": "2026-02-14T01:16:00.313069",
+    "payee_id": "PAYEE031",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000526",
+    "account_id": "A0014",
+    "customer_id": "C014",
+    "amount": 373.39,
+    "direction": "CREDIT",
+    "ts": "2025-10-15T21:13:16.313069",
+    "payee_id": "PAYEE025",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000527",
+    "account_id": "A0064",
+    "customer_id": "C014",
+    "amount": 1421.65,
+    "direction": "DEBIT",
+    "ts": "2025-12-14T20:57:34.313069",
+    "payee_id": "PAYEE066",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000528",
+    "account_id": "A0056",
+    "customer_id": "C006",
+    "amount": 2800.02,
+    "direction": "CREDIT",
+    "ts": "2026-01-09T18:10:14.313069",
+    "payee_id": "PAYEE048",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000529",
+    "account_id": "A0086",
+    "customer_id": "C036",
+    "amount": 678.68,
+    "direction": "DEBIT",
+    "ts": "2026-03-02T18:14:38.313069",
+    "payee_id": "PAYEE074",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000530",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 651.83,
+    "direction": "DEBIT",
+    "ts": "2026-02-28T16:10:42.313069",
+    "payee_id": "PAYEE013",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000531",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 568.0,
+    "direction": "CREDIT",
+    "ts": "2025-11-28T04:39:38.313069",
+    "payee_id": "PAYEE065",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000532",
+    "account_id": "A0051",
+    "customer_id": "C001",
+    "amount": 2307.45,
+    "direction": "DEBIT",
+    "ts": "2025-09-16T13:38:57.313069",
+    "payee_id": "PAYEE073",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000533",
+    "account_id": "A0101",
+    "customer_id": "C001",
+    "amount": 702.61,
+    "direction": "CREDIT",
+    "ts": "2026-01-07T05:32:40.313069",
+    "payee_id": "PAYEE043",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000534",
+    "account_id": "A0107",
+    "customer_id": "C007",
+    "amount": 3869.63,
+    "direction": "CREDIT",
+    "ts": "2025-11-02T07:19:38.313069",
+    "payee_id": "PAYEE056",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000535",
+    "account_id": "A0116",
+    "customer_id": "C016",
+    "amount": 1419.18,
+    "direction": "DEBIT",
+    "ts": "2026-02-24T16:08:24.313069",
+    "payee_id": "PAYEE034",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000536",
+    "account_id": "A0079",
+    "customer_id": "C029",
+    "amount": 3893.37,
+    "direction": "CREDIT",
+    "ts": "2026-01-17T21:42:25.313069",
+    "payee_id": "PAYEE070",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000537",
+    "account_id": "A0049",
+    "customer_id": "C049",
+    "amount": 772.13,
+    "direction": "DEBIT",
+    "ts": "2026-02-16T11:37:29.313069",
+    "payee_id": "PAYEE075",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000538",
+    "account_id": "A0077",
+    "customer_id": "C027",
+    "amount": 50.03,
+    "direction": "DEBIT",
+    "ts": "2026-02-18T06:51:08.313069",
+    "payee_id": "PAYEE052",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000539",
+    "account_id": "A0063",
+    "customer_id": "C013",
+    "amount": 502.68,
+    "direction": "DEBIT",
+    "ts": "2026-01-25T15:44:37.313069",
+    "payee_id": "PAYEE046",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000540",
+    "account_id": "A0083",
+    "customer_id": "C033",
+    "amount": 344.13,
+    "direction": "CREDIT",
+    "ts": "2025-09-28T14:47:28.313069",
+    "payee_id": "PAYEE071",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000541",
+    "account_id": "A0064",
+    "customer_id": "C014",
+    "amount": 184.11,
+    "direction": "DEBIT",
+    "ts": "2025-10-21T13:37:08.313069",
+    "payee_id": "PAYEE057",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000542",
+    "account_id": "A0072",
+    "customer_id": "C022",
+    "amount": 1966.45,
+    "direction": "CREDIT",
+    "ts": "2026-01-11T11:43:52.313069",
+    "payee_id": "PAYEE067",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000543",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 1508.79,
+    "direction": "DEBIT",
+    "ts": "2025-11-08T08:21:27.313069",
+    "payee_id": "PAYEE037",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000544",
+    "account_id": "A0073",
+    "customer_id": "C023",
+    "amount": 422.34,
+    "direction": "CREDIT",
+    "ts": "2026-01-31T05:15:55.313069",
+    "payee_id": "PAYEE034",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000545",
+    "account_id": "A0076",
+    "customer_id": "C026",
+    "amount": 1456.08,
+    "direction": "DEBIT",
+    "ts": "2025-10-30T05:53:06.313069",
+    "payee_id": "PAYEE007",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000546",
+    "account_id": "A0071",
+    "customer_id": "C021",
+    "amount": 2014.47,
+    "direction": "DEBIT",
+    "ts": "2025-11-11T09:36:03.313069",
+    "payee_id": "PAYEE071",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000547",
+    "account_id": "A0038",
+    "customer_id": "C038",
+    "amount": 1063.72,
+    "direction": "DEBIT",
+    "ts": "2025-10-11T20:51:33.313069",
+    "payee_id": "PAYEE005",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000548",
+    "account_id": "A0009",
+    "customer_id": "C009",
+    "amount": 41.7,
+    "direction": "CREDIT",
+    "ts": "2025-10-14T11:29:09.313069",
+    "payee_id": "PAYEE061",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000549",
+    "account_id": "A0101",
+    "customer_id": "C001",
+    "amount": 499.83,
+    "direction": "DEBIT",
+    "ts": "2026-02-22T23:29:21.313069",
+    "payee_id": "PAYEE002",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000550",
+    "account_id": "A0076",
+    "customer_id": "C026",
+    "amount": 4551.44,
+    "direction": "CREDIT",
+    "ts": "2026-02-21T13:47:30.313069",
+    "payee_id": "PAYEE075",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000551",
+    "account_id": "A0118",
+    "customer_id": "C018",
+    "amount": 39.77,
+    "direction": "CREDIT",
+    "ts": "2025-12-28T20:19:34.313069",
+    "payee_id": "PAYEE009",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000552",
+    "account_id": "A0001",
+    "customer_id": "C001",
+    "amount": 205.87,
+    "direction": "DEBIT",
+    "ts": "2025-11-06T04:00:17.313069",
+    "payee_id": "PAYEE019",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000553",
+    "account_id": "A0028",
+    "customer_id": "C028",
+    "amount": 654.27,
+    "direction": "CREDIT",
+    "ts": "2025-09-13T23:37:02.313069",
+    "payee_id": "PAYEE073",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000554",
+    "account_id": "A0056",
+    "customer_id": "C006",
+    "amount": 126.0,
+    "direction": "DEBIT",
+    "ts": "2025-09-18T18:45:33.313069",
+    "payee_id": "PAYEE044",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000555",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 159.6,
+    "direction": "DEBIT",
+    "ts": "2026-01-03T09:25:40.313069",
+    "payee_id": "PAYEE046",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000556",
+    "account_id": "A0009",
+    "customer_id": "C009",
+    "amount": 486.84,
+    "direction": "DEBIT",
+    "ts": "2025-12-03T07:44:18.313069",
+    "payee_id": "PAYEE013",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000557",
+    "account_id": "A0078",
+    "customer_id": "C028",
+    "amount": 1273.21,
+    "direction": "CREDIT",
+    "ts": "2026-02-09T07:47:08.313069",
+    "payee_id": "PAYEE001",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000558",
+    "account_id": "A0032",
+    "customer_id": "C032",
+    "amount": 527.07,
+    "direction": "DEBIT",
+    "ts": "2025-09-19T18:51:13.313069",
+    "payee_id": "PAYEE013",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000559",
+    "account_id": "A0007",
+    "customer_id": "C007",
+    "amount": 6080.99,
+    "direction": "CREDIT",
+    "ts": "2026-02-24T04:57:56.313069",
+    "payee_id": "PAYEE003",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000560",
+    "account_id": "A0056",
+    "customer_id": "C006",
+    "amount": 66.62,
+    "direction": "CREDIT",
+    "ts": "2025-11-10T17:44:06.313069",
+    "payee_id": "PAYEE017",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000561",
+    "account_id": "A0076",
+    "customer_id": "C026",
+    "amount": 1037.91,
+    "direction": "CREDIT",
+    "ts": "2025-10-02T19:45:36.313069",
+    "payee_id": "PAYEE050",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000562",
+    "account_id": "A0006",
+    "customer_id": "C006",
+    "amount": 1078.9,
+    "direction": "CREDIT",
+    "ts": "2025-10-08T21:42:04.313069",
+    "payee_id": "PAYEE031",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000563",
+    "account_id": "A0075",
+    "customer_id": "C025",
+    "amount": 2104.58,
+    "direction": "DEBIT",
+    "ts": "2026-02-25T18:11:48.313069",
+    "payee_id": "PAYEE044",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000564",
+    "account_id": "A0024",
+    "customer_id": "C024",
+    "amount": 1447.43,
+    "direction": "CREDIT",
+    "ts": "2025-12-23T18:36:20.313069",
+    "payee_id": "PAYEE026",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000565",
+    "account_id": "A0110",
+    "customer_id": "C010",
+    "amount": 1296.1,
+    "direction": "DEBIT",
+    "ts": "2025-10-04T18:48:02.313069",
+    "payee_id": "PAYEE044",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000566",
+    "account_id": "A0047",
+    "customer_id": "C047",
+    "amount": 3392.3,
+    "direction": "DEBIT",
+    "ts": "2026-01-30T05:46:41.313069",
+    "payee_id": "PAYEE018",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000567",
+    "account_id": "A0014",
+    "customer_id": "C014",
+    "amount": 560.46,
+    "direction": "CREDIT",
+    "ts": "2026-02-22T14:07:06.313069",
+    "payee_id": "PAYEE070",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000568",
+    "account_id": "A0111",
+    "customer_id": "C011",
+    "amount": 382.82,
+    "direction": "CREDIT",
+    "ts": "2025-09-21T12:11:30.313069",
+    "payee_id": "PAYEE038",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000569",
+    "account_id": "A0110",
+    "customer_id": "C010",
+    "amount": 36.43,
+    "direction": "CREDIT",
+    "ts": "2025-10-26T05:55:56.313069",
+    "payee_id": "PAYEE079",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000570",
+    "account_id": "A0110",
+    "customer_id": "C010",
+    "amount": 131.19,
+    "direction": "CREDIT",
+    "ts": "2026-01-11T01:08:15.313069",
+    "payee_id": "PAYEE010",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000571",
+    "account_id": "A0117",
+    "customer_id": "C017",
+    "amount": 457.42,
+    "direction": "DEBIT",
+    "ts": "2026-02-27T13:51:32.313069",
+    "payee_id": "PAYEE045",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000572",
+    "account_id": "A0096",
+    "customer_id": "C046",
+    "amount": 763.69,
+    "direction": "CREDIT",
+    "ts": "2025-11-30T06:23:48.313069",
+    "payee_id": "PAYEE006",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000573",
+    "account_id": "A0066",
+    "customer_id": "C016",
+    "amount": 588.68,
+    "direction": "DEBIT",
+    "ts": "2025-10-07T05:40:27.313069",
+    "payee_id": "PAYEE067",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000574",
+    "account_id": "A0037",
+    "customer_id": "C037",
+    "amount": 3432.08,
+    "direction": "CREDIT",
+    "ts": "2025-09-16T13:43:11.313069",
+    "payee_id": "PAYEE063",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000575",
+    "account_id": "A0024",
+    "customer_id": "C024",
+    "amount": 1991.84,
+    "direction": "DEBIT",
+    "ts": "2026-02-07T13:20:09.313069",
+    "payee_id": "PAYEE033",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000576",
+    "account_id": "A0010",
+    "customer_id": "C010",
+    "amount": 212.71,
+    "direction": "DEBIT",
+    "ts": "2026-03-07T22:30:33.313069",
+    "payee_id": "PAYEE052",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000577",
+    "account_id": "A0052",
+    "customer_id": "C002",
+    "amount": 293.7,
+    "direction": "DEBIT",
+    "ts": "2025-10-01T04:23:34.313069",
+    "payee_id": "PAYEE057",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000578",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 1308.91,
+    "direction": "DEBIT",
+    "ts": "2025-11-09T00:32:27.313069",
+    "payee_id": "PAYEE018",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000579",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 170.89,
+    "direction": "CREDIT",
+    "ts": "2026-02-25T23:53:53.313069",
+    "payee_id": "PAYEE039",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000580",
+    "account_id": "A0091",
+    "customer_id": "C041",
+    "amount": 740.21,
+    "direction": "CREDIT",
+    "ts": "2025-11-25T07:20:56.313069",
+    "payee_id": "PAYEE058",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000581",
+    "account_id": "A0118",
+    "customer_id": "C018",
+    "amount": 816.83,
+    "direction": "DEBIT",
+    "ts": "2025-11-28T20:48:55.313069",
+    "payee_id": "PAYEE066",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000582",
+    "account_id": "A0012",
+    "customer_id": "C012",
+    "amount": 2662.18,
+    "direction": "CREDIT",
+    "ts": "2025-11-24T23:13:08.313069",
+    "payee_id": "PAYEE012",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000583",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 654.43,
+    "direction": "CREDIT",
+    "ts": "2026-02-09T23:52:28.313069",
+    "payee_id": "PAYEE071",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000584",
+    "account_id": "A0045",
+    "customer_id": "C045",
+    "amount": 488.09,
+    "direction": "CREDIT",
+    "ts": "2026-01-09T20:09:44.313069",
+    "payee_id": "PAYEE020",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000585",
+    "account_id": "A0058",
+    "customer_id": "C008",
+    "amount": 68.24,
+    "direction": "DEBIT",
+    "ts": "2026-02-24T02:18:33.313069",
+    "payee_id": "PAYEE043",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000586",
+    "account_id": "A0082",
+    "customer_id": "C032",
+    "amount": 849.76,
+    "direction": "CREDIT",
+    "ts": "2025-12-23T09:13:04.313069",
+    "payee_id": "PAYEE041",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000587",
+    "account_id": "A0094",
+    "customer_id": "C044",
+    "amount": 1888.76,
+    "direction": "CREDIT",
+    "ts": "2025-11-10T07:51:22.313069",
+    "payee_id": "PAYEE025",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000588",
+    "account_id": "A0100",
+    "customer_id": "C050",
+    "amount": 706.45,
+    "direction": "DEBIT",
+    "ts": "2025-10-20T08:14:11.313069",
+    "payee_id": "PAYEE026",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000589",
+    "account_id": "A0048",
+    "customer_id": "C048",
+    "amount": 2382.52,
+    "direction": "DEBIT",
+    "ts": "2025-12-19T13:28:26.313069",
+    "payee_id": "PAYEE069",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000590",
+    "account_id": "A0080",
+    "customer_id": "C030",
+    "amount": 4246.46,
+    "direction": "CREDIT",
+    "ts": "2025-10-21T12:26:31.313069",
+    "payee_id": "PAYEE020",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000591",
+    "account_id": "A0079",
+    "customer_id": "C029",
+    "amount": 521.01,
+    "direction": "DEBIT",
+    "ts": "2025-11-16T14:36:01.313069",
+    "payee_id": "PAYEE025",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000592",
+    "account_id": "A0079",
+    "customer_id": "C029",
+    "amount": 331.43,
+    "direction": "DEBIT",
+    "ts": "2026-01-16T19:55:29.313069",
+    "payee_id": "PAYEE068",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000593",
+    "account_id": "A0110",
+    "customer_id": "C010",
+    "amount": 2321.93,
+    "direction": "DEBIT",
+    "ts": "2025-10-31T07:01:19.313069",
+    "payee_id": "PAYEE031",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000594",
+    "account_id": "A0030",
+    "customer_id": "C030",
+    "amount": 2218.02,
+    "direction": "CREDIT",
+    "ts": "2026-02-19T09:16:06.313069",
+    "payee_id": "PAYEE057",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000595",
+    "account_id": "A0102",
+    "customer_id": "C002",
+    "amount": 3026.89,
+    "direction": "DEBIT",
+    "ts": "2025-10-12T16:48:57.313069",
+    "payee_id": "PAYEE067",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000596",
+    "account_id": "A0053",
+    "customer_id": "C003",
+    "amount": 23.78,
+    "direction": "DEBIT",
+    "ts": "2025-10-26T18:59:39.313069",
+    "payee_id": "PAYEE001",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000597",
+    "account_id": "A0030",
+    "customer_id": "C030",
+    "amount": 2605.92,
+    "direction": "DEBIT",
+    "ts": "2025-09-14T14:30:35.313069",
+    "payee_id": "PAYEE037",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000598",
+    "account_id": "A0064",
+    "customer_id": "C014",
+    "amount": 318.58,
+    "direction": "DEBIT",
+    "ts": "2026-01-23T16:15:51.313069",
+    "payee_id": "PAYEE050",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000599",
+    "account_id": "A0002",
+    "customer_id": "C002",
+    "amount": 724.2,
+    "direction": "DEBIT",
+    "ts": "2025-11-12T12:51:01.313069",
+    "payee_id": "PAYEE053",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000600",
+    "account_id": "A0048",
+    "customer_id": "C048",
+    "amount": 630.91,
+    "direction": "DEBIT",
+    "ts": "2025-12-11T22:31:15.313069",
+    "payee_id": "PAYEE011",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000601",
+    "account_id": "A0087",
+    "customer_id": "C037",
+    "amount": 461.98,
+    "direction": "CREDIT",
+    "ts": "2025-10-16T20:53:56.313069",
+    "payee_id": "PAYEE053",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000602",
+    "account_id": "A0061",
+    "customer_id": "C011",
+    "amount": 1734.09,
+    "direction": "DEBIT",
+    "ts": "2026-01-04T10:05:40.313069",
+    "payee_id": "PAYEE005",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000603",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 2778.03,
+    "direction": "CREDIT",
+    "ts": "2025-10-14T01:37:41.313069",
+    "payee_id": "PAYEE006",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000604",
+    "account_id": "A0094",
+    "customer_id": "C044",
+    "amount": 296.48,
+    "direction": "DEBIT",
+    "ts": "2026-01-29T15:57:33.313069",
+    "payee_id": "PAYEE019",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000605",
+    "account_id": "A0031",
+    "customer_id": "C031",
+    "amount": 1100.18,
+    "direction": "DEBIT",
+    "ts": "2026-02-24T08:10:58.313069",
+    "payee_id": "PAYEE029",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000606",
+    "account_id": "A0070",
+    "customer_id": "C020",
+    "amount": 19.84,
+    "direction": "CREDIT",
+    "ts": "2025-11-25T20:25:38.313069",
+    "payee_id": "PAYEE014",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000607",
+    "account_id": "A0089",
+    "customer_id": "C039",
+    "amount": 1451.41,
+    "direction": "DEBIT",
+    "ts": "2025-11-10T17:35:23.313069",
+    "payee_id": "PAYEE040",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000608",
+    "account_id": "A0095",
+    "customer_id": "C045",
+    "amount": 373.11,
+    "direction": "DEBIT",
+    "ts": "2026-01-14T09:37:14.313069",
+    "payee_id": "PAYEE010",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000609",
+    "account_id": "A0051",
+    "customer_id": "C001",
+    "amount": 87.22,
+    "direction": "DEBIT",
+    "ts": "2026-02-19T18:22:56.313069",
+    "payee_id": "PAYEE001",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000610",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 2958.08,
+    "direction": "DEBIT",
+    "ts": "2025-09-14T12:37:52.313069",
+    "payee_id": "PAYEE069",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000611",
+    "account_id": "A0051",
+    "customer_id": "C001",
+    "amount": 2491.41,
+    "direction": "DEBIT",
+    "ts": "2025-11-12T22:04:37.313069",
+    "payee_id": "PAYEE042",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000612",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 4195.53,
+    "direction": "CREDIT",
+    "ts": "2026-01-28T05:21:27.313069",
+    "payee_id": "PAYEE011",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000613",
+    "account_id": "A0067",
+    "customer_id": "C017",
+    "amount": 2895.4,
+    "direction": "CREDIT",
+    "ts": "2025-12-05T18:57:18.313069",
+    "payee_id": "PAYEE064",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000614",
+    "account_id": "A0006",
+    "customer_id": "C006",
+    "amount": 220.67,
+    "direction": "CREDIT",
+    "ts": "2025-12-18T09:03:06.313069",
+    "payee_id": "PAYEE027",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000615",
+    "account_id": "A0108",
+    "customer_id": "C008",
+    "amount": 1915.69,
+    "direction": "CREDIT",
+    "ts": "2026-01-22T02:40:16.313069",
+    "payee_id": "PAYEE080",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000616",
+    "account_id": "A0117",
+    "customer_id": "C017",
+    "amount": 1775.86,
+    "direction": "DEBIT",
+    "ts": "2026-01-06T20:58:53.313069",
+    "payee_id": "PAYEE045",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000617",
+    "account_id": "A0041",
+    "customer_id": "C041",
+    "amount": 359.54,
+    "direction": "DEBIT",
+    "ts": "2025-10-10T13:57:36.313069",
+    "payee_id": "PAYEE048",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000618",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 516.22,
+    "direction": "CREDIT",
+    "ts": "2025-09-26T22:22:58.313069",
+    "payee_id": "PAYEE019",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000619",
+    "account_id": "A0003",
+    "customer_id": "C003",
+    "amount": 655.32,
+    "direction": "DEBIT",
+    "ts": "2025-11-28T17:17:33.313069",
+    "payee_id": "PAYEE060",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000620",
+    "account_id": "A0015",
+    "customer_id": "C015",
+    "amount": 885.45,
+    "direction": "CREDIT",
+    "ts": "2025-10-09T03:36:57.313069",
+    "payee_id": "PAYEE074",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000621",
+    "account_id": "A0007",
+    "customer_id": "C007",
+    "amount": 4596.59,
+    "direction": "DEBIT",
+    "ts": "2026-03-05T21:23:57.313069",
+    "payee_id": "PAYEE007",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000622",
+    "account_id": "A0022",
+    "customer_id": "C022",
+    "amount": 465.89,
+    "direction": "DEBIT",
+    "ts": "2026-02-06T05:38:03.313069",
+    "payee_id": "PAYEE076",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000623",
+    "account_id": "A0047",
+    "customer_id": "C047",
+    "amount": 2171.34,
+    "direction": "CREDIT",
+    "ts": "2026-02-13T13:12:12.313069",
+    "payee_id": "PAYEE038",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000624",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 418.72,
+    "direction": "DEBIT",
+    "ts": "2026-01-22T12:53:42.313069",
+    "payee_id": "PAYEE019",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000625",
+    "account_id": "A0034",
+    "customer_id": "C034",
+    "amount": 2448.22,
+    "direction": "CREDIT",
+    "ts": "2026-02-03T06:13:57.313069",
+    "payee_id": "PAYEE073",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000626",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 135.1,
+    "direction": "DEBIT",
+    "ts": "2025-09-20T16:39:17.313069",
+    "payee_id": "PAYEE076",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000627",
+    "account_id": "A0058",
+    "customer_id": "C008",
+    "amount": 1962.66,
+    "direction": "DEBIT",
+    "ts": "2025-10-15T01:32:52.313069",
+    "payee_id": "PAYEE014",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000628",
+    "account_id": "A0003",
+    "customer_id": "C003",
+    "amount": 2446.38,
+    "direction": "DEBIT",
+    "ts": "2025-11-10T04:57:44.313069",
+    "payee_id": "PAYEE075",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000629",
+    "account_id": "A0067",
+    "customer_id": "C017",
+    "amount": 1248.79,
+    "direction": "DEBIT",
+    "ts": "2025-10-15T11:31:22.313069",
+    "payee_id": "PAYEE043",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000630",
+    "account_id": "A0019",
+    "customer_id": "C019",
+    "amount": 1285.77,
+    "direction": "CREDIT",
+    "ts": "2026-01-25T08:20:18.313069",
+    "payee_id": "PAYEE005",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000631",
+    "account_id": "A0024",
+    "customer_id": "C024",
+    "amount": 2359.55,
+    "direction": "DEBIT",
+    "ts": "2025-09-29T02:54:22.313069",
+    "payee_id": "PAYEE046",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000632",
+    "account_id": "A0022",
+    "customer_id": "C022",
+    "amount": 778.08,
+    "direction": "CREDIT",
+    "ts": "2025-10-03T23:10:17.313069",
+    "payee_id": "PAYEE003",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000633",
+    "account_id": "A0105",
+    "customer_id": "C005",
+    "amount": 1320.41,
+    "direction": "CREDIT",
+    "ts": "2026-02-03T23:23:48.313069",
+    "payee_id": "PAYEE003",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000634",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 788.0,
+    "direction": "CREDIT",
+    "ts": "2025-11-09T16:13:22.313069",
+    "payee_id": "PAYEE075",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000635",
+    "account_id": "A0040",
+    "customer_id": "C040",
+    "amount": 800.24,
+    "direction": "DEBIT",
+    "ts": "2025-11-07T16:50:21.313069",
+    "payee_id": "PAYEE045",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000636",
+    "account_id": "A0060",
+    "customer_id": "C010",
+    "amount": 5238.99,
+    "direction": "DEBIT",
+    "ts": "2026-01-28T04:23:44.313069",
+    "payee_id": "PAYEE026",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000637",
+    "account_id": "A0068",
+    "customer_id": "C018",
+    "amount": 751.76,
+    "direction": "DEBIT",
+    "ts": "2025-11-02T12:44:59.313069",
+    "payee_id": "PAYEE022",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000638",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 344.84,
+    "direction": "CREDIT",
+    "ts": "2026-01-03T06:12:54.313069",
+    "payee_id": "PAYEE027",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000639",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 3232.24,
+    "direction": "CREDIT",
+    "ts": "2025-11-19T15:23:51.313069",
+    "payee_id": "PAYEE037",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000640",
+    "account_id": "A0026",
+    "customer_id": "C026",
+    "amount": 3732.66,
+    "direction": "DEBIT",
+    "ts": "2026-01-09T11:58:02.313069",
+    "payee_id": "PAYEE079",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000641",
+    "account_id": "A0024",
+    "customer_id": "C024",
+    "amount": 4384.53,
+    "direction": "CREDIT",
+    "ts": "2025-11-01T08:52:25.313069",
+    "payee_id": "PAYEE052",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000642",
+    "account_id": "A0066",
+    "customer_id": "C016",
+    "amount": 1162.99,
+    "direction": "CREDIT",
+    "ts": "2025-10-17T16:53:44.313069",
+    "payee_id": "PAYEE069",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000643",
+    "account_id": "A0070",
+    "customer_id": "C020",
+    "amount": 1472.27,
+    "direction": "DEBIT",
+    "ts": "2026-03-01T07:57:04.313069",
+    "payee_id": "PAYEE013",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000644",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 136.78,
+    "direction": "CREDIT",
+    "ts": "2026-03-03T17:03:22.313069",
+    "payee_id": "PAYEE002",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000645",
+    "account_id": "A0104",
+    "customer_id": "C004",
+    "amount": 938.97,
+    "direction": "DEBIT",
+    "ts": "2025-11-16T05:17:40.313069",
+    "payee_id": "PAYEE063",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000646",
+    "account_id": "A0120",
+    "customer_id": "C020",
+    "amount": 541.28,
+    "direction": "DEBIT",
+    "ts": "2025-11-11T18:35:39.313069",
+    "payee_id": "PAYEE004",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000647",
+    "account_id": "A0108",
+    "customer_id": "C008",
+    "amount": 54.05,
+    "direction": "DEBIT",
+    "ts": "2025-12-28T03:47:13.313069",
+    "payee_id": "PAYEE054",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000648",
+    "account_id": "A0015",
+    "customer_id": "C015",
+    "amount": 2260.5,
+    "direction": "DEBIT",
+    "ts": "2026-02-23T23:39:31.313069",
+    "payee_id": "PAYEE025",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000649",
+    "account_id": "A0042",
+    "customer_id": "C042",
+    "amount": 1967.21,
+    "direction": "DEBIT",
+    "ts": "2026-02-17T03:38:06.313069",
+    "payee_id": "PAYEE012",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000650",
+    "account_id": "A0072",
+    "customer_id": "C022",
+    "amount": 538.38,
+    "direction": "CREDIT",
+    "ts": "2026-01-10T19:04:54.313069",
+    "payee_id": "PAYEE013",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000651",
+    "account_id": "A0086",
+    "customer_id": "C036",
+    "amount": 1264.17,
+    "direction": "CREDIT",
+    "ts": "2025-12-25T11:15:03.313069",
+    "payee_id": "PAYEE014",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000652",
+    "account_id": "A0120",
+    "customer_id": "C020",
+    "amount": 130.18,
+    "direction": "DEBIT",
+    "ts": "2025-12-09T21:41:01.313069",
+    "payee_id": "PAYEE077",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000653",
+    "account_id": "A0093",
+    "customer_id": "C043",
+    "amount": 445.12,
+    "direction": "DEBIT",
+    "ts": "2025-10-16T18:04:43.313069",
+    "payee_id": "PAYEE065",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000654",
+    "account_id": "A0021",
+    "customer_id": "C021",
+    "amount": 5331.69,
+    "direction": "DEBIT",
+    "ts": "2026-03-02T15:50:11.313069",
+    "payee_id": "PAYEE068",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000655",
+    "account_id": "A0044",
+    "customer_id": "C044",
+    "amount": 139.25,
+    "direction": "CREDIT",
+    "ts": "2025-10-30T17:12:22.313069",
+    "payee_id": "PAYEE048",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000656",
+    "account_id": "A0006",
+    "customer_id": "C006",
+    "amount": 228.18,
+    "direction": "DEBIT",
+    "ts": "2025-11-02T02:05:43.313069",
+    "payee_id": "PAYEE034",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000657",
+    "account_id": "A0018",
+    "customer_id": "C018",
+    "amount": 437.7,
+    "direction": "DEBIT",
+    "ts": "2025-10-27T09:48:40.313069",
+    "payee_id": "PAYEE018",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000658",
+    "account_id": "A0020",
+    "customer_id": "C020",
+    "amount": 3848.46,
+    "direction": "DEBIT",
+    "ts": "2025-11-23T06:04:03.313069",
+    "payee_id": "PAYEE007",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000659",
+    "account_id": "A0116",
+    "customer_id": "C016",
+    "amount": 412.1,
+    "direction": "DEBIT",
+    "ts": "2026-01-01T06:37:32.313069",
+    "payee_id": "PAYEE056",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000660",
+    "account_id": "A0041",
+    "customer_id": "C041",
+    "amount": 500.53,
+    "direction": "CREDIT",
+    "ts": "2025-10-13T05:00:32.313069",
+    "payee_id": "PAYEE034",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000661",
+    "account_id": "A0058",
+    "customer_id": "C008",
+    "amount": 2486.54,
+    "direction": "CREDIT",
+    "ts": "2025-10-06T18:10:06.313069",
+    "payee_id": "PAYEE011",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000662",
+    "account_id": "A0089",
+    "customer_id": "C039",
+    "amount": 114.41,
+    "direction": "DEBIT",
+    "ts": "2025-11-05T16:02:14.313069",
+    "payee_id": "PAYEE073",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000663",
+    "account_id": "A0018",
+    "customer_id": "C018",
+    "amount": 5990.68,
+    "direction": "CREDIT",
+    "ts": "2025-12-14T11:39:30.313069",
+    "payee_id": "PAYEE057",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000664",
+    "account_id": "A0106",
+    "customer_id": "C006",
+    "amount": 956.23,
+    "direction": "CREDIT",
+    "ts": "2025-10-16T14:02:03.313069",
+    "payee_id": "PAYEE029",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000665",
+    "account_id": "A0019",
+    "customer_id": "C019",
+    "amount": 2463.3,
+    "direction": "DEBIT",
+    "ts": "2025-12-05T20:27:04.313069",
+    "payee_id": "PAYEE072",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000666",
+    "account_id": "A0113",
+    "customer_id": "C013",
+    "amount": 40.81,
+    "direction": "CREDIT",
+    "ts": "2026-01-24T08:02:54.313069",
+    "payee_id": "PAYEE032",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000667",
+    "account_id": "A0006",
+    "customer_id": "C006",
+    "amount": 400.75,
+    "direction": "DEBIT",
+    "ts": "2025-09-29T17:56:58.313069",
+    "payee_id": "PAYEE075",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000668",
+    "account_id": "A0010",
+    "customer_id": "C010",
+    "amount": 246.66,
+    "direction": "CREDIT",
+    "ts": "2025-12-29T13:41:35.313069",
+    "payee_id": "PAYEE053",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000669",
+    "account_id": "A0070",
+    "customer_id": "C020",
+    "amount": 6460.73,
+    "direction": "DEBIT",
+    "ts": "2025-12-19T02:59:51.313069",
+    "payee_id": "PAYEE024",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000670",
+    "account_id": "A0047",
+    "customer_id": "C047",
+    "amount": 3876.2,
+    "direction": "DEBIT",
+    "ts": "2025-12-29T22:09:06.313069",
+    "payee_id": "PAYEE030",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000671",
+    "account_id": "A0039",
+    "customer_id": "C039",
+    "amount": 1240.46,
+    "direction": "CREDIT",
+    "ts": "2026-02-02T03:00:54.313069",
+    "payee_id": "PAYEE068",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000672",
+    "account_id": "A0017",
+    "customer_id": "C017",
+    "amount": 1402.85,
+    "direction": "CREDIT",
+    "ts": "2025-12-09T04:11:15.313069",
+    "payee_id": "PAYEE056",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000673",
+    "account_id": "A0046",
+    "customer_id": "C046",
+    "amount": 2451.37,
+    "direction": "DEBIT",
+    "ts": "2025-09-15T01:07:27.313069",
+    "payee_id": "PAYEE076",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000674",
+    "account_id": "A0088",
+    "customer_id": "C038",
+    "amount": 1816.5,
+    "direction": "DEBIT",
+    "ts": "2026-01-06T00:03:10.313069",
+    "payee_id": "PAYEE052",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000675",
+    "account_id": "A0027",
+    "customer_id": "C027",
+    "amount": 2645.7,
+    "direction": "CREDIT",
+    "ts": "2025-12-08T22:22:52.313069",
+    "payee_id": "PAYEE015",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000676",
+    "account_id": "A0023",
+    "customer_id": "C023",
+    "amount": 2189.96,
+    "direction": "CREDIT",
+    "ts": "2026-02-12T06:36:43.313069",
+    "payee_id": "PAYEE063",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000677",
+    "account_id": "A0063",
+    "customer_id": "C013",
+    "amount": 765.93,
+    "direction": "DEBIT",
+    "ts": "2025-10-11T06:07:21.313069",
+    "payee_id": "PAYEE056",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000678",
+    "account_id": "A0085",
+    "customer_id": "C035",
+    "amount": 2567.65,
+    "direction": "DEBIT",
+    "ts": "2025-11-09T19:16:06.313069",
+    "payee_id": "PAYEE014",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000679",
+    "account_id": "A0024",
+    "customer_id": "C024",
+    "amount": 348.77,
+    "direction": "DEBIT",
+    "ts": "2026-01-03T14:01:13.313069",
+    "payee_id": "PAYEE015",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000680",
+    "account_id": "A0022",
+    "customer_id": "C022",
+    "amount": 968.7,
+    "direction": "DEBIT",
+    "ts": "2025-12-28T18:26:53.313069",
+    "payee_id": "PAYEE048",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000681",
+    "account_id": "A0078",
+    "customer_id": "C028",
+    "amount": 1061.19,
+    "direction": "DEBIT",
+    "ts": "2025-12-08T09:50:59.313069",
+    "payee_id": "PAYEE040",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000682",
+    "account_id": "A0028",
+    "customer_id": "C028",
+    "amount": 21.39,
+    "direction": "CREDIT",
+    "ts": "2025-10-25T17:06:24.313069",
+    "payee_id": "PAYEE055",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000683",
+    "account_id": "A0073",
+    "customer_id": "C023",
+    "amount": 600.16,
+    "direction": "CREDIT",
+    "ts": "2025-10-18T15:53:01.313069",
+    "payee_id": "PAYEE012",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000684",
+    "account_id": "A0008",
+    "customer_id": "C008",
+    "amount": 1219.61,
+    "direction": "CREDIT",
+    "ts": "2025-11-13T11:06:58.313069",
+    "payee_id": "PAYEE021",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000685",
+    "account_id": "A0106",
+    "customer_id": "C006",
+    "amount": 1272.29,
+    "direction": "CREDIT",
+    "ts": "2026-01-14T09:37:19.313069",
+    "payee_id": "PAYEE059",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000686",
+    "account_id": "A0071",
+    "customer_id": "C021",
+    "amount": 2607.73,
+    "direction": "CREDIT",
+    "ts": "2025-10-11T14:04:54.313069",
+    "payee_id": "PAYEE048",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000687",
+    "account_id": "A0008",
+    "customer_id": "C008",
+    "amount": 478.37,
+    "direction": "DEBIT",
+    "ts": "2025-12-02T08:49:52.313069",
+    "payee_id": "PAYEE063",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000688",
+    "account_id": "A0094",
+    "customer_id": "C044",
+    "amount": 5068.72,
+    "direction": "DEBIT",
+    "ts": "2025-10-15T00:21:36.313069",
+    "payee_id": "PAYEE003",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000689",
+    "account_id": "A0051",
+    "customer_id": "C001",
+    "amount": 264.41,
+    "direction": "CREDIT",
+    "ts": "2026-01-19T13:19:45.313069",
+    "payee_id": "PAYEE028",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000690",
+    "account_id": "A0033",
+    "customer_id": "C033",
+    "amount": 927.12,
+    "direction": "CREDIT",
+    "ts": "2025-10-06T19:19:39.313069",
+    "payee_id": "PAYEE046",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000691",
+    "account_id": "A0116",
+    "customer_id": "C016",
+    "amount": 1434.46,
+    "direction": "DEBIT",
+    "ts": "2025-12-16T00:26:51.313069",
+    "payee_id": "PAYEE054",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000692",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 4337.3,
+    "direction": "DEBIT",
+    "ts": "2026-02-20T18:17:12.313069",
+    "payee_id": "PAYEE053",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000693",
+    "account_id": "A0075",
+    "customer_id": "C025",
+    "amount": 682.77,
+    "direction": "CREDIT",
+    "ts": "2025-12-09T00:32:55.313069",
+    "payee_id": "PAYEE051",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000694",
+    "account_id": "A0016",
+    "customer_id": "C016",
+    "amount": 3843.72,
+    "direction": "CREDIT",
+    "ts": "2025-10-13T10:46:41.313069",
+    "payee_id": "PAYEE027",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000695",
+    "account_id": "A0070",
+    "customer_id": "C020",
+    "amount": 721.37,
+    "direction": "CREDIT",
+    "ts": "2026-03-09T14:19:45.313069",
+    "payee_id": "PAYEE055",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000696",
+    "account_id": "A0092",
+    "customer_id": "C042",
+    "amount": 710.93,
+    "direction": "DEBIT",
+    "ts": "2026-01-01T05:35:09.313069",
+    "payee_id": "PAYEE011",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000697",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 472.49,
+    "direction": "CREDIT",
+    "ts": "2025-10-12T19:38:20.313069",
+    "payee_id": "PAYEE016",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000698",
+    "account_id": "A0079",
+    "customer_id": "C029",
+    "amount": 157.34,
+    "direction": "DEBIT",
+    "ts": "2025-10-16T01:00:52.313069",
+    "payee_id": "PAYEE068",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000699",
+    "account_id": "A0107",
+    "customer_id": "C007",
+    "amount": 3049.12,
+    "direction": "CREDIT",
+    "ts": "2025-09-24T01:24:43.313069",
+    "payee_id": "PAYEE050",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000700",
+    "account_id": "A0117",
+    "customer_id": "C017",
+    "amount": 1636.54,
+    "direction": "CREDIT",
+    "ts": "2025-10-24T00:11:10.313069",
+    "payee_id": "PAYEE002",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000701",
+    "account_id": "A0064",
+    "customer_id": "C014",
+    "amount": 6052.1,
+    "direction": "DEBIT",
+    "ts": "2025-11-10T12:23:22.313069",
+    "payee_id": "PAYEE027",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000702",
+    "account_id": "A0071",
+    "customer_id": "C021",
+    "amount": 4504.23,
+    "direction": "CREDIT",
+    "ts": "2025-11-05T19:26:56.313069",
+    "payee_id": "PAYEE053",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000703",
+    "account_id": "A0052",
+    "customer_id": "C002",
+    "amount": 1715.55,
+    "direction": "CREDIT",
+    "ts": "2025-10-14T22:22:33.313069",
+    "payee_id": "PAYEE075",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000704",
+    "account_id": "A0042",
+    "customer_id": "C042",
+    "amount": 1037.05,
+    "direction": "DEBIT",
+    "ts": "2025-12-28T02:12:57.313069",
+    "payee_id": "PAYEE021",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000705",
+    "account_id": "A0059",
+    "customer_id": "C009",
+    "amount": 3548.65,
+    "direction": "CREDIT",
+    "ts": "2025-12-06T11:39:14.313069",
+    "payee_id": "PAYEE017",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000706",
+    "account_id": "A0103",
+    "customer_id": "C003",
+    "amount": 2100.79,
+    "direction": "DEBIT",
+    "ts": "2026-02-10T08:15:00.313069",
+    "payee_id": "PAYEE060",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000707",
+    "account_id": "A0028",
+    "customer_id": "C028",
+    "amount": 9105.07,
+    "direction": "CREDIT",
+    "ts": "2025-12-16T08:13:50.313069",
+    "payee_id": "PAYEE071",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000708",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 1092.42,
+    "direction": "CREDIT",
+    "ts": "2025-12-06T04:18:38.313069",
+    "payee_id": "PAYEE069",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000709",
+    "account_id": "A0102",
+    "customer_id": "C002",
+    "amount": 592.1,
+    "direction": "CREDIT",
+    "ts": "2026-01-09T20:43:01.313069",
+    "payee_id": "PAYEE050",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000710",
+    "account_id": "A0047",
+    "customer_id": "C047",
+    "amount": 124.83,
+    "direction": "CREDIT",
+    "ts": "2026-02-02T22:44:12.313069",
+    "payee_id": "PAYEE040",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000711",
+    "account_id": "A0036",
+    "customer_id": "C036",
+    "amount": 3147.41,
+    "direction": "CREDIT",
+    "ts": "2025-10-20T05:56:38.313069",
+    "payee_id": "PAYEE020",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000712",
+    "account_id": "A0105",
+    "customer_id": "C005",
+    "amount": 411.93,
+    "direction": "CREDIT",
+    "ts": "2026-01-15T15:51:21.313069",
+    "payee_id": "PAYEE048",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000713",
+    "account_id": "A0098",
+    "customer_id": "C048",
+    "amount": 1278.45,
+    "direction": "CREDIT",
+    "ts": "2026-02-15T11:21:28.313069",
+    "payee_id": "PAYEE039",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000714",
+    "account_id": "A0062",
+    "customer_id": "C012",
+    "amount": 1286.19,
+    "direction": "DEBIT",
+    "ts": "2025-10-21T07:51:54.313069",
+    "payee_id": "PAYEE049",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000715",
+    "account_id": "A0055",
+    "customer_id": "C005",
+    "amount": 2112.99,
+    "direction": "DEBIT",
+    "ts": "2025-09-23T00:15:04.313069",
+    "payee_id": "PAYEE001",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000716",
+    "account_id": "A0062",
+    "customer_id": "C012",
+    "amount": 364.01,
+    "direction": "CREDIT",
+    "ts": "2025-10-26T23:53:36.313069",
+    "payee_id": "PAYEE070",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000717",
+    "account_id": "A0016",
+    "customer_id": "C016",
+    "amount": 4273.76,
+    "direction": "DEBIT",
+    "ts": "2025-10-12T13:01:46.313069",
+    "payee_id": "PAYEE057",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000718",
+    "account_id": "A0045",
+    "customer_id": "C045",
+    "amount": 544.99,
+    "direction": "CREDIT",
+    "ts": "2026-02-24T23:24:04.313069",
+    "payee_id": "PAYEE020",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000719",
+    "account_id": "A0105",
+    "customer_id": "C005",
+    "amount": 644.91,
+    "direction": "DEBIT",
+    "ts": "2025-11-17T04:37:00.313069",
+    "payee_id": "PAYEE019",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000720",
+    "account_id": "A0023",
+    "customer_id": "C023",
+    "amount": 867.8,
+    "direction": "DEBIT",
+    "ts": "2025-11-30T10:48:20.313069",
+    "payee_id": "PAYEE044",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000721",
+    "account_id": "A0060",
+    "customer_id": "C010",
+    "amount": 598.46,
+    "direction": "DEBIT",
+    "ts": "2026-02-18T00:27:02.313069",
+    "payee_id": "PAYEE053",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000722",
+    "account_id": "A0013",
+    "customer_id": "C013",
+    "amount": 2589.52,
+    "direction": "CREDIT",
+    "ts": "2025-11-09T06:36:28.313069",
+    "payee_id": "PAYEE022",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000723",
+    "account_id": "A0106",
+    "customer_id": "C006",
+    "amount": 4623.24,
+    "direction": "DEBIT",
+    "ts": "2026-02-06T17:07:46.313069",
+    "payee_id": "PAYEE065",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000724",
+    "account_id": "A0115",
+    "customer_id": "C015",
+    "amount": 3086.1,
+    "direction": "CREDIT",
+    "ts": "2026-02-11T14:00:04.313069",
+    "payee_id": "PAYEE019",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000725",
+    "account_id": "A0037",
+    "customer_id": "C037",
+    "amount": 6951.51,
+    "direction": "DEBIT",
+    "ts": "2025-10-09T10:00:34.313069",
+    "payee_id": "PAYEE023",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000726",
+    "account_id": "A0018",
+    "customer_id": "C018",
+    "amount": 1900.65,
+    "direction": "CREDIT",
+    "ts": "2025-12-10T20:25:40.313069",
+    "payee_id": "PAYEE026",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000727",
+    "account_id": "A0074",
+    "customer_id": "C024",
+    "amount": 33.68,
+    "direction": "DEBIT",
+    "ts": "2025-09-23T10:39:29.313069",
+    "payee_id": "PAYEE066",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000728",
+    "account_id": "A0073",
+    "customer_id": "C023",
+    "amount": 2011.36,
+    "direction": "CREDIT",
+    "ts": "2025-10-06T08:01:58.313069",
+    "payee_id": "PAYEE076",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000729",
+    "account_id": "A0045",
+    "customer_id": "C045",
+    "amount": 1432.35,
+    "direction": "DEBIT",
+    "ts": "2025-12-15T13:41:50.313069",
+    "payee_id": "PAYEE022",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000730",
+    "account_id": "A0075",
+    "customer_id": "C025",
+    "amount": 152.98,
+    "direction": "CREDIT",
+    "ts": "2026-02-19T02:21:54.313069",
+    "payee_id": "PAYEE037",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000731",
+    "account_id": "A0052",
+    "customer_id": "C002",
+    "amount": 1264.26,
+    "direction": "DEBIT",
+    "ts": "2025-10-28T11:18:11.313069",
+    "payee_id": "PAYEE010",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000732",
+    "account_id": "A0007",
+    "customer_id": "C007",
+    "amount": 3631.81,
+    "direction": "DEBIT",
+    "ts": "2025-12-14T06:54:29.313069",
+    "payee_id": "PAYEE046",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000733",
+    "account_id": "A0101",
+    "customer_id": "C001",
+    "amount": 710.29,
+    "direction": "CREDIT",
+    "ts": "2025-12-20T22:27:32.313069",
+    "payee_id": "PAYEE020",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000734",
+    "account_id": "A0071",
+    "customer_id": "C021",
+    "amount": 1105.95,
+    "direction": "CREDIT",
+    "ts": "2026-01-18T11:55:18.313069",
+    "payee_id": "PAYEE065",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000735",
+    "account_id": "A0032",
+    "customer_id": "C032",
+    "amount": 4301.54,
+    "direction": "DEBIT",
+    "ts": "2025-11-28T22:28:38.313069",
+    "payee_id": "PAYEE030",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000736",
+    "account_id": "A0058",
+    "customer_id": "C008",
+    "amount": 74.03,
+    "direction": "DEBIT",
+    "ts": "2025-11-25T18:19:02.313069",
+    "payee_id": "PAYEE037",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000737",
+    "account_id": "A0104",
+    "customer_id": "C004",
+    "amount": 742.03,
+    "direction": "CREDIT",
+    "ts": "2026-03-10T06:34:25.313069",
+    "payee_id": "PAYEE014",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000738",
+    "account_id": "A0034",
+    "customer_id": "C034",
+    "amount": 535.4,
+    "direction": "DEBIT",
+    "ts": "2026-02-02T02:14:10.313069",
+    "payee_id": "PAYEE038",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000739",
+    "account_id": "A0093",
+    "customer_id": "C043",
+    "amount": 603.69,
+    "direction": "DEBIT",
+    "ts": "2025-11-23T02:04:26.313069",
+    "payee_id": "PAYEE068",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000740",
+    "account_id": "A0092",
+    "customer_id": "C042",
+    "amount": 2512.6,
+    "direction": "CREDIT",
+    "ts": "2025-11-09T13:08:45.313069",
+    "payee_id": "PAYEE040",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000741",
+    "account_id": "A0084",
+    "customer_id": "C034",
+    "amount": 2189.03,
+    "direction": "CREDIT",
+    "ts": "2026-02-06T20:15:49.313069",
+    "payee_id": "PAYEE042",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000742",
+    "account_id": "A0009",
+    "customer_id": "C009",
+    "amount": 5145.41,
+    "direction": "CREDIT",
+    "ts": "2025-10-06T13:51:11.313069",
+    "payee_id": "PAYEE021",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000743",
+    "account_id": "A0016",
+    "customer_id": "C016",
+    "amount": 792.48,
+    "direction": "DEBIT",
+    "ts": "2025-09-21T17:04:30.313069",
+    "payee_id": "PAYEE014",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000744",
+    "account_id": "A0111",
+    "customer_id": "C011",
+    "amount": 676.29,
+    "direction": "DEBIT",
+    "ts": "2025-12-05T05:27:02.313069",
+    "payee_id": "PAYEE058",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000745",
+    "account_id": "A0038",
+    "customer_id": "C038",
+    "amount": 1415.79,
+    "direction": "CREDIT",
+    "ts": "2025-10-31T00:47:14.313069",
+    "payee_id": "PAYEE038",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000746",
+    "account_id": "A0048",
+    "customer_id": "C048",
+    "amount": 5198.45,
+    "direction": "CREDIT",
+    "ts": "2025-09-25T18:38:49.313069",
+    "payee_id": "PAYEE019",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000747",
+    "account_id": "A0053",
+    "customer_id": "C003",
+    "amount": 2339.23,
+    "direction": "CREDIT",
+    "ts": "2025-11-30T16:59:55.313069",
+    "payee_id": "PAYEE070",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000748",
+    "account_id": "A0026",
+    "customer_id": "C026",
+    "amount": 3614.24,
+    "direction": "CREDIT",
+    "ts": "2026-03-13T01:34:28.313069",
+    "payee_id": "PAYEE055",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000749",
+    "account_id": "A0066",
+    "customer_id": "C016",
+    "amount": 395.21,
+    "direction": "DEBIT",
+    "ts": "2025-12-01T12:21:23.313069",
+    "payee_id": "PAYEE042",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000750",
+    "account_id": "A0029",
+    "customer_id": "C029",
+    "amount": 3722.51,
+    "direction": "CREDIT",
+    "ts": "2025-12-20T12:11:22.313069",
+    "payee_id": "PAYEE037",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000751",
+    "account_id": "A0018",
+    "customer_id": "C018",
+    "amount": 217.87,
+    "direction": "CREDIT",
+    "ts": "2026-02-18T22:29:25.313069",
+    "payee_id": "PAYEE050",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000752",
+    "account_id": "A0010",
+    "customer_id": "C010",
+    "amount": 2056.47,
+    "direction": "DEBIT",
+    "ts": "2025-09-20T13:14:36.313069",
+    "payee_id": "PAYEE016",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000753",
+    "account_id": "A0018",
+    "customer_id": "C018",
+    "amount": 203.13,
+    "direction": "DEBIT",
+    "ts": "2026-01-19T07:11:12.313069",
+    "payee_id": "PAYEE011",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000754",
+    "account_id": "A0050",
+    "customer_id": "C050",
+    "amount": 386.14,
+    "direction": "CREDIT",
+    "ts": "2025-09-19T22:41:17.313069",
+    "payee_id": "PAYEE048",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000755",
+    "account_id": "A0055",
+    "customer_id": "C005",
+    "amount": 2011.0,
+    "direction": "CREDIT",
+    "ts": "2025-10-06T17:36:05.313069",
+    "payee_id": "PAYEE032",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000756",
+    "account_id": "A0091",
+    "customer_id": "C041",
+    "amount": 166.43,
+    "direction": "CREDIT",
+    "ts": "2025-12-14T16:36:11.313069",
+    "payee_id": "PAYEE046",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000757",
+    "account_id": "A0050",
+    "customer_id": "C050",
+    "amount": 98.73,
+    "direction": "DEBIT",
+    "ts": "2025-09-17T23:30:37.313069",
+    "payee_id": "PAYEE052",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000758",
+    "account_id": "A0003",
+    "customer_id": "C003",
+    "amount": 777.95,
+    "direction": "DEBIT",
+    "ts": "2026-02-05T23:11:23.313069",
+    "payee_id": "PAYEE032",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000759",
+    "account_id": "A0066",
+    "customer_id": "C016",
+    "amount": 569.87,
+    "direction": "CREDIT",
+    "ts": "2025-09-21T13:45:03.313069",
+    "payee_id": "PAYEE065",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000760",
+    "account_id": "A0098",
+    "customer_id": "C048",
+    "amount": 792.37,
+    "direction": "CREDIT",
+    "ts": "2025-11-29T05:26:53.313069",
+    "payee_id": "PAYEE017",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000761",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 462.69,
+    "direction": "CREDIT",
+    "ts": "2025-11-14T23:05:00.313069",
+    "payee_id": "PAYEE070",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000762",
+    "account_id": "A0081",
+    "customer_id": "C031",
+    "amount": 336.06,
+    "direction": "CREDIT",
+    "ts": "2025-11-01T20:41:55.313069",
+    "payee_id": "PAYEE063",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000763",
+    "account_id": "A0027",
+    "customer_id": "C027",
+    "amount": 418.42,
+    "direction": "DEBIT",
+    "ts": "2025-09-16T18:14:39.313069",
+    "payee_id": "PAYEE018",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000764",
+    "account_id": "A0060",
+    "customer_id": "C010",
+    "amount": 1552.54,
+    "direction": "DEBIT",
+    "ts": "2025-12-11T02:58:07.313069",
+    "payee_id": "PAYEE047",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000765",
+    "account_id": "A0016",
+    "customer_id": "C016",
+    "amount": 3561.61,
+    "direction": "DEBIT",
+    "ts": "2025-11-12T05:00:30.313069",
+    "payee_id": "PAYEE028",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000766",
+    "account_id": "A0088",
+    "customer_id": "C038",
+    "amount": 328.73,
+    "direction": "DEBIT",
+    "ts": "2025-11-17T11:35:49.313069",
+    "payee_id": "PAYEE045",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000767",
+    "account_id": "A0062",
+    "customer_id": "C012",
+    "amount": 877.66,
+    "direction": "CREDIT",
+    "ts": "2025-11-09T14:11:53.313069",
+    "payee_id": "PAYEE013",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000768",
+    "account_id": "A0025",
+    "customer_id": "C025",
+    "amount": 1227.95,
+    "direction": "DEBIT",
+    "ts": "2025-10-02T01:52:44.313069",
+    "payee_id": "PAYEE074",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000769",
+    "account_id": "A0081",
+    "customer_id": "C031",
+    "amount": 151.31,
+    "direction": "DEBIT",
+    "ts": "2025-11-12T05:44:15.313069",
+    "payee_id": "PAYEE020",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000770",
+    "account_id": "A0053",
+    "customer_id": "C003",
+    "amount": 337.67,
+    "direction": "DEBIT",
+    "ts": "2025-09-13T11:39:01.313069",
+    "payee_id": "PAYEE016",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000771",
+    "account_id": "A0044",
+    "customer_id": "C044",
+    "amount": 960.18,
+    "direction": "CREDIT",
+    "ts": "2025-11-09T20:06:30.313069",
+    "payee_id": "PAYEE010",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000772",
+    "account_id": "A0077",
+    "customer_id": "C027",
+    "amount": 5553.1,
+    "direction": "CREDIT",
+    "ts": "2025-11-19T12:26:43.313069",
+    "payee_id": "PAYEE031",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000773",
+    "account_id": "A0094",
+    "customer_id": "C044",
+    "amount": 1468.8,
+    "direction": "CREDIT",
+    "ts": "2025-12-18T07:27:58.313069",
+    "payee_id": "PAYEE014",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000774",
+    "account_id": "A0117",
+    "customer_id": "C017",
+    "amount": 1093.34,
+    "direction": "DEBIT",
+    "ts": "2026-01-19T16:10:21.313069",
+    "payee_id": "PAYEE035",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000775",
+    "account_id": "A0060",
+    "customer_id": "C010",
+    "amount": 2497.87,
+    "direction": "CREDIT",
+    "ts": "2025-11-24T09:30:15.313069",
+    "payee_id": "PAYEE053",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000776",
+    "account_id": "A0037",
+    "customer_id": "C037",
+    "amount": 433.94,
+    "direction": "DEBIT",
+    "ts": "2026-02-25T21:00:36.313069",
+    "payee_id": "PAYEE071",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000777",
+    "account_id": "A0064",
+    "customer_id": "C014",
+    "amount": 470.04,
+    "direction": "DEBIT",
+    "ts": "2026-01-03T11:51:48.313069",
+    "payee_id": "PAYEE011",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000778",
+    "account_id": "A0038",
+    "customer_id": "C038",
+    "amount": 3354.77,
+    "direction": "CREDIT",
+    "ts": "2026-01-13T03:42:50.313069",
+    "payee_id": "PAYEE077",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000779",
+    "account_id": "A0032",
+    "customer_id": "C032",
+    "amount": 191.93,
+    "direction": "DEBIT",
+    "ts": "2026-02-07T01:49:02.313069",
+    "payee_id": "PAYEE057",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000780",
+    "account_id": "A0090",
+    "customer_id": "C040",
+    "amount": 54.21,
+    "direction": "CREDIT",
+    "ts": "2025-10-08T10:59:32.313069",
+    "payee_id": "PAYEE067",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000781",
+    "account_id": "A0012",
+    "customer_id": "C012",
+    "amount": 1557.04,
+    "direction": "DEBIT",
+    "ts": "2026-02-23T07:17:35.313069",
+    "payee_id": "PAYEE053",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000782",
+    "account_id": "A0018",
+    "customer_id": "C018",
+    "amount": 3247.24,
+    "direction": "CREDIT",
+    "ts": "2025-09-23T04:47:50.313069",
+    "payee_id": "PAYEE061",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000783",
+    "account_id": "A0043",
+    "customer_id": "C043",
+    "amount": 449.08,
+    "direction": "CREDIT",
+    "ts": "2026-02-17T03:35:01.313069",
+    "payee_id": "PAYEE011",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000784",
+    "account_id": "A0075",
+    "customer_id": "C025",
+    "amount": 54.09,
+    "direction": "DEBIT",
+    "ts": "2026-01-14T00:30:43.313069",
+    "payee_id": "PAYEE036",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000785",
+    "account_id": "A0038",
+    "customer_id": "C038",
+    "amount": 945.9,
+    "direction": "CREDIT",
+    "ts": "2025-12-25T10:49:58.313069",
+    "payee_id": "PAYEE057",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000786",
+    "account_id": "A0072",
+    "customer_id": "C022",
+    "amount": 2161.37,
+    "direction": "CREDIT",
+    "ts": "2026-01-31T19:17:10.313069",
+    "payee_id": "PAYEE045",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000787",
+    "account_id": "A0110",
+    "customer_id": "C010",
+    "amount": 2970.43,
+    "direction": "DEBIT",
+    "ts": "2025-09-19T18:46:55.313069",
+    "payee_id": "PAYEE058",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000788",
+    "account_id": "A0069",
+    "customer_id": "C019",
+    "amount": 170.54,
+    "direction": "DEBIT",
+    "ts": "2025-11-13T18:38:51.313069",
+    "payee_id": "PAYEE070",
+    "channel": "UPI"
+  },
+  {
+    "id": "T000789",
+    "account_id": "A0051",
+    "customer_id": "C001",
+    "amount": 3738.17,
+    "direction": "DEBIT",
+    "ts": "2025-12-14T22:30:21.313069",
+    "payee_id": "PAYEE060",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000790",
+    "account_id": "A0057",
+    "customer_id": "C007",
+    "amount": 204.94,
+    "direction": "DEBIT",
+    "ts": "2026-01-04T11:32:00.313069",
+    "payee_id": "PAYEE039",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000791",
+    "account_id": "A0079",
+    "customer_id": "C029",
+    "amount": 418.93,
+    "direction": "DEBIT",
+    "ts": "2025-10-07T00:21:15.313069",
+    "payee_id": "PAYEE002",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000792",
+    "account_id": "A0074",
+    "customer_id": "C024",
+    "amount": 175.73,
+    "direction": "DEBIT",
+    "ts": "2025-12-15T02:14:49.313069",
+    "payee_id": "PAYEE051",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000793",
+    "account_id": "A0003",
+    "customer_id": "C003",
+    "amount": 3050.59,
+    "direction": "DEBIT",
+    "ts": "2025-10-20T23:25:35.313069",
+    "payee_id": "PAYEE068",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000794",
+    "account_id": "A0051",
+    "customer_id": "C001",
+    "amount": 4351.05,
+    "direction": "DEBIT",
+    "ts": "2025-11-25T10:17:38.313069",
+    "payee_id": "PAYEE042",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000795",
+    "account_id": "A0078",
+    "customer_id": "C028",
+    "amount": 1896.31,
+    "direction": "DEBIT",
+    "ts": "2025-11-28T10:21:30.313069",
+    "payee_id": "PAYEE008",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000796",
+    "account_id": "A0066",
+    "customer_id": "C016",
+    "amount": 3673.9,
+    "direction": "CREDIT",
+    "ts": "2026-03-12T22:40:01.313069",
+    "payee_id": "PAYEE071",
+    "channel": "IMPS"
+  },
+  {
+    "id": "T000797",
+    "account_id": "A0087",
+    "customer_id": "C037",
+    "amount": 5514.12,
+    "direction": "DEBIT",
+    "ts": "2025-11-29T00:46:40.313069",
+    "payee_id": "PAYEE007",
+    "channel": "NEFT"
+  },
+  {
+    "id": "T000798",
+    "account_id": "A0045",
+    "customer_id": "C045",
+    "amount": 2773.84,
+    "direction": "DEBIT",
+    "ts": "2026-01-04T03:18:48.313069",
+    "payee_id": "PAYEE047",
+    "channel": "ATM"
+  },
+  {
+    "id": "T000799",
+    "account_id": "A0023",
+    "customer_id": "C023",
+    "amount": 1322.07,
+    "direction": "DEBIT",
+    "ts": "2026-03-10T16:26:42.313069",
+    "payee_id": "PAYEE068",
+    "channel": "CARD"
+  },
+  {
+    "id": "T000800",
+    "account_id": "A0063",
+    "customer_id": "C013",
+    "amount": 1190.57,
+    "direction": "CREDIT",
+    "ts": "2026-01-14T18:00:39.313069",
+    "payee_id": "PAYEE035",
+    "channel": "UPI"
+  }
+]

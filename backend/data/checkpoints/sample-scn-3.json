@@ -1,0 +1,26 @@
+{
+  "parsed": {
+    "intents": [
+      "fraud"
+    ],
+    "customer_id": "C001",
+    "entities": {
+      "account_id": null,
+      "loan_type": null,
+      "amount": null,
+      "payee_id": null
+    },
+    "notes": "heuristic parser (swap to Gemini JSON parser chain)"
+  },
+  "intents": [
+    "fraud"
+  ],
+  "risk_level": "high",
+  "requires_human": true,
+  "latency": {
+    "total_ms": 0.05740999995396123,
+    "node_ms": {
+      "response_formatter": 0.05361000012271688
+    }
+  }
+}

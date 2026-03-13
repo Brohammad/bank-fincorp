@@ -1,0 +1,362 @@
+[
+  {
+    "id": "F0001",
+    "customer_id": "C039",
+    "level": "HIGH",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0002",
+    "customer_id": "C027",
+    "level": "HIGH",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0003",
+    "customer_id": "C025",
+    "level": "HIGH",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0004",
+    "customer_id": "C004",
+    "level": "HIGH",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0005",
+    "customer_id": "C034",
+    "level": "MEDIUM",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0006",
+    "customer_id": "C011",
+    "level": "LOW",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0007",
+    "customer_id": "C015",
+    "level": "MEDIUM",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0008",
+    "customer_id": "C006",
+    "level": "LOW",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0009",
+    "customer_id": "C030",
+    "level": "LOW",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0010",
+    "customer_id": "C036",
+    "level": "HIGH",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0011",
+    "customer_id": "C012",
+    "level": "HIGH",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0012",
+    "customer_id": "C020",
+    "level": "LOW",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0013",
+    "customer_id": "C032",
+    "level": "MEDIUM",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0014",
+    "customer_id": "C023",
+    "level": "MEDIUM",
+    "reason": "kyc pending"
+  },
+  {
+    "id": "F0015",
+    "customer_id": "C012",
+    "level": "MEDIUM",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0016",
+    "customer_id": "C050",
+    "level": "LOW",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0017",
+    "customer_id": "C028",
+    "level": "HIGH",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0018",
+    "customer_id": "C046",
+    "level": "MEDIUM",
+    "reason": "kyc pending"
+  },
+  {
+    "id": "F0019",
+    "customer_id": "C005",
+    "level": "LOW",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0020",
+    "customer_id": "C048",
+    "level": "LOW",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0021",
+    "customer_id": "C013",
+    "level": "HIGH",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0022",
+    "customer_id": "C027",
+    "level": "LOW",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0023",
+    "customer_id": "C006",
+    "level": "LOW",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0024",
+    "customer_id": "C043",
+    "level": "MEDIUM",
+    "reason": "kyc pending"
+  },
+  {
+    "id": "F0025",
+    "customer_id": "C011",
+    "level": "MEDIUM",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0026",
+    "customer_id": "C040",
+    "level": "LOW",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0027",
+    "customer_id": "C007",
+    "level": "HIGH",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0028",
+    "customer_id": "C049",
+    "level": "HIGH",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0029",
+    "customer_id": "C006",
+    "level": "LOW",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0030",
+    "customer_id": "C029",
+    "level": "LOW",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0031",
+    "customer_id": "C033",
+    "level": "LOW",
+    "reason": "kyc pending"
+  },
+  {
+    "id": "F0032",
+    "customer_id": "C026",
+    "level": "LOW",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0033",
+    "customer_id": "C006",
+    "level": "LOW",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0034",
+    "customer_id": "C043",
+    "level": "MEDIUM",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0035",
+    "customer_id": "C034",
+    "level": "MEDIUM",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0036",
+    "customer_id": "C040",
+    "level": "HIGH",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0037",
+    "customer_id": "C046",
+    "level": "MEDIUM",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0038",
+    "customer_id": "C034",
+    "level": "HIGH",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0039",
+    "customer_id": "C039",
+    "level": "LOW",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0040",
+    "customer_id": "C032",
+    "level": "LOW",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0041",
+    "customer_id": "C002",
+    "level": "HIGH",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0042",
+    "customer_id": "C012",
+    "level": "MEDIUM",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0043",
+    "customer_id": "C004",
+    "level": "HIGH",
+    "reason": "kyc pending"
+  },
+  {
+    "id": "F0044",
+    "customer_id": "C039",
+    "level": "MEDIUM",
+    "reason": "kyc pending"
+  },
+  {
+    "id": "F0045",
+    "customer_id": "C027",
+    "level": "LOW",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0046",
+    "customer_id": "C035",
+    "level": "HIGH",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0047",
+    "customer_id": "C022",
+    "level": "MEDIUM",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0048",
+    "customer_id": "C043",
+    "level": "LOW",
+    "reason": "kyc pending"
+  },
+  {
+    "id": "F0049",
+    "customer_id": "C028",
+    "level": "MEDIUM",
+    "reason": "kyc pending"
+  },
+  {
+    "id": "F0050",
+    "customer_id": "C039",
+    "level": "LOW",
+    "reason": "kyc pending"
+  },
+  {
+    "id": "F0051",
+    "customer_id": "C030",
+    "level": "HIGH",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0052",
+    "customer_id": "C028",
+    "level": "MEDIUM",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0053",
+    "customer_id": "C004",
+    "level": "MEDIUM",
+    "reason": "multiple failed logins"
+  },
+  {
+    "id": "F0054",
+    "customer_id": "C003",
+    "level": "MEDIUM",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0055",
+    "customer_id": "C033",
+    "level": "MEDIUM",
+    "reason": "recent address change"
+  },
+  {
+    "id": "F0056",
+    "customer_id": "C016",
+    "level": "LOW",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0057",
+    "customer_id": "C008",
+    "level": "HIGH",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0058",
+    "customer_id": "C012",
+    "level": "MEDIUM",
+    "reason": "large outbound transfers"
+  },
+  {
+    "id": "F0059",
+    "customer_id": "C042",
+    "level": "MEDIUM",
+    "reason": "suspicious payee cluster"
+  },
+  {
+    "id": "F0060",
+    "customer_id": "C045",
+    "level": "LOW",
+    "reason": "multiple failed logins"
+  }
+]

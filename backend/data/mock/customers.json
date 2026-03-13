@@ -1,0 +1,352 @@
+[
+  {
+    "id": "C001",
+    "name": "Noah Natarajan",
+    "segment": "SME",
+    "city": "Karimnagar",
+    "created_at": "2020-02-19T07:37:51.313069"
+  },
+  {
+    "id": "C002",
+    "name": "Mahika Jayaraman",
+    "segment": "SME",
+    "city": "Moradabad",
+    "created_at": "2022-01-05T07:37:51.313069"
+  },
+  {
+    "id": "C003",
+    "name": "Mohini Bhattacharyya",
+    "segment": "SME",
+    "city": "Sambhal",
+    "created_at": "2019-07-19T07:37:51.313069"
+  },
+  {
+    "id": "C004",
+    "name": "Deepa Badami",
+    "segment": "SME",
+    "city": "Hindupur",
+    "created_at": "2024-04-04T07:37:51.313069"
+  },
+  {
+    "id": "C005",
+    "name": "Triveni Koshy",
+    "segment": "Affluent",
+    "city": "Satara",
+    "created_at": "2021-10-24T07:37:51.313069"
+  },
+  {
+    "id": "C006",
+    "name": "Alka Iyer",
+    "segment": "SME",
+    "city": "Hajipur",
+    "created_at": "2017-04-05T07:37:51.313069"
+  },
+  {
+    "id": "C007",
+    "name": "Ekbal Reddy",
+    "segment": "Affluent",
+    "city": "Pune",
+    "created_at": "2022-08-31T07:37:51.313069"
+  },
+  {
+    "id": "C008",
+    "name": "Ronith Cheema",
+    "segment": "Affluent",
+    "city": "Thiruvananthapuram",
+    "created_at": "2018-04-19T07:37:51.313069"
+  },
+  {
+    "id": "C009",
+    "name": "Dipta Arora",
+    "segment": "Retail",
+    "city": "Bhiwani",
+    "created_at": "2017-07-29T07:37:51.313069"
+  },
+  {
+    "id": "C010",
+    "name": "Chakradev Mohanty",
+    "segment": "SME",
+    "city": "Pudukkottai",
+    "created_at": "2016-06-05T07:37:51.313069"
+  },
+  {
+    "id": "C011",
+    "name": "Qasim Bedi",
+    "segment": "Affluent",
+    "city": "Ballia",
+    "created_at": "2024-11-21T07:37:51.313069"
+  },
+  {
+    "id": "C012",
+    "name": "Aryan Vig",
+    "segment": "Affluent",
+    "city": "Hosur",
+    "created_at": "2016-11-30T07:37:51.313069"
+  },
+  {
+    "id": "C013",
+    "name": "Aarini Lala",
+    "segment": "SME",
+    "city": "Bikaner",
+    "created_at": "2021-08-23T07:37:51.313069"
+  },
+  {
+    "id": "C014",
+    "name": "Onkar Mutti",
+    "segment": "Retail",
+    "city": "Nellore",
+    "created_at": "2020-06-12T07:37:51.313069"
+  },
+  {
+    "id": "C015",
+    "name": "Zehaan Bera",
+    "segment": "SME",
+    "city": "Purnia",
+    "created_at": "2018-08-16T07:37:51.313069"
+  },
+  {
+    "id": "C016",
+    "name": "Brijesh Sani",
+    "segment": "Affluent",
+    "city": "Bhatpara",
+    "created_at": "2021-08-03T07:37:51.313069"
+  },
+  {
+    "id": "C017",
+    "name": "Triya Palan",
+    "segment": "Affluent",
+    "city": "Coimbatore",
+    "created_at": "2017-02-15T07:37:51.313069"
+  },
+  {
+    "id": "C018",
+    "name": "Indira Lall",
+    "segment": "SME",
+    "city": "Nellore",
+    "created_at": "2017-02-21T07:37:51.313069"
+  },
+  {
+    "id": "C019",
+    "name": "Veda Ramanathan",
+    "segment": "Affluent",
+    "city": "Begusarai",
+    "created_at": "2018-09-03T07:37:51.313069"
+  },
+  {
+    "id": "C020",
+    "name": "Nathaniel Kant",
+    "segment": "Retail",
+    "city": "Singrauli",
+    "created_at": "2016-10-12T07:37:51.313069"
+  },
+  {
+    "id": "C021",
+    "name": "Omisha Dutt",
+    "segment": "Affluent",
+    "city": "Pondicherry",
+    "created_at": "2019-06-14T07:37:51.313069"
+  },
+  {
+    "id": "C022",
+    "name": "Ayushman Zacharia",
+    "segment": "Retail",
+    "city": "Junagadh",
+    "created_at": "2020-12-12T07:37:51.313069"
+  },
+  {
+    "id": "C023",
+    "name": "Divya Rau",
+    "segment": "Retail",
+    "city": "Kamarhati",
+    "created_at": "2024-03-12T07:37:51.313069"
+  },
+  {
+    "id": "C024",
+    "name": "Ria Raghavan",
+    "segment": "Affluent",
+    "city": "Asansol",
+    "created_at": "2018-07-01T07:37:51.313069"
+  },
+  {
+    "id": "C025",
+    "name": "Warjas Rajan",
+    "segment": "SME",
+    "city": "Jaunpur",
+    "created_at": "2019-05-03T07:37:51.313069"
+  },
+  {
+    "id": "C026",
+    "name": "Hema Chada",
+    "segment": "Affluent",
+    "city": "Pallavaram",
+    "created_at": "2019-05-08T07:37:51.313069"
+  },
+  {
+    "id": "C027",
+    "name": "Liam Barad",
+    "segment": "Affluent",
+    "city": "Thiruvananthapuram",
+    "created_at": "2017-02-05T07:37:51.313069"
+  },
+  {
+    "id": "C028",
+    "name": "Ishaan Kibe",
+    "segment": "Retail",
+    "city": "Faridabad",
+    "created_at": "2019-12-22T07:37:51.313069"
+  },
+  {
+    "id": "C029",
+    "name": "Simon Parekh",
+    "segment": "Retail",
+    "city": "Bally",
+    "created_at": "2018-12-16T07:37:51.313069"
+  },
+  {
+    "id": "C030",
+    "name": "Michael Tiwari",
+    "segment": "SME",
+    "city": "Karaikudi",
+    "created_at": "2019-03-06T07:37:51.313069"
+  },
+  {
+    "id": "C031",
+    "name": "Chaman Babu",
+    "segment": "SME",
+    "city": "Siliguri",
+    "created_at": "2017-06-10T07:37:51.313069"
+  },
+  {
+    "id": "C032",
+    "name": "Faris Suresh",
+    "segment": "Retail",
+    "city": "Jaipur",
+    "created_at": "2025-04-22T07:37:51.313069"
+  },
+  {
+    "id": "C033",
+    "name": "Reyansh Gaba",
+    "segment": "Affluent",
+    "city": "Rajahmundry",
+    "created_at": "2018-10-17T07:37:51.313069"
+  },
+  {
+    "id": "C034",
+    "name": "Ridhi Shenoy",
+    "segment": "SME",
+    "city": "Aizawl",
+    "created_at": "2025-07-06T07:37:51.313069"
+  },
+  {
+    "id": "C035",
+    "name": "Aryan Sandhu",
+    "segment": "SME",
+    "city": "Kota",
+    "created_at": "2025-12-03T07:37:51.313069"
+  },
+  {
+    "id": "C036",
+    "name": "Finn Aurora",
+    "segment": "SME",
+    "city": "Jammu",
+    "created_at": "2023-11-28T07:37:51.313069"
+  },
+  {
+    "id": "C037",
+    "name": "Ronith Chhabra",
+    "segment": "Retail",
+    "city": "Kozhikode",
+    "created_at": "2024-12-10T07:37:51.313069"
+  },
+  {
+    "id": "C038",
+    "name": "Yatan Bhargava",
+    "segment": "Affluent",
+    "city": "Ambattur",
+    "created_at": "2023-11-29T07:37:51.313069"
+  },
+  {
+    "id": "C039",
+    "name": "Falguni Shenoy",
+    "segment": "Affluent",
+    "city": "Jammu",
+    "created_at": "2017-09-18T07:37:51.313069"
+  },
+  {
+    "id": "C040",
+    "name": "Ethan Bir",
+    "segment": "SME",
+    "city": "Karimnagar",
+    "created_at": "2022-08-04T07:37:51.313069"
+  },
+  {
+    "id": "C041",
+    "name": "Kritika Bala",
+    "segment": "Retail",
+    "city": "Sambalpur",
+    "created_at": "2017-03-13T07:37:51.313069"
+  },
+  {
+    "id": "C042",
+    "name": "Ishwar Rao",
+    "segment": "SME",
+    "city": "Nagaon",
+    "created_at": "2022-05-17T07:37:51.313069"
+  },
+  {
+    "id": "C043",
+    "name": "Nachiket Amble",
+    "segment": "Affluent",
+    "city": "Dewas",
+    "created_at": "2019-09-13T07:37:51.313069"
+  },
+  {
+    "id": "C044",
+    "name": "Kamya Barad",
+    "segment": "Retail",
+    "city": "Ahmedabad",
+    "created_at": "2019-12-14T07:37:51.313069"
+  },
+  {
+    "id": "C045",
+    "name": "Gaurav Bera",
+    "segment": "Retail",
+    "city": "Junagadh",
+    "created_at": "2017-05-31T07:37:51.313069"
+  },
+  {
+    "id": "C046",
+    "name": "Mekhala Solanki",
+    "segment": "SME",
+    "city": "Ahmedabad",
+    "created_at": "2017-12-20T07:37:51.313069"
+  },
+  {
+    "id": "C047",
+    "name": "Qarin Gupta",
+    "segment": "SME",
+    "city": "Khandwa",
+    "created_at": "2022-09-02T07:37:51.313069"
+  },
+  {
+    "id": "C048",
+    "name": "Gaurang Virk",
+    "segment": "Retail",
+    "city": "Erode",
+    "created_at": "2019-04-05T07:37:51.313069"
+  },
+  {
+    "id": "C049",
+    "name": "Faris Kapoor",
+    "segment": "Retail",
+    "city": "Junagadh",
+    "created_at": "2020-03-07T07:37:51.313069"
+  },
+  {
+    "id": "C050",
+    "name": "Pavani Virk",
+    "segment": "SME",
+    "city": "Vasai-Virar",
+    "created_at": "2020-03-10T07:37:51.313069"
+  }
+]

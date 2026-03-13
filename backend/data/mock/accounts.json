@@ -1,0 +1,962 @@
+[
+  {
+    "id": "A0001",
+    "customer_id": "C001",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 98844.67,
+    "opened_at": "2023-12-28T07:37:51.313069"
+  },
+  {
+    "id": "A0002",
+    "customer_id": "C002",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 179759.06,
+    "opened_at": "2019-03-13T07:37:51.313069"
+  },
+  {
+    "id": "A0003",
+    "customer_id": "C003",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 8528.89,
+    "opened_at": "2019-06-11T07:37:51.313069"
+  },
+  {
+    "id": "A0004",
+    "customer_id": "C004",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 77428.07,
+    "opened_at": "2015-08-06T07:37:51.313069"
+  },
+  {
+    "id": "A0005",
+    "customer_id": "C005",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 218625.12,
+    "opened_at": "2023-08-25T07:37:51.313069"
+  },
+  {
+    "id": "A0006",
+    "customer_id": "C006",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 145454.49,
+    "opened_at": "2015-05-05T07:37:51.313069"
+  },
+  {
+    "id": "A0007",
+    "customer_id": "C007",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 156292.72,
+    "opened_at": "2023-01-30T07:37:51.313069"
+  },
+  {
+    "id": "A0008",
+    "customer_id": "C008",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 203464.86,
+    "opened_at": "2025-03-17T07:37:51.313069"
+  },
+  {
+    "id": "A0009",
+    "customer_id": "C009",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 86282.07,
+    "opened_at": "2016-09-26T07:37:51.313069"
+  },
+  {
+    "id": "A0010",
+    "customer_id": "C010",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 132263.04,
+    "opened_at": "2019-07-05T07:37:51.313069"
+  },
+  {
+    "id": "A0011",
+    "customer_id": "C011",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 10249.4,
+    "opened_at": "2015-08-05T07:37:51.313069"
+  },
+  {
+    "id": "A0012",
+    "customer_id": "C012",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 160233.62,
+    "opened_at": "2024-11-23T07:37:51.313069"
+  },
+  {
+    "id": "A0013",
+    "customer_id": "C013",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 14010.91,
+    "opened_at": "2017-04-20T07:37:51.313069"
+  },
+  {
+    "id": "A0014",
+    "customer_id": "C014",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 134207.1,
+    "opened_at": "2015-10-03T07:37:51.313069"
+  },
+  {
+    "id": "A0015",
+    "customer_id": "C015",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 170497.49,
+    "opened_at": "2018-08-16T07:37:51.313069"
+  },
+  {
+    "id": "A0016",
+    "customer_id": "C016",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 160635.02,
+    "opened_at": "2020-08-09T07:37:51.313069"
+  },
+  {
+    "id": "A0017",
+    "customer_id": "C017",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 38022.16,
+    "opened_at": "2020-12-11T07:37:51.313069"
+  },
+  {
+    "id": "A0018",
+    "customer_id": "C018",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 232690.97,
+    "opened_at": "2017-12-04T07:37:51.313069"
+  },
+  {
+    "id": "A0019",
+    "customer_id": "C019",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 197890.69,
+    "opened_at": "2024-05-08T07:37:51.313069"
+  },
+  {
+    "id": "A0020",
+    "customer_id": "C020",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 162298.45,
+    "opened_at": "2018-03-14T07:37:51.313069"
+  },
+  {
+    "id": "A0021",
+    "customer_id": "C021",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 178434.95,
+    "opened_at": "2021-08-13T07:37:51.313069"
+  },
+  {
+    "id": "A0022",
+    "customer_id": "C022",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 7239.35,
+    "opened_at": "2021-05-22T07:37:51.313069"
+  },
+  {
+    "id": "A0023",
+    "customer_id": "C023",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 196461.38,
+    "opened_at": "2025-04-05T07:37:51.313069"
+  },
+  {
+    "id": "A0024",
+    "customer_id": "C024",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 157923.01,
+    "opened_at": "2016-07-16T07:37:51.313069"
+  },
+  {
+    "id": "A0025",
+    "customer_id": "C025",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 171379.4,
+    "opened_at": "2024-12-22T07:37:51.313069"
+  },
+  {
+    "id": "A0026",
+    "customer_id": "C026",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 137960.66,
+    "opened_at": "2015-12-11T07:37:51.313069"
+  },
+  {
+    "id": "A0027",
+    "customer_id": "C027",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 230827.85,
+    "opened_at": "2016-02-20T07:37:51.313069"
+  },
+  {
+    "id": "A0028",
+    "customer_id": "C028",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 57628.71,
+    "opened_at": "2017-05-01T07:37:51.313069"
+  },
+  {
+    "id": "A0029",
+    "customer_id": "C029",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 213023.5,
+    "opened_at": "2020-12-29T07:37:51.313069"
+  },
+  {
+    "id": "A0030",
+    "customer_id": "C030",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 19395.03,
+    "opened_at": "2025-05-30T07:37:51.313069"
+  },
+  {
+    "id": "A0031",
+    "customer_id": "C031",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 68982.5,
+    "opened_at": "2021-12-04T07:37:51.313069"
+  },
+  {
+    "id": "A0032",
+    "customer_id": "C032",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 234340.85,
+    "opened_at": "2018-07-22T07:37:51.313069"
+  },
+  {
+    "id": "A0033",
+    "customer_id": "C033",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 135429.92,
+    "opened_at": "2015-09-15T07:37:51.313069"
+  },
+  {
+    "id": "A0034",
+    "customer_id": "C034",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 239658.01,
+    "opened_at": "2020-04-25T07:37:51.313069"
+  },
+  {
+    "id": "A0035",
+    "customer_id": "C035",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 172689.99,
+    "opened_at": "2026-02-03T07:37:51.313069"
+  },
+  {
+    "id": "A0036",
+    "customer_id": "C036",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 122066.16,
+    "opened_at": "2025-09-26T07:37:51.313069"
+  },
+  {
+    "id": "A0037",
+    "customer_id": "C037",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 189265.51,
+    "opened_at": "2025-07-15T07:37:51.313069"
+  },
+  {
+    "id": "A0038",
+    "customer_id": "C038",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 205225.69,
+    "opened_at": "2021-12-22T07:37:51.313069"
+  },
+  {
+    "id": "A0039",
+    "customer_id": "C039",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 99900.47,
+    "opened_at": "2024-03-22T07:37:51.313069"
+  },
+  {
+    "id": "A0040",
+    "customer_id": "C040",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 241900.64,
+    "opened_at": "2016-08-07T07:37:51.313069"
+  },
+  {
+    "id": "A0041",
+    "customer_id": "C041",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 19296.41,
+    "opened_at": "2024-01-19T07:37:51.313069"
+  },
+  {
+    "id": "A0042",
+    "customer_id": "C042",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 105055.08,
+    "opened_at": "2016-03-31T07:37:51.313069"
+  },
+  {
+    "id": "A0043",
+    "customer_id": "C043",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 125862.23,
+    "opened_at": "2021-04-09T07:37:51.313069"
+  },
+  {
+    "id": "A0044",
+    "customer_id": "C044",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 239992.96,
+    "opened_at": "2020-04-22T07:37:51.313069"
+  },
+  {
+    "id": "A0045",
+    "customer_id": "C045",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 178751.76,
+    "opened_at": "2019-01-27T07:37:51.313069"
+  },
+  {
+    "id": "A0046",
+    "customer_id": "C046",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 13874.37,
+    "opened_at": "2018-03-19T07:37:51.313069"
+  },
+  {
+    "id": "A0047",
+    "customer_id": "C047",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 206997.25,
+    "opened_at": "2022-07-08T07:37:51.313069"
+  },
+  {
+    "id": "A0048",
+    "customer_id": "C048",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 146537.53,
+    "opened_at": "2022-06-18T07:37:51.313069"
+  },
+  {
+    "id": "A0049",
+    "customer_id": "C049",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 224045.72,
+    "opened_at": "2025-11-12T07:37:51.313069"
+  },
+  {
+    "id": "A0050",
+    "customer_id": "C050",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 172657.46,
+    "opened_at": "2021-09-14T07:37:51.313069"
+  },
+  {
+    "id": "A0051",
+    "customer_id": "C001",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 1030.28,
+    "opened_at": "2018-12-13T07:37:51.313069"
+  },
+  {
+    "id": "A0052",
+    "customer_id": "C002",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 180524.66,
+    "opened_at": "2025-03-31T07:37:51.313069"
+  },
+  {
+    "id": "A0053",
+    "customer_id": "C003",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 140815.65,
+    "opened_at": "2015-06-12T07:37:51.313069"
+  },
+  {
+    "id": "A0054",
+    "customer_id": "C004",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 115387.77,
+    "opened_at": "2019-08-11T07:37:51.313069"
+  },
+  {
+    "id": "A0055",
+    "customer_id": "C005",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 9043.44,
+    "opened_at": "2024-07-13T07:37:51.313069"
+  },
+  {
+    "id": "A0056",
+    "customer_id": "C006",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 200754.2,
+    "opened_at": "2021-08-02T07:37:51.313069"
+  },
+  {
+    "id": "A0057",
+    "customer_id": "C007",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 51135.49,
+    "opened_at": "2016-12-10T07:37:51.313069"
+  },
+  {
+    "id": "A0058",
+    "customer_id": "C008",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 121590.4,
+    "opened_at": "2025-05-21T07:37:51.313069"
+  },
+  {
+    "id": "A0059",
+    "customer_id": "C009",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 41710.95,
+    "opened_at": "2019-06-11T07:37:51.313069"
+  },
+  {
+    "id": "A0060",
+    "customer_id": "C010",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 201283.93,
+    "opened_at": "2017-03-05T07:37:51.313069"
+  },
+  {
+    "id": "A0061",
+    "customer_id": "C011",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 121607.64,
+    "opened_at": "2024-06-22T07:37:51.313069"
+  },
+  {
+    "id": "A0062",
+    "customer_id": "C012",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 218884.24,
+    "opened_at": "2024-07-17T07:37:51.313069"
+  },
+  {
+    "id": "A0063",
+    "customer_id": "C013",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 11886.73,
+    "opened_at": "2026-02-22T07:37:51.313069"
+  },
+  {
+    "id": "A0064",
+    "customer_id": "C014",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 197061.47,
+    "opened_at": "2024-10-13T07:37:51.313069"
+  },
+  {
+    "id": "A0065",
+    "customer_id": "C015",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 164516.5,
+    "opened_at": "2017-12-22T07:37:51.313069"
+  },
+  {
+    "id": "A0066",
+    "customer_id": "C016",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 182895.14,
+    "opened_at": "2021-08-23T07:37:51.313069"
+  },
+  {
+    "id": "A0067",
+    "customer_id": "C017",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 203192.55,
+    "opened_at": "2018-02-18T07:37:51.313069"
+  },
+  {
+    "id": "A0068",
+    "customer_id": "C018",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 235843.69,
+    "opened_at": "2020-03-22T07:37:51.313069"
+  },
+  {
+    "id": "A0069",
+    "customer_id": "C019",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 26007.85,
+    "opened_at": "2019-12-08T07:37:51.313069"
+  },
+  {
+    "id": "A0070",
+    "customer_id": "C020",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 81729.58,
+    "opened_at": "2022-11-28T07:37:51.313069"
+  },
+  {
+    "id": "A0071",
+    "customer_id": "C021",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 105696.72,
+    "opened_at": "2022-05-10T07:37:51.313069"
+  },
+  {
+    "id": "A0072",
+    "customer_id": "C022",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 134454.61,
+    "opened_at": "2025-10-13T07:37:51.313069"
+  },
+  {
+    "id": "A0073",
+    "customer_id": "C023",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 233799.91,
+    "opened_at": "2021-05-15T07:37:51.313069"
+  },
+  {
+    "id": "A0074",
+    "customer_id": "C024",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 161210.74,
+    "opened_at": "2019-10-24T07:37:51.313069"
+  },
+  {
+    "id": "A0075",
+    "customer_id": "C025",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 150736.33,
+    "opened_at": "2015-04-04T07:37:51.313069"
+  },
+  {
+    "id": "A0076",
+    "customer_id": "C026",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 19342.59,
+    "opened_at": "2024-01-17T07:37:51.313069"
+  },
+  {
+    "id": "A0077",
+    "customer_id": "C027",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 52720.7,
+    "opened_at": "2020-04-13T07:37:51.313069"
+  },
+  {
+    "id": "A0078",
+    "customer_id": "C028",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 141101.69,
+    "opened_at": "2018-02-21T07:37:51.313069"
+  },
+  {
+    "id": "A0079",
+    "customer_id": "C029",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 95263.13,
+    "opened_at": "2021-10-26T07:37:51.313069"
+  },
+  {
+    "id": "A0080",
+    "customer_id": "C030",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 66130.4,
+    "opened_at": "2024-09-20T07:37:51.313069"
+  },
+  {
+    "id": "A0081",
+    "customer_id": "C031",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 178345.34,
+    "opened_at": "2023-05-13T07:37:51.313069"
+  },
+  {
+    "id": "A0082",
+    "customer_id": "C032",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 155974.14,
+    "opened_at": "2024-09-14T07:37:51.313069"
+  },
+  {
+    "id": "A0083",
+    "customer_id": "C033",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 33125.74,
+    "opened_at": "2024-10-22T07:37:51.313069"
+  },
+  {
+    "id": "A0084",
+    "customer_id": "C034",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 175024.04,
+    "opened_at": "2015-09-19T07:37:51.313069"
+  },
+  {
+    "id": "A0085",
+    "customer_id": "C035",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 138214.95,
+    "opened_at": "2017-06-20T07:37:51.313069"
+  },
+  {
+    "id": "A0086",
+    "customer_id": "C036",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 96889.07,
+    "opened_at": "2021-10-26T07:37:51.313069"
+  },
+  {
+    "id": "A0087",
+    "customer_id": "C037",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 26483.76,
+    "opened_at": "2015-09-08T07:37:51.313069"
+  },
+  {
+    "id": "A0088",
+    "customer_id": "C038",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 58658.75,
+    "opened_at": "2025-05-30T07:37:51.313069"
+  },
+  {
+    "id": "A0089",
+    "customer_id": "C039",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 226974.03,
+    "opened_at": "2025-08-28T07:37:51.313069"
+  },
+  {
+    "id": "A0090",
+    "customer_id": "C040",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 193936.83,
+    "opened_at": "2019-04-03T07:37:51.313069"
+  },
+  {
+    "id": "A0091",
+    "customer_id": "C041",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 75063.82,
+    "opened_at": "2018-03-14T07:37:51.313069"
+  },
+  {
+    "id": "A0092",
+    "customer_id": "C042",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 229431.41,
+    "opened_at": "2015-05-07T07:37:51.313069"
+  },
+  {
+    "id": "A0093",
+    "customer_id": "C043",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 178877.83,
+    "opened_at": "2025-10-25T07:37:51.313069"
+  },
+  {
+    "id": "A0094",
+    "customer_id": "C044",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 109849.92,
+    "opened_at": "2021-09-10T07:37:51.313069"
+  },
+  {
+    "id": "A0095",
+    "customer_id": "C045",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 191206.43,
+    "opened_at": "2025-05-13T07:37:51.313069"
+  },
+  {
+    "id": "A0096",
+    "customer_id": "C046",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 176913.11,
+    "opened_at": "2020-05-13T07:37:51.313069"
+  },
+  {
+    "id": "A0097",
+    "customer_id": "C047",
+    "type": "SAVINGS",
+    "status": "DORMANT",
+    "balance": 67397.34,
+    "opened_at": "2019-07-04T07:37:51.313069"
+  },
+  {
+    "id": "A0098",
+    "customer_id": "C048",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 113348.59,
+    "opened_at": "2025-05-22T07:37:51.313069"
+  },
+  {
+    "id": "A0099",
+    "customer_id": "C049",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 79077.85,
+    "opened_at": "2025-11-11T07:37:51.313069"
+  },
+  {
+    "id": "A0100",
+    "customer_id": "C050",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 131729.07,
+    "opened_at": "2021-10-04T07:37:51.313069"
+  },
+  {
+    "id": "A0101",
+    "customer_id": "C001",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 13297.34,
+    "opened_at": "2026-01-08T07:37:51.313069"
+  },
+  {
+    "id": "A0102",
+    "customer_id": "C002",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 145517.1,
+    "opened_at": "2023-01-02T07:37:51.313069"
+  },
+  {
+    "id": "A0103",
+    "customer_id": "C003",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 130813.83,
+    "opened_at": "2025-11-15T07:37:51.313069"
+  },
+  {
+    "id": "A0104",
+    "customer_id": "C004",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 101587.93,
+    "opened_at": "2019-12-19T07:37:51.313069"
+  },
+  {
+    "id": "A0105",
+    "customer_id": "C005",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 157046.75,
+    "opened_at": "2017-02-15T07:37:51.313069"
+  },
+  {
+    "id": "A0106",
+    "customer_id": "C006",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 120363.59,
+    "opened_at": "2017-12-14T07:37:51.313069"
+  },
+  {
+    "id": "A0107",
+    "customer_id": "C007",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 144386.17,
+    "opened_at": "2016-03-29T07:37:51.313069"
+  },
+  {
+    "id": "A0108",
+    "customer_id": "C008",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 211672.08,
+    "opened_at": "2020-02-11T07:37:51.313069"
+  },
+  {
+    "id": "A0109",
+    "customer_id": "C009",
+    "type": "CURRENT",
+    "status": "DORMANT",
+    "balance": 109262.69,
+    "opened_at": "2024-07-16T07:37:51.313069"
+  },
+  {
+    "id": "A0110",
+    "customer_id": "C010",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 247774.11,
+    "opened_at": "2019-04-04T07:37:51.313069"
+  },
+  {
+    "id": "A0111",
+    "customer_id": "C011",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 27391.11,
+    "opened_at": "2016-05-13T07:37:51.313069"
+  },
+  {
+    "id": "A0112",
+    "customer_id": "C012",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 92828.22,
+    "opened_at": "2024-04-08T07:37:51.313069"
+  },
+  {
+    "id": "A0113",
+    "customer_id": "C013",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 211728.28,
+    "opened_at": "2024-12-18T07:37:51.313069"
+  },
+  {
+    "id": "A0114",
+    "customer_id": "C014",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 18050.53,
+    "opened_at": "2025-10-17T07:37:51.313069"
+  },
+  {
+    "id": "A0115",
+    "customer_id": "C015",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 172916.03,
+    "opened_at": "2016-01-23T07:37:51.313069"
+  },
+  {
+    "id": "A0116",
+    "customer_id": "C016",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 126922.76,
+    "opened_at": "2021-04-13T07:37:51.313069"
+  },
+  {
+    "id": "A0117",
+    "customer_id": "C017",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 218037.07,
+    "opened_at": "2015-07-10T07:37:51.313069"
+  },
+  {
+    "id": "A0118",
+    "customer_id": "C018",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 35565.28,
+    "opened_at": "2023-08-18T07:37:51.313069"
+  },
+  {
+    "id": "A0119",
+    "customer_id": "C019",
+    "type": "SAVINGS",
+    "status": "ACTIVE",
+    "balance": 140995.5,
+    "opened_at": "2016-09-29T07:37:51.313069"
+  },
+  {
+    "id": "A0120",
+    "customer_id": "C020",
+    "type": "CURRENT",
+    "status": "ACTIVE",
+    "balance": 50840.76,
+    "opened_at": "2020-05-17T07:37:51.313069"
+  }
+]

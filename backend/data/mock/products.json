@@ -1,0 +1,77 @@
+[
+  {
+    "id": "P001",
+    "name": "FinCore Gold Savings",
+    "category": "INSURANCE"
+  },
+  {
+    "id": "P002",
+    "name": "FinCore Prime Savings",
+    "category": "INVESTMENT"
+  },
+  {
+    "id": "P003",
+    "name": "FinCore Prime Shield",
+    "category": "INVESTMENT"
+  },
+  {
+    "id": "P004",
+    "name": "FinCore Platinum Shield",
+    "category": "DEPOSIT"
+  },
+  {
+    "id": "P005",
+    "name": "FinCore Gold Savings",
+    "category": "CARD"
+  },
+  {
+    "id": "P006",
+    "name": "FinCore Platinum Savings",
+    "category": "CARD"
+  },
+  {
+    "id": "P007",
+    "name": "FinCore Prime Shield",
+    "category": "DEPOSIT"
+  },
+  {
+    "id": "P008",
+    "name": "FinCore Gold Invest",
+    "category": "LOAN"
+  },
+  {
+    "id": "P009",
+    "name": "FinCore Silver Invest",
+    "category": "LOAN"
+  },
+  {
+    "id": "P010",
+    "name": "FinCore Gold Savings",
+    "category": "INSURANCE"
+  },
+  {
+    "id": "P011",
+    "name": "FinCore Platinum Invest",
+    "category": "DEPOSIT"
+  },
+  {
+    "id": "P012",
+    "name": "FinCore Gold Shield",
+    "category": "INVESTMENT"
+  },
+  {
+    "id": "P013",
+    "name": "FinCore Platinum Card",
+    "category": "CARD"
+  },
+  {
+    "id": "P014",
+    "name": "FinCore Gold Invest",
+    "category": "INSURANCE"
+  },
+  {
+    "id": "P015",
+    "name": "FinCore Prime Shield",
+    "category": "CARD"
+  }
+]

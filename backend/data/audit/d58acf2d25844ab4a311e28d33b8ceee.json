@@ -1,0 +1,46 @@
+{
+  "audit_id": "d58acf2d25844ab4a311e28d33b8ceee",
+  "conversation_id": "c2",
+  "customer_id": "C002",
+  "message": "I saw a suspicious transaction",
+  "intents": [
+    "fraud"
+  ],
+  "events": [
+    {
+      "node": "query_parser",
+      "status": "started",
+      "ts": "2026-03-13T07:21:09.499665",
+      "payload": {}
+    },
+    {
+      "node": "query_parser",
+      "status": "finished",
+      "ts": "2026-03-13T07:21:09.499717",
+      "payload": {
+        "intents": [
+          "fraud"
+        ]
+      }
+    },
+    {
+      "node": "router",
+      "status": "started",
+      "ts": "2026-03-13T07:21:09.499723",
+      "payload": {}
+    },
+    {
+      "node": "router",
+      "status": "finished",
+      "ts": "2026-03-13T07:21:09.499728",
+      "payload": {
+        "selected": [
+          "fraud"
+        ]
+      }
+    }
+  ],
+  "tool_calls": [],
+  "final_response": "MVP backend is running. Detected intents: fraud. Next step is wiring Gemini 3.1 + MCP tools + Neo4j KG.",
+  "created_at": "2026-03-13T07:21:09.499651"
+}

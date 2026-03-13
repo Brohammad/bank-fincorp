@@ -1,0 +1,362 @@
+[
+  {
+    "id": "L0001",
+    "customer_id": "C021",
+    "type": "PERSONAL",
+    "principal": 200000,
+    "rate": 11.65,
+    "status": "ACTIVE",
+    "started_at": "2022-12-10T07:37:51.313069"
+  },
+  {
+    "id": "L0002",
+    "customer_id": "C033",
+    "type": "PERSONAL",
+    "principal": 750000,
+    "rate": 13.84,
+    "status": "ACTIVE",
+    "started_at": "2021-10-11T07:37:51.313069"
+  },
+  {
+    "id": "L0003",
+    "customer_id": "C009",
+    "type": "HOME",
+    "principal": 2500000,
+    "rate": 12.74,
+    "status": "CLOSED",
+    "started_at": "2023-02-22T07:37:51.313069"
+  },
+  {
+    "id": "L0004",
+    "customer_id": "C022",
+    "type": "HOME",
+    "principal": 750000,
+    "rate": 12.3,
+    "status": "ACTIVE",
+    "started_at": "2020-06-22T07:37:51.313069"
+  },
+  {
+    "id": "L0005",
+    "customer_id": "C035",
+    "type": "PERSONAL",
+    "principal": 450000,
+    "rate": 11.68,
+    "status": "ACTIVE",
+    "started_at": "2021-02-11T07:37:51.313069"
+  },
+  {
+    "id": "L0006",
+    "customer_id": "C046",
+    "type": "AUTO",
+    "principal": 2500000,
+    "rate": 9.12,
+    "status": "ACTIVE",
+    "started_at": "2021-11-29T07:37:51.313069"
+  },
+  {
+    "id": "L0007",
+    "customer_id": "C018",
+    "type": "HOME",
+    "principal": 2500000,
+    "rate": 13.19,
+    "status": "ACTIVE",
+    "started_at": "2025-03-02T07:37:51.313069"
+  },
+  {
+    "id": "L0008",
+    "customer_id": "C050",
+    "type": "PERSONAL",
+    "principal": 2500000,
+    "rate": 13.24,
+    "status": "ACTIVE",
+    "started_at": "2022-09-12T07:37:51.313069"
+  },
+  {
+    "id": "L0009",
+    "customer_id": "C045",
+    "type": "HOME",
+    "principal": 750000,
+    "rate": 11.22,
+    "status": "CLOSED",
+    "started_at": "2023-12-17T07:37:51.313069"
+  },
+  {
+    "id": "L0010",
+    "customer_id": "C030",
+    "type": "AUTO",
+    "principal": 750000,
+    "rate": 10.06,
+    "status": "ACTIVE",
+    "started_at": "2020-01-13T07:37:51.313069"
+  },
+  {
+    "id": "L0011",
+    "customer_id": "C017",
+    "type": "AUTO",
+    "principal": 200000,
+    "rate": 14.4,
+    "status": "ACTIVE",
+    "started_at": "2023-06-07T07:37:51.313069"
+  },
+  {
+    "id": "L0012",
+    "customer_id": "C007",
+    "type": "AUTO",
+    "principal": 2500000,
+    "rate": 10.84,
+    "status": "CLOSED",
+    "started_at": "2020-08-27T07:37:51.313069"
+  },
+  {
+    "id": "L0013",
+    "customer_id": "C029",
+    "type": "AUTO",
+    "principal": 1200000,
+    "rate": 9.97,
+    "status": "CLOSED",
+    "started_at": "2023-06-16T07:37:51.313069"
+  },
+  {
+    "id": "L0014",
+    "customer_id": "C019",
+    "type": "PERSONAL",
+    "principal": 750000,
+    "rate": 15.44,
+    "status": "ACTIVE",
+    "started_at": "2022-09-04T07:37:51.313069"
+  },
+  {
+    "id": "L0015",
+    "customer_id": "C008",
+    "type": "AUTO",
+    "principal": 2500000,
+    "rate": 15.35,
+    "status": "CLOSED",
+    "started_at": "2021-06-28T07:37:51.313069"
+  },
+  {
+    "id": "L0016",
+    "customer_id": "C003",
+    "type": "AUTO",
+    "principal": 200000,
+    "rate": 10.18,
+    "status": "ACTIVE",
+    "started_at": "2022-05-13T07:37:51.313069"
+  },
+  {
+    "id": "L0017",
+    "customer_id": "C042",
+    "type": "HOME",
+    "principal": 450000,
+    "rate": 12.4,
+    "status": "ACTIVE",
+    "started_at": "2022-05-12T07:37:51.313069"
+  },
+  {
+    "id": "L0018",
+    "customer_id": "C013",
+    "type": "AUTO",
+    "principal": 200000,
+    "rate": 13.34,
+    "status": "ACTIVE",
+    "started_at": "2020-05-02T07:37:51.313069"
+  },
+  {
+    "id": "L0019",
+    "customer_id": "C044",
+    "type": "HOME",
+    "principal": 1200000,
+    "rate": 9.62,
+    "status": "CLOSED",
+    "started_at": "2021-11-06T07:37:51.313069"
+  },
+  {
+    "id": "L0020",
+    "customer_id": "C024",
+    "type": "PERSONAL",
+    "principal": 450000,
+    "rate": 9.98,
+    "status": "ACTIVE",
+    "started_at": "2025-10-20T07:37:51.313069"
+  },
+  {
+    "id": "L0021",
+    "customer_id": "C048",
+    "type": "AUTO",
+    "principal": 2500000,
+    "rate": 10.98,
+    "status": "ACTIVE",
+    "started_at": "2019-07-30T07:37:51.313069"
+  },
+  {
+    "id": "L0022",
+    "customer_id": "C034",
+    "type": "PERSONAL",
+    "principal": 750000,
+    "rate": 15.32,
+    "status": "CLOSED",
+    "started_at": "2022-08-13T07:37:51.313069"
+  },
+  {
+    "id": "L0023",
+    "customer_id": "C047",
+    "type": "HOME",
+    "principal": 2500000,
+    "rate": 10.45,
+    "status": "ACTIVE",
+    "started_at": "2020-11-29T07:37:51.313069"
+  },
+  {
+    "id": "L0024",
+    "customer_id": "C005",
+    "type": "PERSONAL",
+    "principal": 1200000,
+    "rate": 11.56,
+    "status": "ACTIVE",
+    "started_at": "2023-07-21T07:37:51.313069"
+  },
+  {
+    "id": "L0025",
+    "customer_id": "C036",
+    "type": "AUTO",
+    "principal": 450000,
+    "rate": 12.03,
+    "status": "CLOSED",
+    "started_at": "2021-03-31T07:37:51.313069"
+  },
+  {
+    "id": "L0026",
+    "customer_id": "C027",
+    "type": "AUTO",
+    "principal": 200000,
+    "rate": 11.82,
+    "status": "ACTIVE",
+    "started_at": "2021-06-19T07:37:51.313069"
+  },
+  {
+    "id": "L0027",
+    "customer_id": "C031",
+    "type": "AUTO",
+    "principal": 1200000,
+    "rate": 10.94,
+    "status": "CLOSED",
+    "started_at": "2025-04-05T07:37:51.313069"
+  },
+  {
+    "id": "L0028",
+    "customer_id": "C006",
+    "type": "PERSONAL",
+    "principal": 750000,
+    "rate": 8.85,
+    "status": "ACTIVE",
+    "started_at": "2020-04-27T07:37:51.313069"
+  },
+  {
+    "id": "L0029",
+    "customer_id": "C004",
+    "type": "PERSONAL",
+    "principal": 200000,
+    "rate": 9.89,
+    "status": "ACTIVE",
+    "started_at": "2024-10-24T07:37:51.313069"
+  },
+  {
+    "id": "L0030",
+    "customer_id": "C040",
+    "type": "AUTO",
+    "principal": 200000,
+    "rate": 8.73,
+    "status": "ACTIVE",
+    "started_at": "2023-08-28T07:37:51.313069"
+  },
+  {
+    "id": "L0031",
+    "customer_id": "C025",
+    "type": "PERSONAL",
+    "principal": 1200000,
+    "rate": 16.2,
+    "status": "CLOSED",
+    "started_at": "2020-12-19T07:37:51.313069"
+  },
+  {
+    "id": "L0032",
+    "customer_id": "C012",
+    "type": "PERSONAL",
+    "principal": 450000,
+    "rate": 10.75,
+    "status": "ACTIVE",
+    "started_at": "2019-11-19T07:37:51.313069"
+  },
+  {
+    "id": "L0033",
+    "customer_id": "C041",
+    "type": "HOME",
+    "principal": 750000,
+    "rate": 12.08,
+    "status": "CLOSED",
+    "started_at": "2025-09-07T07:37:51.313069"
+  },
+  {
+    "id": "L0034",
+    "customer_id": "C038",
+    "type": "HOME",
+    "principal": 450000,
+    "rate": 8.83,
+    "status": "ACTIVE",
+    "started_at": "2019-06-22T07:37:51.313069"
+  },
+  {
+    "id": "L0035",
+    "customer_id": "C023",
+    "type": "AUTO",
+    "principal": 750000,
+    "rate": 12.39,
+    "status": "CLOSED",
+    "started_at": "2023-02-06T07:37:51.313069"
+  },
+  {
+    "id": "L0036",
+    "customer_id": "C011",
+    "type": "AUTO",
+    "principal": 1200000,
+    "rate": 15.0,
+    "status": "ACTIVE",
+    "started_at": "2019-11-05T07:37:51.313069"
+  },
+  {
+    "id": "L0037",
+    "customer_id": "C020",
+    "type": "HOME",
+    "principal": 750000,
+    "rate": 8.11,
+    "status": "ACTIVE",
+    "started_at": "2020-01-25T07:37:51.313069"
+  },
+  {
+    "id": "L0038",
+    "customer_id": "C032",
+    "type": "PERSONAL",
+    "principal": 200000,
+    "rate": 14.27,
+    "status": "ACTIVE",
+    "started_at": "2020-06-08T07:37:51.313069"
+  },
+  {
+    "id": "L0039",
+    "customer_id": "C039",
+    "type": "PERSONAL",
+    "principal": 450000,
+    "rate": 10.98,
+    "status": "CLOSED",
+    "started_at": "2019-10-04T07:37:51.313069"
+  },
+  {
+    "id": "L0040",
+    "customer_id": "C014",
+    "type": "PERSONAL",
+    "principal": 750000,
+    "rate": 9.98,
+    "status": "ACTIVE",
+    "started_at": "2023-10-30T07:37:51.313069"
+  }
+]
