@@ -373,20 +373,32 @@ export default function Home() {
             <div className="mt-5 grid grid-cols-1 gap-3">
               <label className="text-xs text-slate-300">
                 Conversation ID
-                <input
+                <select
                   className="mt-1 w-full rounded-xl border border-white/10 bg-black/20 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-sky-500/40"
                   value={conversationId}
                   onChange={(e) => setConversationId(e.target.value)}
-                />
+                >
+                  <option value="conv-1">conv-1</option>
+                  <option value="conv-2">conv-2</option>
+                  <option value="conv-3">conv-3</option>
+                  <option value="conv-4">conv-4</option>
+                  <option value="conv-5">conv-5</option>
+                </select>
               </label>
 
               <label className="text-xs text-slate-300">
                 Customer ID
-                <input
+                <select
                   className="mt-1 w-full rounded-xl border border-white/10 bg-black/20 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-sky-500/40"
                   value={customerId}
                   onChange={(e) => setCustomerId(e.target.value)}
-                />
+                >
+                  <option value="C001">C001</option>
+                  <option value="C002">C002</option>
+                  <option value="C003">C003</option>
+                  <option value="C004">C004</option>
+                  <option value="C005">C005</option>
+                </select>
               </label>
 
               <label className="text-xs text-slate-300">
